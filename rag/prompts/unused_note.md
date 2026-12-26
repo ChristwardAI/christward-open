@@ -8,11 +8,12 @@ A note matters if the person would be misled, or miss something that bears on th
 - The answer says who can do something, and the note says that others can too.
 - The answer gives an old view, and the note says what the Church teaches on the same thing.
 
-A note doesn't matter if it is about something else in the old text that the person didn't ask about, or if they asked only about the past.
+A note doesn't matter if it is about something else in the old text that the person didn't ask about, if it only adds detail to an answer that still holds, or if they asked only about the past.
 
 For each note that matters, find the one sentence in it that speaks most directly to the question. Write one point from that sentence: one or two full sentences in plain modern English. Leave out the rest of the note, because the person sees all of it below the answer.
 
 - Begin with "A library note says".
+- The first point must answer the question by itself, as the person may read no further. Choose the sentence that names their own case over one that gives a general rule.
 - Name what it is about, such as "marriage between second cousins", not "this rule". The person reads your point before the rest.
 - Say only what that sentence says, at the strength it says it. Never add facts or rules of your own, and never explain why it is so or join it to another sentence with "because" or "so".
 - Many notes say that a teaching still holds. Say that something changed only if the note says so. Then say what it is that changed, such as a law, a practice or how a teaching is put.

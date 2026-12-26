@@ -170,13 +170,16 @@ ABOUT_CANONS = (
     "This note is about people, and does not take back what the council taught.",
     "The Code of Canon Law of 1983 does not use the word anathema.",
 )
-# Words that say something is not as it was.
+# Words that say something is not as it was. The second list is only searched for in our
+# notes, where "current law" is enough to show that a rule has changed.
 CHANGE = re.compile(
-    r"\b(?:no longer|(?:not|n['’]t) any ?more|chang\w+|end(?:ed|s)|stopp?(?:ed|s)|used to"
-    r"|replac\w+|dropp?\w+|abolish\w*|abandon\w*|repeal\w*|revers\w+|lifted|removed|formerly"
-    r"|previously|once)\b",
+    r"\b(?:now|no longer|(?:not|n['’]t) any ?more|chang\w+|end(?:ed|s)|stopp?(?:ed|s)|used to"
+    r"|ceas\w+|g[ai]ven? up|reject\w*|overturn\w*|replac\w+|dropp?\w+|abolish\w*|abandon\w*"
+    r"|repeal\w*|revers\w+|lifted|removed|formerly|previously|once)\b",
     re.IGNORECASE,
 )
+CHANGED = re.compile(rf"{CHANGE.pattern}|\b(?:since|new|current(?:ly)?)\b", re.IGNORECASE)
+DENIAL = re.compile(r"\b(?:not?|never|none|nor|neither|cannot|without)\b|n['’]t\b", re.IGNORECASE)
 STOCK_WORDS = re.compile(
     r"\bif any ?one,? (?:\w+,? )?(?:saith|says|asserts|denieth|denies)\b(?:,? that\b)?"
     r"|\blet him be anathema\b"
@@ -560,6 +563,11 @@ def stands_without(question: str, result: dict, complete) -> tuple[bool, str]:
         return False, reply
 
 
+def stems(text: str) -> set[str]:
+    """The starts of a text's longer words, so that "marry" matches "marriage"."""
+    return {word[:4] for word in WORD.findall(text.lower()) if len(word) >= 4}
+
+
 def unused_notes(points: list[dict]) -> list[dict]:
     """Our notes shown with the points that none of them uses.
 
@@ -589,7 +597,13 @@ def points_from_notes(question: str, points: list[dict], groups, complete) -> tu
     The model sees only the notes, not the passages, because a small model went back to
     the passages instead.
     """
-    holders = {n["text"]: (p, group) for group in groups for p in group for n in p["notes"]}
+    # The same note can be on several passages. The one that the answer quotes counts first.
+    quoted_ids = {passage["id"] for point in points for passage in point["passages"]}
+    holders = {}
+    for group in sorted(groups, key=lambda g: not any(p["id"] in quoted_ids for p in g)):
+        for passage in sorted(group, key=lambda p: p["id"] not in quoted_ids):
+            for note in passage["notes"]:
+                holders.setdefault(note["text"], (passage, group))
     unused = unused_notes(points)
     answered = "\n".join(f"- {point['text']}" for point in points)
     listed = "\n".join(
@@ -621,16 +635,22 @@ def points_from_notes(question: str, points: list[dict], groups, complete) -> tu
             continue
         note = unused[number - 1]
         shown = in_context(quote, note["text"])
-        # A note that says a teaching still holds must not be read as saying that it changed.
-        invented = CHANGE.search(text) and not CHANGE.search(note["text"])
-        if shown and not invented and SENTENCE.fullmatch(text):
+        if not shown or not SENTENCE.fullmatch(text):
+            continue
+        # A note that says a teaching still holds must not be read as saying that it changed,
+        # or that it is not so.
+        changed = CHANGE.search(text) and not CHANGED.search(note["text"])
+        denied = DENIAL.search(text) and not DENIAL.search(shown)
+        if not changed and not denied:
             if not OURS.search(text):
                 text = f"A library note says this: {text}"
             passage, group = holders[note["text"]]
             notes = [n for p in group for n in p["notes"]]
             words = {"text": text, "quote": shown, "passages": [passage]}
             added[text] = {"place": 0, **words, "note": note, "notes": notes}
-    return list(added.values()), reply
+    # A model may lead with a general rule. What names the person's own case goes first.
+    asked = stems(question)
+    return sorted(added.values(), key=lambda p: -len(asked & stems(p["text"]))), reply
 
 
 def suggestions(reply: str, groups: list[list[dict]]) -> str:

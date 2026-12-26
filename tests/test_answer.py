@@ -709,17 +709,69 @@ def test_a_note_on_the_rest_of_the_article_counts_too():
     assert answer("Must I fast?", lambda *_: left.pop(0), search)["unused_note"]
 
 
-def test_a_note_may_say_that_something_changed_only_if_it_does():
-    still = {**NOTE, "text": "The Church still teaches that the fast is binding."}
-    old = passage("baltimore-2/254", "To be fasting is necessary from midnight.", notes=[still])
-    second = noted(
-        quote="Church still teaches that the fast",
-        text="A library note says that the Church no longer teaches this about the fast.",
-    )
-    left = [OLD_RULE, second]
+def from_note(note_text, quote, text):
+    """Whether a point from a note is shown, when the note has these words."""
+    old = passage("baltimore-2/254", "To be fasting is necessary from midnight.", notes=[{**NOTE, "text": note_text}])
+    left = [OLD_RULE, noted(quote=quote, text=text)]
     search = lambda *_: [{"passage": old, "related": []}]  # noqa: E731
-    result = answer("Must I fast?", lambda *_: left.pop(0), search)
-    assert len(result["points"]) == 1 and result["unused_note"]
+    return len(answer("Must I fast?", lambda *_: left.pop(0), search)["points"]) == 2
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "The Church no longer asks for this fast.",
+        "The fast is not binding.",
+        "The Church does not teach that the fast is binding.",
+        "The Church has ceased to ask for this fast.",
+        "The Church used to ask for this fast.",
+        "The Church rejects the idea that the fast is binding.",
+        "The Church has given up this fast.",
+        "The Church now allows breakfast.",
+    ],
+)
+def test_a_note_that_says_a_teaching_holds_cannot_be_turned_around(text):
+    still, quote = "The Church still teaches that the fast is binding.", "still teaches that the fast"
+    assert not from_note(still, quote, text)
+    assert from_note(still, quote, "The Church still teaches that the fast is binding.")
+
+
+@pytest.mark.parametrize(
+    "note, quote, text",
+    [
+        (NOTE["text"], "The fast is now one hour", "The fast has changed, and is now one hour."),
+        ("Current law sets a fast of one hour.", "Current law sets a fast", "The fast is now an hour."),
+        ("Such a marriage is no longer barred.", "marriage is no longer barred", "It is not barred any more."),
+    ],
+)
+def test_a_note_that_says_something_changed_can_be_used(note, quote, text):
+    assert from_note(note, quote, text)
+
+
+@pytest.mark.parametrize("together", [False, True])
+def test_a_point_from_a_shared_note_goes_with_the_quoted_passage(together):
+    other = {**NOTE, "text": "Laws on marriage were replaced in 1983."}
+    precepts = passage("baltimore-2/389", "There are six chief commandments.", notes=[NOTE, other])
+    results = [{"passage": precepts, "related": []}, {"passage": FAST, "related": []}]
+    if together:
+        results = [{"passage": precepts, "related": [FAST]}]
+    left = [reply(quote="fasting is necessary from midnight", number=1 if together else 2, text="You must fast."), noted()]
+    point = answer("Must I fast?", lambda *_: left.pop(0), lambda *_: results)["points"][0]
+    assert [p["id"] for p in point["passages"]] == [FAST["id"]]
+    assert (other in point["notes"]) == together
+
+
+def test_the_point_that_names_what_was_asked_goes_first():
+    text = "Marriage is invalid up to the fourth degree. Marriage of second cousins is not barred."
+    old = passage("baltimore-2/254", "To be fasting is necessary from midnight.", notes=[{**NOTE, "text": text}])
+    points = [
+        {"note": 1, "quote": "invalid up to the fourth degree", "text": "A library note says up to the fourth."},
+        {"note": 1, "quote": "of second cousins is not barred", "text": "Second cousins are not barred."},
+    ]
+    left = [OLD_RULE, json.dumps({"check": "", "points": points})]
+    search = lambda *_: [{"passage": old, "related": []}]  # noqa: E731
+    result = answer("Can I marry my second cousin?", lambda *_: left.pop(0), search)
+    assert result["points"][0]["text"] == "A library note says this: Second cousins are not barred."
 
 
 def test_the_model_is_told_the_source_and_authority_of_each_note():
