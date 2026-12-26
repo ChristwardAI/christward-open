@@ -30,4 +30,4 @@ A few errors probably remain, most likely in punctuation, in the numbers inside 
 - **We kept one doubtful sentence** on page 10, "Thus is the Gospel ... to be explained", where "is" may be a misprint for "if".
 - **Some things on the page are lost:** italics, which mark most Bible quotations, and small capitals. Headings in small capitals are in title case, and a few printed on two levels are joined with a colon.
 - **Left out:** the translators' introduction, their plan of sermons, the appendices and the index.
-- **The notes are not complete.** There are 51, on 141 passages, for places where later law or teaching differs and we opened the later source. Among the subjects without one are lending at interest, where the book has a translators' remark of its own, public penance, the purposes of marriage and just war.
+- **The notes are not complete.** There are 52, on 141 passages, for places where later law or teaching differs and we opened the later source. Among the subjects without one are lending at interest, where the book has a translators' remark of its own, public penance, the purposes of marriage and just war.

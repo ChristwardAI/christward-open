@@ -586,7 +586,24 @@ passages = [
     "sacraments/matrimony/14", "sacraments/matrimony/22", "sacraments/matrimony/23",
     "sacraments/matrimony/27",
 ]
-text = "The Church still teaches that no human power can dissolve a consummated marriage between two baptized people, and that only death ends it. Other marriages can be dissolved in some cases. The pope can dissolve one that was not consummated, for a just cause. A marriage between two unbaptized people can be dissolved when one is baptized and the other departs (the Pauline privilege)."
+text = "The Church still teaches that it has no power to dissolve a consummated marriage between two baptized people, and that only death ends it. In 2000 John Paul II said that this is taught as a doctrine to be held definitively, though it has not been solemnly defined."
+authority = "definitive-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Address to the Roman Rota"
+author = "John Paul II"
+date = "21 January 2000"
+locator = "nos. 6 and 8"
+
+[[notes]]
+passages = [
+    "sacraments/matrimony/14", "sacraments/matrimony/22", "sacraments/matrimony/23",
+    "sacraments/matrimony/27",
+]
+text = "Church law allows other marriages to be dissolved in some cases. The pope can dissolve one that was not consummated, for a just cause. Under the Pauline privilege, when one of two unbaptized spouses is baptized and the other departs, their marriage is dissolved when the baptized one marries again."
 authority = "discipline"
 status = "source-checked"
 checked_by = "Claude (AI)"
@@ -596,7 +613,7 @@ checked_on = 2026-12-26
 title = "Code of Canon Law"
 author = "John Paul II"
 date = "1983"
-locator = "cann. 1141-1143"
+locator = "cann. 1142-1143"
 
 [[notes]]
 passages = ["sacraments/eucharist/21", "sacraments/eucharist/23", "sacraments/eucharist/24"]
