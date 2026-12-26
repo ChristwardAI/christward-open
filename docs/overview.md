@@ -118,3 +118,4 @@ The founder reviews the early versions against the Catechism and Scripture. Cler
 | 2026-12-25 | [The RAG system works with the model people prefer](decisions/0006-answer-model.md), and our own models can be used in it later. Gemma 4 26B is only what we test with to start |
 | 2026-12-25 | [Licenses](decisions/0001-licenses.md): Apache-2.0 for code and CC BY 4.0 for our writing. Library texts keep their own rights. Datasets and model weights are decided later |
 | 2026-12-25 | [All work moves to one public repository](decisions/0009-work-in-public.md). The benchmark questions stay in their own private one |
+| 2026-12-25 | The library includes [our own transcription](../library/roman-catechism/README.md) of the Catechism of the Council of Trent (1923), made from the Internet Archive's scan. The Archive offers its scans for scholarship and research, so some doubt remains |

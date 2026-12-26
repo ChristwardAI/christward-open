@@ -12,6 +12,7 @@ from datetime import date
 from pathlib import Path
 
 from bible import parse_bible
+from roman_catechism import parse_roman_catechism
 from summa import PARTS, parse_summa
 from trent import parse_trent
 
@@ -170,6 +171,9 @@ def load_repairs(folder: Path) -> list[dict]:
 
 
 def catechism_passages(folder: Path, work: dict) -> list[dict]:
+    if (folder / "source/catechism.md").exists():  # In chapters, not questions.
+        source = (folder / "source/catechism.md").read_text(encoding="utf-8")
+        return parse_roman_catechism(source)
     source = (folder / "source/questions.txt").read_text(encoding="utf-8")
     if (folder / "repairs.toml").exists():
         for repair in load_repairs(folder):
@@ -235,7 +239,7 @@ def build(folder: Path) -> dict[str, str]:
         return tables[name]
 
     apply_corrections(passages, tables("corrections"))
-    if work["kind"] == "catechism":
+    if (folder / "source/questions.txt").exists():
         # Brackets are remarks by a transcriber or reprint, or our own markers.
         # The old Bible printing has its own, such as "[1 Kings 21.]".
         for locator, passage in passages.items():
