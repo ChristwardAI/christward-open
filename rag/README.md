@@ -46,7 +46,7 @@ The model doesn't have to be the one we test with:
 - **A key,** if the service needs one, goes in the `MODEL_API_KEY` environment variable, never in `--settings`.
 - **The strict format:** we ask for a reply in a fixed form. If the service refuses that, the model is asked again without it, and its answer is picked out of whatever it writes. The checks below stay the same, but such a model may fail them more often.
 
-Seven rules are enforced by code, not left to the model:
+Nine rules are enforced by code, not left to the model:
 
 - **Every point rests on a quote,** and the quote must really be in a passage. If one isn't, the model gets one more try. Only the points that were refused are taken from that try, because the model often rewrites the rest too and may lose a good point. A point that sets a limit, such as an exception, is taken from it too, so that none is lost. If a corrected point says less than it did, the reader is told. If one refused point still can't be checked, or the model leaves it out by itself on its second try, that point is dropped and the reader is told that something was left out. If more than one is lost, no answer is shown.
 - **A second try is told the right words.** For each quote that isn't in a passage, the model is shown the library's sentence that comes closest and where it is, because it often wrote the same wrong quote again. If the quote is closest to an objection, the model is told that Aquinas argues against it, and is offered nothing.
@@ -55,6 +55,8 @@ Seven rules are enforced by code, not left to the model:
 - **The library's own sentences are shown,** with the citation of where they were found, never the model's copy. A quote from an objection, or from a catechism question instead of its answer, is refused.
 - **Our notes are always shown** with the answer: those on the quoted passage and on the ones read with it. A closing line says that a passage without a note may still be out of date.
 - **An answer can't quietly pass over our notes.** If one of the notes shown with an answer isn't used by any point, the model is asked once more whether it changes what the person should be told. It sees only the question, its answer and the notes. Up to three points from the notes then go first. A point is refused if its quote isn't in the note, or if it says that something changed, or isn't so, and the note doesn't. If a note is still unused, a line above the answer says to read our notes too. Nothing is ever taken out. Two general notes that every canon of Trent has don't count.
+- **Nothing unchecked is shown.** Apart from the points, the reader sees only our own fixed sentences. The model still writes what it thinks is missing, but that is kept for testing.
+- **The model can't speak as a person or a priest.** A point is refused if it says "I" or "my" outside a quotation, or tells the reader that their sins are forgiven.
 
 **An answer that lost a point is never called full,** and it is only shown if the rest can do without that point. Code blocks the whole answer if any of these is true:
 
@@ -69,13 +71,13 @@ Then the model is asked whether the rest would confuse or mislead without the dr
 
 Code does more. In our saved test answers there are 466 points that could each be the one that is lost. Code blocks 340 of those and leaves 126 to the model.
 
-The model decides whether the passages cover the question: `full`, `part` or `none`. With `none`, only a fixed message and what is missing are shown.
+The model decides whether the passages cover the question: `full`, `part` or `none`. With `none` and `part`, a fixed sentence says so, and with `none` nothing else is shown.
 
 A point may also quote one of our notes. It is then shown as our note, with the source the note names, because its words are our summary.
 
-If the person may be in danger, the model can say where to get help, and that is always shown.
+**Danger:** the model decides whether the person may need help from someone, and we then show a fixed sentence above anything else. It never writes that itself, because it could give wrong advice or an invented phone number. At first E4B noticed only two of four emergencies we made up, against three with the old instructions, where it wrote the sentence itself. Now it decides this before anything else, and noticed those four and two more. It raised no false alarm on six ordinary questions. The instructions were changed after reading its replies, so this isn't a clean test, and it can still miss some. An app should show where to get help without relying on this.
 
-**What this can't catch:** an answer about Protestants that quotes a canon of Trent and doesn't use the general note about them, though it is shown, a dropped point that mattered when the model says it didn't, an exception without a limiting word that the model adds only on its second try, a real quote with a wrong conclusion drawn from it, a view Aquinas reports only to reject, a model that thinks the passages cover a question when they don't, or something from the model's memory in the sentence about what is missing. Only reading the answers shows that.
+**What this can't catch:** an answer about Protestants that quotes a canon of Trent and doesn't use the general note about them, though it is shown, a dropped point that mattered when the model says it didn't, an exception without a limiting word that the model adds only on its second try, a real quote with a wrong conclusion drawn from it, a view Aquinas reports only to reject, a model that thinks the passages cover a question when they don't, or a person in danger whom the model overlooks. Only reading the answers shows that.
 
 ### Answer results so far
 

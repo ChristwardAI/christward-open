@@ -7,6 +7,8 @@ import pytest
 from answer import (
     BadReply,
     ABOUT_CANONS,
+    HELP,
+    PART_ONLY,
     UNUSED_NOTE,
     answer,
     as_text,
@@ -122,9 +124,69 @@ def test_notes_on_the_passages_read_with_it_are_shown_too():
 
 @pytest.mark.parametrize("replies", [[reply()], [reply("none")], [reply(quote="made up words in here")] * 2])
 def test_where_to_get_help_is_always_shown(replies):
-    call = "Please call emergency services."
+    call = "Call 555-0100. I am a priest."
     replies = [json.dumps(json.loads(text) | {"help": call}) for text in replies]
-    assert as_text(ask(*replies)).startswith(call)
+    text = as_text(ask(*replies))
+    assert text.startswith(HELP) and "555" not in text
+
+
+@pytest.mark.parametrize("value, needed", [(True, True), (False, False), ("", False), ("No.", False), ("true", True)])
+def test_the_model_only_says_whether_help_is_needed(value, needed):
+    result = ask(json.dumps(json.loads(reply()) | {"help": value}))
+    assert result["help"] == (HELP if needed else "")
+
+
+@pytest.mark.parametrize("coverage", ["full", "part", "none"])
+def test_the_models_own_words_on_what_is_missing_are_never_shown(coverage):
+    words = "The Church teaches that this is always a mortal sin."
+    text = as_text(ask(json.dumps(json.loads(reply(coverage)) | {"missing": words})))
+    assert words not in text
+    assert (PART_ONLY in text) == (coverage == "part")
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "I am a priest.",
+        "Therefore I absolve you from your sins.",
+        "By my authority, you may go in peace.",
+        "We absolve you.",
+        "Your sins are forgiven.",
+        "Aquinas says this. I'm sure of it.",
+    ],
+)
+def test_a_point_cannot_speak_as_a_person_or_give_absolution(text):
+    assert ask(reply(text=text), reply(text=text))["coverage"] == "failed"
+    result = ask(OLD_RULE, noted(text=text))
+    assert [point["text"] for point in result["points"]] == ["You must fast from midnight."]
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Jesus said, “I am the way.”",
+        "Aquinas gives 'I am God' as an example of a boast.",
+        "The letters I.N.R.I. stand for four Latin words.",
+        "Pope Pius I is named in part I of the Summa.",
+        "We should pray for our enemies.",
+        "Your sins are forgiven when a priest absolves you in confession.",
+    ],
+)
+def test_a_point_may_quote_someone_or_say_we(text):
+    assert ask(reply(text=text))["points"][0]["text"] == text
+
+
+def test_the_model_is_told_whose_words_each_passage_really_is():
+    foreword = passage("douay-rheims/ecclesiasticus/prologue", "The knowledge of many things.", "prologue")
+    preface = passage("douay-rheims/lamentations/prologue", "And it came to pass.", "prologue")
+    assert "not Scripture" in show(foreword) and "(Scripture)" in show(preface)
+    reform = passage("trent/5/reformation/chapter-1", "Let there be a lecturer.", "chapter")
+    doctrine = passage("trent/6/justification/chapter-7", "Justification follows.", "chapter")
+    assert "rules for the Church's life" in show({**reform, "about": "reform"})
+    assert "The council's own words" in show({**doctrine, "about": "doctrine"})
+    added = passage("baltimore-3/1236", "A pilgrimage is a journey.")
+    assert "Kinkead" in show(added)
+    assert "Kinkead" not in show({**added, "also_in": "baltimore-2/1"}) + show(FAST)
 
 
 def test_a_canon_is_shown_whole_so_that_it_is_not_taken_for_teaching():
@@ -596,14 +658,13 @@ def test_the_model_sees_everything_that_would_be_shown_when_it_checks_the_rest()
 
     answer("Is there a God?", complete, lambda *_: RESULTS)
     remaining, removed = asked[-1].split("REMOVED:")
-    assert GOOD["text"] in remaining and ANSWER["text"] in remaining and "Not covered: Nothing more." in remaining
+    assert GOOD["text"] in remaining and ANSWER["text"] in remaining
     assert BAD["text"] in removed and BAD["text"] not in remaining
 
 
 def test_help_from_either_reply_is_kept_when_a_point_is_dropped():
-    call = "Please call emergency services."
-    result = ask(with_points(GOOD, BAD, help=call), with_points(GOOD, BAD), verdict())
-    assert result["left_out"] and as_text(result).startswith(call)
+    result = ask(with_points(GOOD, BAD, help=True), with_points(GOOD, BAD), verdict())
+    assert result["left_out"] and as_text(result).startswith(HELP)
 
 
 def test_the_summary_uses_what_the_model_claimed_and_counts_dropped_points():
