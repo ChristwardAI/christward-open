@@ -13,6 +13,7 @@ from pathlib import Path
 
 from bible import parse_bible
 from summa import PARTS, parse_summa
+from trent import parse_trent
 
 LIBRARY = Path(__file__).resolve().parent
 KINDS = {"scripture", "catechism", "theologian", "council", "papal-document"}
@@ -193,6 +194,11 @@ def summa_passages(folder: Path, work: dict) -> list[dict]:
     return parse_summa(texts, load_repairs(folder))
 
 
+def council_passages(folder: Path, work: dict) -> list[dict]:
+    page = (folder / "source/trentall.html").read_text(encoding="utf-8")
+    return parse_trent(page, load_repairs(folder))
+
+
 def summa_file(locator: str) -> str:
     return next(name for name, part, _ in PARTS if part == locator.split("/")[0])
 
@@ -202,6 +208,7 @@ READERS = {
     "catechism": (catechism_passages, lambda locator: "passages"),
     "scripture": (bible_passages, lambda locator: locator.split("/")[0]),
     "theologian": (summa_passages, summa_file),
+    "council": (council_passages, lambda locator: "passages"),
 }
 
 

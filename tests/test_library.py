@@ -1,6 +1,8 @@
 """Checks the document library's build script and the texts it has built."""
 
+import hashlib
 import json
+import re
 import shutil
 import tomllib
 from collections import Counter
@@ -10,6 +12,7 @@ import build
 import pytest
 from bible import BOOKS, modern_psalm, parse_bible, slug
 from summa import SummaError, parse_summa
+from trent import TrentError, parse_trent
 
 LIBRARY = Path(__file__).resolve().parent.parent / "library"
 WORKS = sorted(path.parent for path in LIBRARY.glob("*/work.toml"))
@@ -17,6 +20,7 @@ CATECHISM = LIBRARY / "baltimore-2"
 CATECHISM_3 = LIBRARY / "baltimore-3"
 BIBLE = LIBRARY / "douay-rheims"
 SUMMA = LIBRARY / "summa"
+TRENT = LIBRARY / "trent"
 
 
 def read_passages(folder: Path) -> list[dict]:
@@ -332,6 +336,135 @@ def test_summa_objection_out_of_order_is_refused() -> None:
     )
     with pytest.raises(SummaError, match="objection 2 is out of order"):
         parse_summa({"part-1": text}, [])
+
+
+@pytest.fixture(scope="module")
+def trent() -> dict[str, dict]:
+    return {p["id"].removeprefix("trent/"): p for p in read_passages(TRENT)}
+
+
+def test_trent_source_is_the_page_as_downloaded() -> None:
+    work = tomllib.loads((TRENT / "work.toml").read_text(encoding="utf-8"))
+    page = (TRENT / "source/trentall.html").read_bytes()
+    assert hashlib.sha256(page).hexdigest() == work["digital_copy"]["sha256"]
+
+
+def test_trent_has_every_canon_and_chapter(trent: dict[str, dict]) -> None:
+    found = Counter(
+        (p["kind"], i.rsplit("/", 1)[0])
+        for i, p in trent.items()
+        if p["kind"] in ("canon", "chapter")
+    )
+    assert found == {
+        ("canon", "5/original-sin"): 5,
+        ("chapter", "5/reformation"): 2,
+        ("chapter", "6/justification"): 16,
+        ("canon", "6/justification"): 33,
+        ("chapter", "6/reformation"): 5,
+        ("canon", "7/sacraments"): 13,
+        ("canon", "7/baptism"): 14,
+        ("canon", "7/confirmation"): 3,
+        ("chapter", "7/reformation"): 15,
+        ("chapter", "13/eucharist"): 8,
+        ("canon", "13/eucharist"): 11,
+        ("chapter", "13/reformation"): 8,
+        ("chapter", "14/penance"): 9,
+        ("chapter", "14/extreme-unction"): 3,
+        ("canon", "14/penance"): 15,
+        ("canon", "14/extreme-unction"): 4,
+        ("chapter", "14/reformation"): 14,
+        ("chapter", "21/communion"): 4,
+        ("canon", "21/communion"): 4,
+        ("chapter", "21/reformation"): 9,
+        ("chapter", "22/mass"): 9,
+        ("canon", "22/mass"): 9,
+        ("chapter", "22/reformation"): 11,
+        ("chapter", "23/order"): 4,
+        ("canon", "23/order"): 8,
+        ("chapter", "23/reformation"): 18,
+        ("canon", "24/matrimony"): 12,
+        ("chapter", "24/reformation-of-marriage"): 10,
+        ("chapter", "24/reformation"): 21,
+        ("chapter", "25/regulars-and-nuns"): 22,
+        ("chapter", "25/reformation"): 21,
+    }
+    assert len(trent) == 412
+    assert {p["section"]["session"] for p in trent.values()} == {None, *range(1, 26)}
+
+
+def test_trent_canons_are_marked_and_whole(trent: dict[str, dict]) -> None:
+    for passage in trent.values():
+        text = passage["text"]
+        if passage["kind"] == "canon":
+            assert text.startswith("If any one"), passage["id"]
+            assert "let him be anathema" in text, passage["id"]
+        else:
+            assert not text.startswith("If any one saith"), passage["id"]
+
+
+@pytest.mark.parametrize(
+    ("locator", "words"),
+    [
+        ("6/justification/canon-9", "by faith alone the impious is justified"),
+        ("7/baptism/canon-9", "the remembrance of the baptism"),
+        ("13/eucharist/canon-2", "Transubstantiation"),
+        ("13/reformation/chapter-1", "the jurisdiction of bishops"),
+        ("21/communion/canon-1", "sacrament of the Eucharist; let him"),
+        ("25/purgatory", "there is a Purgatory"),
+        ("16/bull-of-celebration", "advice and assent of our said venerable brethren"),
+    ],
+)
+def test_trent_passages_are_in_the_right_place(
+    trent: dict[str, dict], locator: str, words: str
+) -> None:
+    assert words in trent[locator]["text"]
+
+
+def test_trent_has_no_marks_from_the_web_page(trent: dict[str, dict]) -> None:
+    for passage in trent.values():
+        shown = passage["text"] + (passage["section"]["title"] or "") + passage["label"]
+        for mark in ("[Page", "<", ">", "--", "  "):
+            assert mark not in shown, passage["id"]
+
+
+def test_trent_titles_are_corrected(trent: dict[str, dict]) -> None:
+    title = trent["13/reformation/chapter-1"]["section"]["title"]
+    assert title.endswith("there shall be no appeal.")
+
+
+def test_trent_reform_chapters_have_a_note(trent: dict[str, dict]) -> None:
+    for passage in trent.values():
+        if passage["about"] == "reform" and passage["kind"] == "chapter":
+            assert passage["notes"], passage["id"]
+
+
+def test_trent_canons_that_condemn_a_denial_are_the_ones_we_name(
+    trent: dict[str, dict],
+) -> None:
+    denial = r"If any one (denieth|denies|does not confess)"
+    found = [i for i, p in trent.items() if p["kind"] == "canon" and re.match(denial, p["text"])]
+    assert found == [
+        *(f"5/original-sin/canon-{n}" for n in (1, 4, 5)),
+        *(f"13/eucharist/canon-{n}" for n in (1, 3, 9)),
+        *(f"14/penance/canon-{n}" for n in (4, 6)),
+        "21/communion/canon-3",
+    ]
+
+
+def test_trent_canons_say_what_anathema_means_today(trent: dict[str, dict]) -> None:
+    for passage in trent.values():
+        if passage["kind"] == "canon":
+            sources = {note["source"]["title"] for note in passage["notes"]}
+            assert {"Unitatis redintegratio", "Code of Canon Law"} <= sources, passage["id"]
+
+
+def test_trent_canon_out_of_order_is_refused() -> None:
+    page = (TRENT / "source/trentall.html").read_text(encoding="utf-8")
+    repairs = build.load_repairs(TRENT)
+    with pytest.raises(TrentError, match="canon 9 is out of order"):
+        parse_trent(page.replace("CANON VIII.", "CANON IX.", 1), repairs)
+    with pytest.raises(TrentError, match="repair not found once"):
+        parse_trent(page, [{"old": "not in the page", "new": ""}])
 
 
 @pytest.mark.parametrize("folder", WORKS, ids=lambda p: p.name)

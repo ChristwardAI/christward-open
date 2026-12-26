@@ -1,0 +1,710 @@
+# Notes on passages that a later source changes or completes.
+# These are the cases we know of. More may exist.
+
+[[notes]]
+passages = [
+    "5/reformation/chapter-1", "5/reformation/chapter-2", "6/reformation/chapter-1",
+    "6/reformation/chapter-2", "6/reformation/chapter-3", "6/reformation/chapter-4",
+    "6/reformation/chapter-5", "7/reformation/chapter-1", "7/reformation/chapter-2",
+    "7/reformation/chapter-3", "7/reformation/chapter-4", "7/reformation/chapter-5",
+    "7/reformation/chapter-6", "7/reformation/chapter-7", "7/reformation/chapter-8",
+    "7/reformation/chapter-9", "7/reformation/chapter-10", "7/reformation/chapter-11",
+    "7/reformation/chapter-12", "7/reformation/chapter-13", "7/reformation/chapter-14",
+    "7/reformation/chapter-15", "13/reformation/chapter-1", "13/reformation/chapter-2",
+    "13/reformation/chapter-3", "13/reformation/chapter-4", "13/reformation/chapter-5",
+    "13/reformation/chapter-6", "13/reformation/chapter-7", "13/reformation/chapter-8",
+    "14/reformation/chapter-1", "14/reformation/chapter-2", "14/reformation/chapter-3",
+    "14/reformation/chapter-4", "14/reformation/chapter-5", "14/reformation/chapter-6",
+    "14/reformation/chapter-7", "14/reformation/chapter-8", "14/reformation/chapter-9",
+    "14/reformation/chapter-10", "14/reformation/chapter-11",
+    "14/reformation/chapter-12", "14/reformation/chapter-13",
+    "14/reformation/chapter-14", "21/reformation/chapter-1", "21/reformation/chapter-2",
+    "21/reformation/chapter-3", "21/reformation/chapter-4", "21/reformation/chapter-5",
+    "21/reformation/chapter-6", "21/reformation/chapter-7", "21/reformation/chapter-8",
+    "21/reformation/chapter-9", "22/celebration-of-mass", "22/reformation/chapter-1",
+    "22/reformation/chapter-2", "22/reformation/chapter-3", "22/reformation/chapter-4",
+    "22/reformation/chapter-5", "22/reformation/chapter-6", "22/reformation/chapter-7",
+    "22/reformation/chapter-8", "22/reformation/chapter-9", "22/reformation/chapter-10",
+    "22/reformation/chapter-11", "23/reformation/chapter-1", "23/reformation/chapter-2",
+    "23/reformation/chapter-3", "23/reformation/chapter-4", "23/reformation/chapter-5",
+    "23/reformation/chapter-6", "23/reformation/chapter-7", "23/reformation/chapter-8",
+    "23/reformation/chapter-9", "23/reformation/chapter-10",
+    "23/reformation/chapter-11", "23/reformation/chapter-12",
+    "23/reformation/chapter-13", "23/reformation/chapter-14",
+    "23/reformation/chapter-15", "23/reformation/chapter-16",
+    "23/reformation/chapter-17", "23/reformation/chapter-18",
+    "24/reformation-of-marriage/chapter-1", "24/reformation-of-marriage/chapter-2",
+    "24/reformation-of-marriage/chapter-3", "24/reformation-of-marriage/chapter-4",
+    "24/reformation-of-marriage/chapter-5", "24/reformation-of-marriage/chapter-6",
+    "24/reformation-of-marriage/chapter-7", "24/reformation-of-marriage/chapter-8",
+    "24/reformation-of-marriage/chapter-9", "24/reformation-of-marriage/chapter-10",
+    "24/reformation/chapter-1", "24/reformation/chapter-2", "24/reformation/chapter-3",
+    "24/reformation/chapter-4", "24/reformation/chapter-5", "24/reformation/chapter-6",
+    "24/reformation/chapter-7", "24/reformation/chapter-8", "24/reformation/chapter-9",
+    "24/reformation/chapter-10", "24/reformation/chapter-11",
+    "24/reformation/chapter-12", "24/reformation/chapter-13",
+    "24/reformation/chapter-14", "24/reformation/chapter-15",
+    "24/reformation/chapter-16", "24/reformation/chapter-17",
+    "24/reformation/chapter-18", "24/reformation/chapter-19",
+    "24/reformation/chapter-20", "24/reformation/chapter-21",
+    "25/regulars-and-nuns/chapter-1", "25/regulars-and-nuns/chapter-2",
+    "25/regulars-and-nuns/chapter-3", "25/regulars-and-nuns/chapter-4",
+    "25/regulars-and-nuns/chapter-5", "25/regulars-and-nuns/chapter-6",
+    "25/regulars-and-nuns/chapter-7", "25/regulars-and-nuns/chapter-8",
+    "25/regulars-and-nuns/chapter-9", "25/regulars-and-nuns/chapter-10",
+    "25/regulars-and-nuns/chapter-11", "25/regulars-and-nuns/chapter-12",
+    "25/regulars-and-nuns/chapter-13", "25/regulars-and-nuns/chapter-14",
+    "25/regulars-and-nuns/chapter-15", "25/regulars-and-nuns/chapter-16",
+    "25/regulars-and-nuns/chapter-17", "25/regulars-and-nuns/chapter-18",
+    "25/regulars-and-nuns/chapter-19", "25/regulars-and-nuns/chapter-20",
+    "25/regulars-and-nuns/chapter-21", "25/regulars-and-nuns/chapter-22",
+    "25/reformation/chapter-1", "25/reformation/chapter-2", "25/reformation/chapter-3",
+    "25/reformation/chapter-4", "25/reformation/chapter-5", "25/reformation/chapter-6",
+    "25/reformation/chapter-7", "25/reformation/chapter-8", "25/reformation/chapter-9",
+    "25/reformation/chapter-10", "25/reformation/chapter-11",
+    "25/reformation/chapter-12", "25/reformation/chapter-13",
+    "25/reformation/chapter-14", "25/reformation/chapter-15",
+    "25/reformation/chapter-16", "25/reformation/chapter-17",
+    "25/reformation/chapter-18", "25/reformation/chapter-19",
+    "25/reformation/chapter-20", "25/reformation/chapter-21",
+]
+text = "This passage gives rules of church discipline from the sixteenth century. It is not a statement of current law. For the Latin Church, the Code of Canon Law of 1983 ended earlier laws that are contrary to it, and earlier universal laws of discipline on any matter it completely reorders."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1, 6 §1"
+
+[[notes]]
+passages = [
+    "5/original-sin/canon-4", "6/justification/chapter-4", "7/sacraments/canon-4",
+    "7/baptism/canon-5", "14/penance/chapter-2",
+]
+text = "The Church still teaches that Baptism is necessary for those who have heard the Gospel and been able to ask for it. God is not bound by His sacraments. Martyrs who die unbaptized, catechumens who desired Baptism, and those who seek the truth and do God's will without knowing the Gospel can be saved. The Church entrusts children who die without Baptism to the mercy of God and allows us to hope for their salvation."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Catechism of the Catholic Church"
+author = "Catholic Church, promulgated by John Paul II"
+date = "English edition as published on the Vatican website; year not stated"
+locator = "nos. 1257-1261"
+
+[[notes]]
+passages = ["7/confirmation/canon-3", "23/order/chapter-4", "23/order/canon-7"]
+text = "The bishop is still the ordinary minister of Confirmation. A priest can also confirm validly when the law or the competent authority gives him the faculty, for example when he baptizes an adult by virtue of his office, or when someone is in danger of death."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 882-883"
+
+[[notes]]
+passages = [
+    "21/communion/introduction", "21/communion/chapter-1", "21/communion/chapter-2",
+    "21/communion/chapter-3", "21/communion/canon-1", "21/communion/canon-2",
+    "21/communion/canon-3", "21/communion/closing", "22/chalice",
+]
+text = "Communion can now be given under both kinds when the laws of the liturgy allow it, and under wine alone in a case of necessity."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 925"
+
+[[notes]]
+passages = ["22/mass/chapter-8", "22/mass/canon-9"]
+text = "Mass may now be celebrated in Latin or in another language, using texts the Church has approved."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 928"
+
+[[notes]]
+passages = ["22/mass/chapter-5", "22/mass/canon-9"]
+text = "In the Roman Missal now in use, the prayers the priest says as leader of the assembly, the Eucharistic Prayer first among them, are to be spoken in a loud and clear voice."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "General Instruction of the Roman Missal"
+author = "Congregation for Divine Worship and the Discipline of the Sacraments, with adaptations for the United States"
+date = "English edition for the United States, 2003"
+locator = "nos. 30, 32"
+
+[[notes]]
+passages = [
+    "14/extreme-unction/introduction", "14/extreme-unction/chapter-1",
+    "14/extreme-unction/chapter-2", "14/extreme-unction/chapter-3",
+    "14/extreme-unction/canon-1", "14/extreme-unction/canon-2",
+    "14/extreme-unction/canon-3", "14/extreme-unction/canon-4",
+]
+text = "Church law now calls Extreme Unction the anointing of the sick. It can be given as soon as a member of the faithful who has reached the use of reason begins to be in danger from sickness or old age, and it can be repeated."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 998, 1004"
+
+[[notes]]
+passages = ["14/extreme-unction/chapter-1"]
+text = "The oil may now be pressed from olives or from other plants. In a case of necessity, a priest can bless it during the sacrament itself."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 847 §1, 999"
+
+[[notes]]
+passages = [
+    "7/reformation/chapter-10", "23/order/chapter-2", "23/order/canon-2",
+    "23/reformation/chapter-4", "23/reformation/chapter-5", "23/reformation/chapter-6",
+    "23/reformation/chapter-10", "23/reformation/chapter-11",
+    "23/reformation/chapter-12", "23/reformation/chapter-13",
+    "23/reformation/chapter-17",
+]
+text = "In 1972 Paul VI ended first tonsure, the minor orders and the subdiaconate in the Latin Church. A man now becomes a cleric when he is ordained deacon. The ministries of reader and acolyte remain, and lay people can receive them."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Ministeria quaedam"
+author = "Paul VI"
+date = "15 August 1972"
+locator = "nos. I-IV (read in Latin)"
+
+[[notes]]
+passages = ["23/reformation/chapter-12"]
+text = "A man must now have completed his twenty-fifth year before he is ordained a priest, and, if he is to become a priest, his twenty-third year before he is ordained a deacon. A permanent deacon must be at least twenty-five, or thirty-five if he is married. A bishops' conference can require an older age."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1031 §§1-3"
+
+[[notes]]
+passages = ["23/reformation/chapter-15"]
+text = "A priest still needs a faculty to hear confessions. One who has it habitually, by his office or from the bishop of his own diocese or home, can now use it everywhere, unless the local ordinary has denied it in a particular case. Any priest can absolve someone in danger of death."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 967 §2, 976"
+
+[[notes]]
+passages = ["23/reformation/chapter-18"]
+text = "Seminaries are now governed by the Code of 1983. Men who intend to become priests are formed in a major seminary, for at least four years when the bishop judges that circumstances demand less than the whole time, and their studies in philosophy and theology take at least six years."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 235 §1, 250"
+
+[[notes]]
+passages = ["6/reformation/chapter-1", "6/reformation/chapter-2", "23/reformation/chapter-1"]
+text = "Bishops and pastors are still bound to live in their diocese or parish. A bishop can now be away for a reasonable cause for up to a month, besides certain duties. A pastor can be away for up to a month of vacation each year."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 395 §§1-2, 533 §§1-2"
+
+[[notes]]
+passages = [
+    "5/reformation/chapter-1", "5/reformation/chapter-2", "6/reformation/chapter-2",
+    "7/reformation/chapter-3", "7/reformation/chapter-4", "7/reformation/chapter-5",
+    "7/reformation/chapter-7", "7/reformation/chapter-10", "7/reformation/chapter-13",
+    "14/reformation/chapter-6", "14/reformation/chapter-7", "14/reformation/chapter-9",
+    "14/reformation/chapter-10", "14/reformation/chapter-11",
+    "14/reformation/chapter-12", "14/reformation/chapter-13",
+    "21/reformation/chapter-2", "21/reformation/chapter-3", "21/reformation/chapter-5",
+    "21/reformation/chapter-6", "21/reformation/chapter-7", "21/reformation/chapter-8",
+    "22/reformation/chapter-4", "22/reformation/chapter-11", "23/reformation/chapter-1",
+    "23/reformation/chapter-6", "23/reformation/chapter-9", "23/reformation/chapter-10",
+    "23/reformation/chapter-15", "23/reformation/chapter-17",
+    "23/reformation/chapter-18", "24/reformation/chapter-9",
+    "24/reformation/chapter-11", "24/reformation/chapter-12",
+    "24/reformation/chapter-13", "24/reformation/chapter-14",
+    "24/reformation/chapter-15", "24/reformation/chapter-17",
+    "24/reformation/chapter-18", "24/reformation/chapter-19",
+    "24/reformation/chapter-20", "25/reformation/chapter-1", "25/reformation/chapter-2",
+    "25/reformation/chapter-3", "25/reformation/chapter-5", "25/reformation/chapter-7",
+    "25/reformation/chapter-8", "25/reformation/chapter-9", "25/reformation/chapter-14",
+    "25/reformation/chapter-15", "25/reformation/chapter-16",
+]
+text = "The Code of 1983 looks to the gradual end of benefices, meaning church offices with their own income. Where they still exist, the income and, as far as possible, the endowment are to pass little by little to a diocesan institute that supports the clergy."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1272, 1274 §1"
+
+[[notes]]
+passages = ["24/reformation/chapter-2"]
+text = "A provincial council is now held whenever most of the diocesan bishops of the province judge it opportune, and a diocesan synod when the bishop, after hearing his council of priests, judges that circumstances suggest it. Neither has a fixed interval."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 440 §1, 461 §1"
+
+[[notes]]
+passages = ["24/reformation/chapter-3"]
+text = "A bishop must now visit all or part of his diocese every year, and the whole of it at least every five years."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 396 §1"
+
+[[notes]]
+passages = ["24/reformation-of-marriage/chapter-1"]
+text = "The rule that a marriage needs an authorized witness and two others is still in force, in a changed form. When at least one of the two is Catholic, a marriage is generally valid only before two witnesses and the local ordinary, the pastor, or a priest or deacon delegated by one of them. The law allows some exceptions, such as danger of death or a dispensation in a mixed marriage. Each bishops' conference now sets the rules for banns, or for other ways to find out whether anything stands in the way."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1067, 1108, 1112, 1116-1117, 1127"
+
+[[notes]]
+passages = ["24/reformation-of-marriage/chapter-2"]
+text = "A spiritual relationship from Baptism or Confirmation is no longer among the impediments to marriage in the Code of 1983."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1083-1094"
+
+[[notes]]
+passages = ["24/reformation-of-marriage/chapter-3"]
+text = "The impediment the council calls public honesty is now called public propriety. It no longer comes from an engagement. It comes from living together after an invalid marriage, or from a well-known or public concubinage, and bars marriage with the other person's parents or children by blood."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1093"
+
+[[notes]]
+passages = ["24/reformation-of-marriage/chapter-4"]
+text = "Relationship by marriage (affinity) now bars a marriage only in the direct line, for example with a parent or child of a former husband or wife. Under the Code of 1983 it comes from a valid marriage, not from fornication."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 109 §1, 1092"
+
+[[notes]]
+passages = ["24/matrimony/canon-3", "24/reformation-of-marriage/chapter-5"]
+text = "Marriage between blood relatives in the collateral line is now invalid up to and including the fourth degree. Degrees are now counted by adding the persons in both lines and leaving out the common ancestor, so first cousins are in the fourth degree. A dispensation is never given in the direct line or between brother and sister."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 108 §3, 1078 §3, 1091 §§1-2"
+
+[[notes]]
+passages = ["24/matrimony/canon-11", "24/reformation-of-marriage/chapter-10"]
+text = "The Code of 1983 has no rule in its canons on marriage against solemn weddings in Advent or Lent. This note covers the Code only, not the rules in the liturgical books."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 6 §1, 1055-1165"
+
+[[notes]]
+passages = ["24/matrimony/canon-6"]
+text = "The canons of 1983 on dissolving the bond of marriage say that the pope can dissolve a marriage that was not consummated, for a just cause. They do not mention solemn religious profession, and a married person cannot now validly enter a novitiate while the marriage lasts."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 643 §1, 1141-1150"
+
+[[notes]]
+passages = ["25/regulars-and-nuns/chapter-15", "25/regulars-and-nuns/chapter-17"]
+text = "No one can now validly enter a novitiate before completing seventeen years. First vows are for a time, and need at least eighteen years. Perpetual vows need at least twenty-one years and, before them, at least three years in temporary vows, which can be shortened by up to three months."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 643 §1, 656, 657 §3, 658"
+
+[[notes]]
+passages = ["25/regulars-and-nuns/chapter-5"]
+text = "Monasteries of nuns given wholly to contemplation still keep papal enclosure, under rules set by the Apostolic See. Other monasteries of nuns keep an enclosure suited to their own character and set out in their constitutions."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 667 §3"
+
+[[notes]]
+passages = ["25/reformation/chapter-19"]
+text = "The Code of 1983 has no canon that names duels, and it ended earlier penal laws of the Apostolic See that it does not contain. It still says that anyone who kills or gravely wounds a person is to be punished."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II, with Book VI as later revised"
+date = "1983, with Book VI in the wording on the Vatican website in December 2026"
+locator = "cann. 6 §1, 1311-1399, 1397 §1"
+
+[[notes]]
+passages = ["25/reformation/chapter-12"]
+text = "Current law does not require tithes. The faithful are bound to help with the needs of the Church, so that it has what it needs for worship, for works of charity and for the support of its ministers."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 222 §1"
+
+[[notes]]
+passages = ["4/sacred-books"]
+text = "The Second Vatican Council says that the Latin Vulgate is still held in honor, and that the Church provides translations into other languages, made above all from the original texts."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Dei verbum"
+author = "Second Vatican Council"
+date = "18 November 1965"
+locator = "no. 22"
+
+[[notes]]
+passages = ["4/sacred-books"]
+text = "Current law still requires approval for some books. Editions of the Scriptures need the approval of the Apostolic See or the bishops' conference, and catechisms need that of the local ordinary."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 825 §1, 827 §1"
+
+[[notes]]
+passages = ["18/choice-of-books", "25/index-and-catechism"]
+text = "In 1966 the Holy See announced that the Index of forbidden books no longer has the force of church law, with its penalties. It said that the Index still has moral force, because it teaches Christians to be on guard against writings that can endanger faith and morals."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Notification on the abolition of the Index of books"
+author = "Congregation for the Doctrine of the Faith"
+date = "14 June 1966"
+locator = "The whole notification"
+
+[[notes]]
+passages = ["25/fasts"]
+text = "Current law sets abstinence from meat, or another food the bishops' conference chooses, on Fridays that are not solemnities. Fasting and abstinence are required on Ash Wednesday and Good Friday. A bishops' conference can set the details and allow other penances instead."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1250-1253"
+
+[[notes]]
+passages = ["25/indulgences"]
+text = "In 1967 Paul VI repeated this teaching on indulgences, including the condemnation, and set new rules for granting and gaining them."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Indulgentiarum doctrina"
+author = "Paul VI"
+date = "1 January 1967"
+locator = "no. 8 and the norms"
+
+[[notes]]
+passages = ["25/receiving-the-decrees", "25/acclamations"]
+text = "The Second Vatican Council teaches that people born into separated Christian communities today, who grow up believing in Christ there, cannot be accused of the sin of the separation. Those who are truly baptized are in communion with the Catholic Church, though imperfectly, and Catholics should accept them as brothers."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Unitatis redintegratio"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "no. 3"
+
+[[notes]]
+passages = [
+    "5/original-sin/canon-1", "5/original-sin/canon-2", "5/original-sin/canon-3",
+    "5/original-sin/canon-4", "5/original-sin/canon-5", "6/justification/canon-1",
+    "6/justification/canon-2", "6/justification/canon-3", "6/justification/canon-4",
+    "6/justification/canon-5", "6/justification/canon-6", "6/justification/canon-7",
+    "6/justification/canon-8", "6/justification/canon-9", "6/justification/canon-10",
+    "6/justification/canon-11", "6/justification/canon-12", "6/justification/canon-13",
+    "6/justification/canon-14", "6/justification/canon-15", "6/justification/canon-16",
+    "6/justification/canon-17", "6/justification/canon-18", "6/justification/canon-19",
+    "6/justification/canon-20", "6/justification/canon-21", "6/justification/canon-22",
+    "6/justification/canon-23", "6/justification/canon-24", "6/justification/canon-25",
+    "6/justification/canon-26", "6/justification/canon-27", "6/justification/canon-28",
+    "6/justification/canon-29", "6/justification/canon-30", "6/justification/canon-31",
+    "6/justification/canon-32", "6/justification/canon-33", "7/sacraments/canon-1",
+    "7/sacraments/canon-2", "7/sacraments/canon-3", "7/sacraments/canon-4",
+    "7/sacraments/canon-5", "7/sacraments/canon-6", "7/sacraments/canon-7",
+    "7/sacraments/canon-8", "7/sacraments/canon-9", "7/sacraments/canon-10",
+    "7/sacraments/canon-11", "7/sacraments/canon-12", "7/sacraments/canon-13",
+    "7/baptism/canon-1", "7/baptism/canon-2", "7/baptism/canon-3", "7/baptism/canon-4",
+    "7/baptism/canon-5", "7/baptism/canon-6", "7/baptism/canon-7", "7/baptism/canon-8",
+    "7/baptism/canon-9", "7/baptism/canon-10", "7/baptism/canon-11",
+    "7/baptism/canon-12", "7/baptism/canon-13", "7/baptism/canon-14",
+    "7/confirmation/canon-1", "7/confirmation/canon-2", "7/confirmation/canon-3",
+    "13/eucharist/canon-1", "13/eucharist/canon-2", "13/eucharist/canon-3",
+    "13/eucharist/canon-4", "13/eucharist/canon-5", "13/eucharist/canon-6",
+    "13/eucharist/canon-7", "13/eucharist/canon-8", "13/eucharist/canon-9",
+    "13/eucharist/canon-10", "13/eucharist/canon-11", "14/penance/canon-1",
+    "14/penance/canon-2", "14/penance/canon-3", "14/penance/canon-4",
+    "14/penance/canon-5", "14/penance/canon-6", "14/penance/canon-7",
+    "14/penance/canon-8", "14/penance/canon-9", "14/penance/canon-10",
+    "14/penance/canon-11", "14/penance/canon-12", "14/penance/canon-13",
+    "14/penance/canon-14", "14/penance/canon-15", "14/extreme-unction/canon-1",
+    "14/extreme-unction/canon-2", "14/extreme-unction/canon-3",
+    "14/extreme-unction/canon-4", "21/communion/canon-1", "21/communion/canon-2",
+    "21/communion/canon-3", "21/communion/canon-4", "22/mass/canon-1",
+    "22/mass/canon-2", "22/mass/canon-3", "22/mass/canon-4", "22/mass/canon-5",
+    "22/mass/canon-6", "22/mass/canon-7", "22/mass/canon-8", "22/mass/canon-9",
+    "23/order/canon-1", "23/order/canon-2", "23/order/canon-3", "23/order/canon-4",
+    "23/order/canon-5", "23/order/canon-6", "23/order/canon-7", "23/order/canon-8",
+    "24/matrimony/canon-1", "24/matrimony/canon-2", "24/matrimony/canon-3",
+    "24/matrimony/canon-4", "24/matrimony/canon-5", "24/matrimony/canon-6",
+    "24/matrimony/canon-7", "24/matrimony/canon-8", "24/matrimony/canon-9",
+    "24/matrimony/canon-10", "24/matrimony/canon-11", "24/matrimony/canon-12",
+]
+text = "This note is about people, and does not take back what the council taught. The Second Vatican Council teaches that people born into separated Christian communities, who grow up believing in Christ there, cannot be accused of the sin of the separation. Those who are truly baptized are in communion with the Catholic Church, though imperfectly, and Catholics should accept them as brothers."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Unitatis redintegratio"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "no. 3"
+
+[[notes]]
+passages = [
+    "5/original-sin/canon-1", "5/original-sin/canon-2", "5/original-sin/canon-3",
+    "5/original-sin/canon-4", "5/original-sin/canon-5", "6/justification/canon-1",
+    "6/justification/canon-2", "6/justification/canon-3", "6/justification/canon-4",
+    "6/justification/canon-5", "6/justification/canon-6", "6/justification/canon-7",
+    "6/justification/canon-8", "6/justification/canon-9", "6/justification/canon-10",
+    "6/justification/canon-11", "6/justification/canon-12", "6/justification/canon-13",
+    "6/justification/canon-14", "6/justification/canon-15", "6/justification/canon-16",
+    "6/justification/canon-17", "6/justification/canon-18", "6/justification/canon-19",
+    "6/justification/canon-20", "6/justification/canon-21", "6/justification/canon-22",
+    "6/justification/canon-23", "6/justification/canon-24", "6/justification/canon-25",
+    "6/justification/canon-26", "6/justification/canon-27", "6/justification/canon-28",
+    "6/justification/canon-29", "6/justification/canon-30", "6/justification/canon-31",
+    "6/justification/canon-32", "6/justification/canon-33", "7/sacraments/canon-1",
+    "7/sacraments/canon-2", "7/sacraments/canon-3", "7/sacraments/canon-4",
+    "7/sacraments/canon-5", "7/sacraments/canon-6", "7/sacraments/canon-7",
+    "7/sacraments/canon-8", "7/sacraments/canon-9", "7/sacraments/canon-10",
+    "7/sacraments/canon-11", "7/sacraments/canon-12", "7/sacraments/canon-13",
+    "7/baptism/canon-1", "7/baptism/canon-2", "7/baptism/canon-3", "7/baptism/canon-4",
+    "7/baptism/canon-5", "7/baptism/canon-6", "7/baptism/canon-7", "7/baptism/canon-8",
+    "7/baptism/canon-9", "7/baptism/canon-10", "7/baptism/canon-11",
+    "7/baptism/canon-12", "7/baptism/canon-13", "7/baptism/canon-14",
+    "7/confirmation/canon-1", "7/confirmation/canon-2", "7/confirmation/canon-3",
+    "13/eucharist/canon-1", "13/eucharist/canon-2", "13/eucharist/canon-3",
+    "13/eucharist/canon-4", "13/eucharist/canon-5", "13/eucharist/canon-6",
+    "13/eucharist/canon-7", "13/eucharist/canon-8", "13/eucharist/canon-9",
+    "13/eucharist/canon-10", "13/eucharist/canon-11", "14/penance/canon-1",
+    "14/penance/canon-2", "14/penance/canon-3", "14/penance/canon-4",
+    "14/penance/canon-5", "14/penance/canon-6", "14/penance/canon-7",
+    "14/penance/canon-8", "14/penance/canon-9", "14/penance/canon-10",
+    "14/penance/canon-11", "14/penance/canon-12", "14/penance/canon-13",
+    "14/penance/canon-14", "14/penance/canon-15", "14/extreme-unction/canon-1",
+    "14/extreme-unction/canon-2", "14/extreme-unction/canon-3",
+    "14/extreme-unction/canon-4", "21/communion/canon-1", "21/communion/canon-2",
+    "21/communion/canon-3", "21/communion/canon-4", "22/mass/canon-1",
+    "22/mass/canon-2", "22/mass/canon-3", "22/mass/canon-4", "22/mass/canon-5",
+    "22/mass/canon-6", "22/mass/canon-7", "22/mass/canon-8", "22/mass/canon-9",
+    "23/order/canon-1", "23/order/canon-2", "23/order/canon-3", "23/order/canon-4",
+    "23/order/canon-5", "23/order/canon-6", "23/order/canon-7", "23/order/canon-8",
+    "24/matrimony/canon-1", "24/matrimony/canon-2", "24/matrimony/canon-3",
+    "24/matrimony/canon-4", "24/matrimony/canon-5", "24/matrimony/canon-6",
+    "24/matrimony/canon-7", "24/matrimony/canon-8", "24/matrimony/canon-9",
+    "24/matrimony/canon-10", "24/matrimony/canon-11", "24/matrimony/canon-12",
+]
+text = "The Code of Canon Law of 1983 does not use the word anathema. Its penalty for heresy is excommunication, and it defines heresy as the obstinate denial or doubt, after baptism, of a truth that must be believed by divine and Catholic faith. Laws that are only the Church's own bind those baptized in the Catholic Church or received into it. No one can be punished unless the violation is gravely imputable."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II, with Book VI as later revised"
+date = "1983, with Book VI in the wording on the Vatican website in December 2026"
+locator = "cann. 11, 751, 1321 §2, 1364 §1"
+
+[[notes]]
+passages = ["24/matrimony/canon-9"]
+text = "Holy orders and a public perpetual vow of chastity in a religious institute still make a marriage invalid. Leaving the clerical state does not by itself free a man from the obligation of celibacy. Apart from the case where ordination is declared invalid, only the pope can dispense from it."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 290-291, 1087-1088"
+
+[[notes]]
+passages = ["24/matrimony/canon-12"]
+text = "Marriage cases of the baptized still belong to the ecclesiastical judge. Cases about only the civil effects of marriage belong to the civil courts, unless particular law lets a church judge decide them as a side question."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1671"

@@ -1,0 +1,102 @@
+# Slips in the web page that hide where a passage starts, or that are in a title.
+# They are put right before the text is split.
+
+[[repairs]]
+old = "CANON lI.-If any one"
+new = "CANON II.-If any one"
+
+[[repairs]]
+old = "CANON 11.--if any"
+new = "CANON II.--If any"
+
+[[repairs]]
+old = "CANON VlI.-If any"
+new = "CANON VII.-If any"
+
+[[repairs]]
+old = "[DECREE ON COMMUNION UNDER BOTH SPECIES, AND THE COMMUNION OF INFANTS]<BR>Note: This title is missing in the Waterworth translation, 1848 edition."
+new = "DECREE ON COMMUNION UNDER BOTH SPECIES, AND THE COMMUNION OF INFANTS"
+
+[[repairs]]
+old = "the Lord, 1545."
+new = "the Lord, MDXLV."
+
+[[repairs]]
+old = "January,1546."
+new = "January, MDXLVI."
+
+[[repairs]]
+old = "in the year 1546."
+new = "in the year MDXLVI."
+
+[[repairs]]
+old = "of January, 1547."
+new = "of January, MDXLVII."
+
+[[repairs]]
+old = "January, MDLlI."
+new = "January, MDLII."
+
+[[repairs]]
+old = "adminstrators."
+new = "administrators."
+
+[[repairs]]
+old = "appeal."
+new = "no appeal."
+
+[[repairs]]
+old = "so ever,"
+new = "soever,"
+
+[[repairs]]
+old = "certa in"
+new = "certain"
+
+[[repairs]]
+old = "benfice;"
+new = "benefice;"
+
+[[repairs]]
+old = "ReguIars"
+new = "Regulars"
+
+[[repairs]]
+old = "Apostolie"
+new = "Apostolic"
+
+[[repairs]]
+old = "themseIves"
+new = "themselves"
+
+[[repairs]]
+old = "Aposto1ic"
+new = "Apostolic"
+
+[[repairs]]
+old = "under thc Sovereign"
+new = "under the Sovereign"
+
+[[repairs]]
+old = "are n ever to"
+new = "are never to"
+
+[[repairs]]
+old = "shall confer Order in person"
+new = "shall confer Orders in person"
+
+[[repairs]]
+old = "Any renunciation made"
+new = "Any renunciations made"
+
+[[repairs]]
+old = "Convertites, shall all be"
+new = "Convertites, shall be"
+
+[[repairs]]
+old = "observed in regard to Hospitals"
+new = "observed in regard of Hospitals"
+
+[[repairs]]
+old = "after a year 's probation"
+new = "after a year's probation"

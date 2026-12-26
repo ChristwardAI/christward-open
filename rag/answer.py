@@ -55,6 +55,9 @@ KINDS = {
     "on-the-contrary": "An authority Aquinas quotes against the objections, not always his own view",
     "answer": "Aquinas's own answer",
     "reply": "Aquinas's reply to an objection",
+    "canon": "CANON: it condemns a view. Read whether it says saith or denieth before saying which",
+    "chapter": "The council's own words",
+    "decree": "The words of the council, or of a pope if it is a bull",
 }
 EDITORS = {
     "douay-rheims": "The Bible editor's words, not Scripture",
@@ -133,6 +136,8 @@ def kind_of(passage: dict) -> str:
     kind, work = passage.get("kind"), passage["id"].split("/")[0]
     if kind == "introduction" and work == "summa":
         return "Aquinas's introduction"
+    if kind == "introduction" and work == "trent":
+        return "The council's own words"
     return KINDS.get(kind) or EDITORS.get(work, "Catechism")
 
 
@@ -209,7 +214,8 @@ def quoted(quote: str, group: list[dict]) -> dict | None:
         # A catechism's question is not its answer, and may say the opposite.
         text = passage.get("text") or passage["answer"]
         if shown := in_context(quote, text):
-            if passage.get("kind") == "verse":
+            # Cut short, a canon could seem to teach what it condemns, or condemn what it teaches.
+            if passage.get("kind") in ("verse", "canon"):
                 shown = text
             return {"quote": shown, "passages": [passage], "note": None}
     verses = [passage for passage in allowed if passage.get("kind") == "verse"]
