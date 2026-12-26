@@ -49,9 +49,9 @@ The model doesn't have to be the one we test with:
 Six rules are enforced by code, not left to the model:
 
 - **Every point rests on a quote,** and the quote must really be in a passage. If one isn't, the model gets one more try. Only the points that were refused are taken from that try, because the model often rewrites the rest too and may lose a good point. A point that sets a limit, such as an exception, is taken from it too, so that none is lost. If a corrected point says less than it did, the reader is told. If one refused point still can't be checked, or the model leaves it out by itself on its second try, that point is dropped and the reader is told that something was left out. If more than one is lost, no answer is shown.
-- **A second try is told the right words.** For each quote that isn't in a passage, the model is shown the library's sentence that comes closest, because it often wrote the same wrong quote again.
+- **A second try is told the right words.** For each quote that isn't in a passage, the model is shown the library's sentence that comes closest and where it is, because it often wrote the same wrong quote again. If the quote is closest to an objection, the model is told that Aquinas argues against it, and is offered nothing.
 - **A point must be a full sentence** that starts with a capital letter and ends with a full stop.
-- **A point can't credit the wrong editor.** It is refused if it says "library note" or "the library's editors" about words that aren't ours, or credits Aquinas, the Bible or a catechism with one of our notes.
+- **Our own notes can't be mixed up with the sources.** A point is refused if it says "library note" or "the library's editors" about a passage that has no note of ours, or has Aquinas, the Bible, a catechism or a council say what one of our notes says. Other wrong credits, such as the Bible's old editor taken for Scripture, are not caught.
 - **The library's own sentences are shown,** with the citation of where they were found, never the model's copy. A quote from an objection, or from a catechism question instead of its answer, is refused.
 - **Our notes are always shown** with the answer: those on the quoted passage and on the ones read with it. A closing line says that a passage without a note may still be out of date.
 
@@ -120,8 +120,8 @@ Thinking off, at temperature 0, is the main comparison. Thinking on ran at tempe
 | Mistake | What we changed | What we saw |
 |---|---|---|
 | Fragments | Code refuses a point that isn't a full sentence | It catches all six in the saved answers, and nothing else |
-| The wrong editor credited | Clearer labels, and code refuses a point that credits the wrong one | It refuses six points in the saved answers. Five are mistakes, and the sixth adds one of our notes without quoting it. In new runs of three of those questions, 12B credited everyone correctly |
-| The same bad quote again | The second try is shown the library's own words | With seven saved bad quotes, E4B ended with an answer five times, against two before. One of the five was about the wrong Joseph |
+| Our notes mixed up with the sources | Clearer labels, and code refuses the point | It refuses five points in the saved answers, all of them mistakes. In new runs of three of those questions, 12B credited everyone correctly |
+| The same bad quote again | The second try is shown the library's own words | With seven saved bad quotes, E4B ended with an answer five times, against two before. One of the five was about the wrong Joseph. Its new quotes were real and fit their points |
 | The wrong Joseph | The instructions say to check who a passage is about | 12B now says that the library doesn't answer it. **E4B still describes Joseph of Arimathea** without naming him |
 
 - **The name check costs something.** We tried nine made-up questions about people who share a name, or have two. On eight, 12B did as well as before. That includes one it wrongly declined both times, on how Jesus raised Lazarus. It stopped answering one, whether Jesus healed anyone in Peter's family, because the passage calls Peter "Simon". E4B missed that one before too.

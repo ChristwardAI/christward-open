@@ -126,10 +126,20 @@ SAME_POINT = 0.7  # How much of a refused point must be in another for it to be 
 SAME_NOTE = 0.5  # Lower, because blocking an answer by mistake costs less.
 
 
-# A point that credits the library's own notes, and one that names some other source.
+# A point that credits the library's own notes, and one where some other source speaks.
 OURS = re.compile(r"\blibrary(?:['’]s|\s+(?:notes?|editors?))\b", re.IGNORECASE)
 A_NOTE = re.compile(r"\bnote\b|\blibrary\b", re.IGNORECASE)
-A_SOURCE = re.compile(r"\b(?:Aquinas|Summa|Scripture|Bible|Gospel|Catechism|Council|Trent)\b")
+SOURCES = r"(?:Aquinas|Summa|Scripture|Bible|Gospel|Catechism|Council|Trent)"
+SPEAKER = re.compile(
+    rf"\b{SOURCES}(?:\s+[\w.]+){{0,3}}?\s+(?:says?|said|states?|notes?|teach(?:es)?|taught"
+    r"|explains?|describes?|writes?|wrote|holds?|held|adds?|gives?|defines?|tells?|records?)\b"
+    rf"|\baccording to (?:[\w’']+\s+){{0,3}}?{SOURCES}\b",
+    re.IGNORECASE,
+)
+STOCK_WORDS = re.compile(
+    r"\bif any ?one,? (?:\w+,? )?(?:saith|says|asserts|denieth|denies)\b(?:,? that\b)?"
+    r"|\blet him be anathema\b"
+)
 SENTENCE = re.compile(r"""["'“‘(\[]*[A-Z0-9].*[.?!]["'”’)\]]*""", re.DOTALL)
 
 
@@ -270,25 +280,30 @@ def read(reply: str, key: str = "coverage") -> dict:
     return data
 
 
-def closest_words(quote: str, groups: list[list[dict]]) -> str:
-    """The library's sentence that shares the longest run of words with a wrong quote.
+def closest_words(quote: str, groups: list[list[dict]]) -> tuple[int, dict, str] | None:
+    """The library's sentence that shares the longest run of words with a wrong quote, with
+    its passage number and passage. None if nothing is close.
 
     Told only that a quote is wrong, models often write the same one again.
     """
-    wanted, best, sentence = WORD.findall(quote.lower()), QUOTE_WORDS - 1, ""
-    for passage in (passage for group in groups for passage in group):
-        texts = [note["text"] for note in passage["notes"]]
-        if passage.get("kind") != "objection":
-            texts.append(passage.get("text") or passage["answer"])
-        for text in texts:
-            words = WORD.findall(text.lower())
-            match = difflib.SequenceMatcher(None, wanted, words, False).find_longest_match()
-            if match.size > best:
-                best = match.size
-                sentence = in_context(" ".join(words[match.b : match.b + match.size]), text)
-                if passage.get("kind") == "canon":
-                    sentence = text  # Part of one could seem to teach what it condemns.
-    return sentence
+    # Words that every canon has would match the wrong one. What replaces them matches nothing.
+    wanted = WORD.findall(STOCK_WORDS.sub(" _stock_ ", quote.lower()))
+    best, closest = QUOTE_WORDS - 1, None
+    for number, group in enumerate(groups, 1):
+        for passage in group:
+            body = passage.get("text") or passage["answer"]
+            for text in [body, *(note["text"] for note in passage["notes"])]:
+                words = WORD.findall(text.lower())
+                match = difflib.SequenceMatcher(None, wanted, words, False).find_longest_match()
+                objects = passage.get("kind") == "objection" and text is body
+                # An objection wins a tie, because the other words may answer it.
+                if match.size > best or (objects and closest and match.size == best):
+                    run = " ".join(words[match.b : match.b + match.size])
+                    # Part of a canon could seem to teach what it condemns.
+                    whole = passage.get("kind") == "canon" and text is body
+                    best = match.size
+                    closest = number, passage, text if whole else in_context(run, text)
+    return closest
 
 
 def number_in(value) -> int:
@@ -309,10 +324,12 @@ def grounded(number: int, quote: str, text: str, groups: list[list[dict]]) -> di
         raise BadReply(f"this quote {why}: {quote}")
     number = number if number in found else next(iter(found))
     note = found[number]["note"]
-    if not note and OURS.search(text):
+    noted = any(passage["notes"] for passage in found[number]["passages"])
+    # A point may set a passage against our note on it, such as a rule that has changed.
+    if not note and not noted and OURS.search(text):
         label = found[number]["passages"][0]["label"]
         raise BadReply(f"this point credits the library's notes, but it is from {label}: {text}")
-    if note and A_SOURCE.search(text) and not A_NOTE.search(text):
+    if note and SPEAKER.search(text) and not A_NOTE.search(text):
         raise BadReply(f"this point is from a library note, but credits another source: {text}")
     # A note on one part of an article often matters for the others too.
     notes = [note for passage in groups[number - 1] for note in passage["notes"]]
@@ -510,14 +527,26 @@ def suggestions(reply: str, groups: list[list[dict]]) -> str:
         return ""
     lines = []
     for _, quote, _ in points:
-        if not any(quoted(quote, group) for group in groups):
-            if sentence := closest_words(quote, groups):
-                lines.append(f"- Instead of “{quote}” the closest words are: “{sentence}”")
+        if any(quoted(quote, group) for group in groups):
+            continue
+        if closest := closest_words(quote, groups):
+            number, passage, sentence = closest
+            if passage.get("kind") == "objection" and sentence in words_of(passage):
+                lines.append(
+                    f"- “{quote}” is closest to an objection in passage {number}, a view that "
+                    "Aquinas argues against. Don't give it as his."
+                )
+            else:
+                lines.append(
+                    f"- Instead of “{quote}” the closest words are in passage {number}, "
+                    f"{passage['label']} ({kind_of(passage)}): “{sentence}”"
+                )
     if not lines:
         return ""
     return (
-        "\n\nThe library has these words. If they support the point, keep it, and copy its new "
-        "quote from them, at least four words in a row:\n" + "\n".join(lines)
+        "\n\nThis is what the library has. If its words support the point, keep the point, and "
+        "copy its new quote from them, at least four words in a row. If they don't, change the "
+        "point to what they say or leave it out:\n" + "\n".join(lines)
     )
 
 
