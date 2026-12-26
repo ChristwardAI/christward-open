@@ -127,11 +127,24 @@ def test_what_only_the_longer_catechism_has_is_found(library):
         ("Baltimore Catechism, question 257", "baltimore-2/257"),
         ("ST I, q. 2, a. 3", "summa/1/2/3/answer"),
         ("ST II-II, q. 66, a. 7", "summa/2-2/66/7/answer"),
+        ("Council of Trent, Session 6, canon 9", "trent/6/justification/canon-9"),
+        ("Trent, sess. XIII, chapter IV", "trent/13/eucharist/chapter-4"),
+        ("Council of Trent, session 7, canon 5 on baptism", "trent/7/baptism/canon-5"),
+        ("Session 24, canon 3 of the Council of Trent", "trent/24/matrimony/canon-3"),
+        ("Trent, 13th session, canon 2", "trent/13/eucharist/canon-2"),
     ],
 )
 def test_citations_come_first(library, question, first):
     result = library.search(question, 1, "keyword")[0]
     assert (result["passage"]["id"], result["match"]) == (first, "citation")
+
+
+def test_the_councils_teaching_comes_before_its_own_business(library):
+    question = "What did the Council of Trent teach about the Real Presence in the Eucharist?"
+    results = library.search(question, 10, "keyword")
+    about = [r["passage"].get("about") for r in results]
+    assert "doctrine" in about
+    assert "procedure" not in about[: about.index("doctrine")]
 
 
 def test_odd_questions_do_not_break_the_search(library):

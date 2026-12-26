@@ -111,6 +111,21 @@ def test_where_to_get_help_is_always_shown(replies):
     assert as_text(ask(*replies)).startswith(call)
 
 
+def test_a_canon_is_shown_whole_so_that_it_is_not_taken_for_teaching():
+    words = "If any one saith, that baptism is free. Or not needed; let him be anathema."
+    canon = passage("trent/7/baptism/canon-5", words, "canon")
+    assert quoted("that baptism is free", [canon])["quote"] == words
+    denial = passage(
+        "trent/13/eucharist/canon-1",
+        "If any one denieth, that Christ is truly contained in the Eucharist; "
+        "but saith that He is only therein as in a sign; let him be anathema.",
+        "canon",
+    )
+    assert quoted("Christ is truly contained in the Eucharist", [denial])["quote"] == denial["text"]
+    for canon in (canon, denial):
+        assert "whether it says saith or denieth" in show(canon)
+
+
 @pytest.mark.parametrize(
     "quote",
     [

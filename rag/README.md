@@ -148,13 +148,15 @@ With a paid service, add `--max-cost` in dollars. Without it, the test stops aft
 2. **Share out.** The *Summa* holds two thirds of the library's words and used to crowd out short answers. Each of its articles now appears once, and the best ten finds from each work go on.
 3. **Judge,** only if asked. A second model, Qwen3-Reranker-0.6B, reads the question with each of these and scores how well it answers. That score sets the order and shows when nothing fits.
 
-A citation such as "John 6:54" goes straight to the top.
+A citation such as "John 6:54" or "Council of Trent, Session 6, canon 9" goes straight to the top.
 
 Baltimore Catechism No. 3 repeats all of No. 2. Search shows No. 2 for those questions, unless you name No. 3 and the question's number. Question 1344 is the exception and is always searched, because No. 3 adds a sentence to it.
 
 ## Search results so far
 
 These tests, and the answer tests above, were run before Baltimore Catechism No. 3 was added. It covers some questions that were marked as not covered, such as the rosary, the Stations of the Cross and purple in Advent. An index built before then doesn't have it, so build it again.
+
+The Council of Trent was added later still, with a line about its canons in `prompts/answer.md`. Neither the search nor the answers have been measured with it.
 
 **The clean test.** On 2026-12-25 we ran 40 new questions once, without changing the search first. The founder had looked them over. 30 have an answer in the library. The numbers are questions with a right passage among the first results, counting the `related` ones. All used EmbeddingGemma 2 on the whole library.
 

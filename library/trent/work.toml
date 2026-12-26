@@ -1,0 +1,28 @@
+id = "trent"
+title = "The Canons and Decrees of the Sacred and Oecumenical Council of Trent, Celebrated under the Sovereign Pontiffs, Paul III, Julius III and Pius IV"
+short_title = "Council of Trent"
+author = "The Council of Trent, 1545 to 1563. The bulls are by Paul III, Julius III and Pius IV"
+translator = "The Rev. J. Waterworth"
+language = "en"
+kind = "council"
+coverage = "All 25 sessions, with the bulls that called, moved, resumed and confirmed the council. The translator's essays, his footnotes with the Scripture references, the lists of those present and the index are left out."
+caution = "A canon condemns whoever says or denies what it names. After \"saith\" comes a view the council condemns, but after \"denieth\" comes its own teaching. Never quote a canon without \"let him be anathema\". This is one English translation from 1848, not the council's own Latin. The chapters on reform are church discipline of the sixteenth century, and much of it no longer applies. A passage without a note has not necessarily been checked against current teaching."
+
+[edition]
+publisher = "C. Dolman, London"
+date = "1848"
+date_note = "The date is on the title page."
+scan_url = "https://archive.org/details/TheCanonsAndDecrees"
+
+[digital_copy]
+provider = "Hanover Historical Texts Project, Hanover College"
+url = "https://history.hanover.edu/texts/trent/trentall.html"
+downloaded_on = 2026-12-26
+sha256 = "04d84e6bf8420375f24fa127682b6dc06f19c85a3788425a6ce901d16c5a68da"
+transcriber = "Students of Hanover College, 1995"
+changes = "The page is kept as downloaded, in source/. The passages leave out its page numbers and write its dashes one way. The transcribers had already left out the book's footnotes, italics and essays."
+
+[rights]
+status = "public-domain"
+country = "United States"
+reason = "The book was published in 1848, and works published in the United States or abroad before 1931 are in the public domain in the United States. The project's page states no terms for reusing its transcription. A plain transcription adds no new text of its own, and the slips found in it were put right from the old printing. Other countries have not been checked."

@@ -24,6 +24,8 @@ FUSION = 60
 # Keywords count for less, because at equal weight they pushed better matches down.
 # Chosen on the questions that are not held out.
 WEIGHTS = {"keyword": 0.2, "meaning": 1}
+# The council's own business, such as putting off a session, answers few questions.
+BUSINESS = 0.5
 NEIGHBORS = 2
 # The Summa holds two thirds of the library's words, so without these it crowds out
 # short answers. Each work gets some of the results, and more of those that are judged.
@@ -55,6 +57,10 @@ SUMMA_PLACE = re.compile(
     r"\b(?:st|summa(?: theologi(?:ae|ca))?)[, ]+(I-II|II-II|III|I)[, ]+"
     r"q(?:uestion|\.)?\s*(\d+)[, ]+a(?:rticle|\.)?\s*(\d+)", re.I
 )
+TRENT_SESSION = re.compile(
+    r"\bsess(?:ion|\.)?\s*(\d+|[IVX]+)\b|\b(\d+)(?:st|nd|rd|th)\s+session\b", re.I
+)
+TRENT_PART = re.compile(r"\b(canon|can\.|chapter|ch\.)\s*(\d+|[IVX]+)\b", re.I)
 SUMMA_PARTS = {"I": "1", "I-II": "1-2", "II-II": "2-2", "III": "3"}
 
 
@@ -87,6 +93,8 @@ class Library:
         ):
             if not self.says_more(passage_id, original):
                 self.copies[passage_id] = original
+        business = "SELECT id FROM passages WHERE data ->> 'about' = 'procedure'"
+        self.business = {row[0] for row in self.db.execute(business)}
         rows = self.db.execute("SELECT passage, vector FROM vectors ORDER BY rowid").fetchall()
         self.owners = np.array([row[0] for row in rows], dtype=np.int64)
         self.vectors = np.frombuffer(b"".join(row[1] for row in rows), dtype="<f4")
@@ -137,6 +145,9 @@ class Library:
             found.append(passage_id)
         for part, number, article in SUMMA_PLACE.findall(question):
             found.append(f"summa/{SUMMA_PARTS[part.upper()]}/{number}/{article}/answer")
+        session, part = TRENT_SESSION.search(question), TRENT_PART.search(question)
+        if session and part and re.search(r"\btrent\b", question, re.I):
+            found += self.trent(question, session[1] or session[2], *part.groups())
         for name, chapter, first, last in BOOK_AND_PLACE.findall(question):
             name = {"psalm": "psalms"}.get(name.lower(), name.lower())
             for slug in sorted(self.books.get(name, ())):
@@ -146,6 +157,17 @@ class Library:
                 for verse in range(int(first), min(int(last or first), int(first) + 20) + 1):
                     found += self.verse(slug, chapter, verse)
         return [passage_id for passage_id in dict.fromkeys(found) if passage_id in self.numbers]
+
+    def trent(self, question: str, session: str, kind: str, number: str) -> list[str]:
+        """The canons or chapters with this number in one session of the Council of Trent.
+        A session can have several decrees. One the question names wins, then doctrine."""
+        kind = "canon" if kind.lower().startswith("can") else "chapter"
+        rows = self.db.execute(
+            "SELECT id, data ->> 'about' FROM passages WHERE id LIKE ? ORDER BY number",
+            (f"trent/{arabic(session)}/%/{kind}-{arabic(number)}",),
+        ).fetchall()
+        named = [i for i, _ in rows if i.split("/")[2].replace("-", " ") in question.lower()]
+        return named or [i for i, _ in sorted(rows, key=lambda row: row[1] != "doctrine")]
 
     def chapter(self, slug: str, chapter: str) -> list[str]:
         """A chapter's verses. Psalms go by their modern number, which people use today."""
@@ -238,7 +260,8 @@ class Library:
         for name, ranking in rankings.items():
             originals = [i for i, _ in ranking if i not in self.copies]
             for rank, passage_id in enumerate(originals, 1):
-                points[passage_id] += WEIGHTS[name] / (FUSION + rank)
+                weight = WEIGHTS[name] * (BUSINESS if passage_id in self.business else 1)
+                points[passage_id] += weight / (FUSION + rank)
                 match[passage_id].add(name)
         cited = self.by_citation(question)
         ranked = cited + [i for i in sorted(points, key=lambda i: -points[i]) if i not in cited]
@@ -276,6 +299,15 @@ class Library:
                 }
             )
         return complete
+
+
+def arabic(number: str) -> int:
+    """A number written as 13 or XIII."""
+    if number.isdigit():
+        return int(number)
+    values = [{"I": 1, "V": 5, "X": 10}[letter] for letter in number.upper()]
+    after = [*values[1:], 0]
+    return sum(-v if v < a else v for v, a in zip(values, after, strict=True))
 
 
 def article_of(passage_id: str) -> str:

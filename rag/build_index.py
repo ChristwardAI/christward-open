@@ -31,7 +31,10 @@ def title_of(passage: dict) -> str:
         names = dict.fromkeys([section["modern_book"], section["book"]])
         title = " / ".join(names) + (f" {section['chapter']}" if section["chapter"] else "")
         return f"{title}: {passage['heading']}" if passage.get("heading") else title
-    parts = [section.get(key) for key in ("title", "question_title", "article_title")]
+    keys = ("decree", "title", "question_title", "article_title")
+    parts = [section.get(key) for key in keys]
+    if passage["id"].startswith("trent/"):  # People name the council, but its texts don't.
+        parts.insert(0, "Council of Trent")
     return ". ".join(part for part in parts if part)
 
 

@@ -1,0 +1,1931 @@
+# Places where the web page's words differ from the old printing, which wins.
+# "page" is the printed page that shows the new words. The page image is 270
+# higher, so printed page 46 is image 316.
+#
+# Only words were compared, not capitals or most punctuation. A few plain misprints
+# in the old printing were left out where the web page already puts them right.
+
+[[corrections]]
+passage = "bull-of-indiction"
+field = "text"
+old = "an ecumenical council,"
+new = "an oecumenical council,"
+page = 2
+
+[[corrections]]
+passage = "bull-of-indiction"
+field = "text"
+old = "andwhereas"
+new = "and whereas"
+page = 3
+
+[[corrections]]
+passage = "bull-of-indiction"
+field = "text"
+old = "an ecumenical council;"
+new = "an oecumenical council;"
+page = 8
+
+[[corrections]]
+passage = "bull-of-indiction"
+field = "text"
+old = "an ecumenical and"
+new = "an oecumenical and"
+page = 8
+
+[[corrections]]
+passage = "bull-of-indiction"
+field = "text"
+old = "pleasure, 0"
+new = "pleasure, O"
+page = 8
+
+[[corrections]]
+passage = "bull-of-indiction"
+field = "text"
+old = "sacred, ecumenical"
+new = "sacred, oecumenical"
+page = 9
+
+[[corrections]]
+passage = "bull-of-indiction"
+field = "text"
+old = "com-modious"
+new = "commodious"
+page = 11
+
+[[corrections]]
+passage = "2/manner-of-living"
+field = "text"
+old = "ecumenical"
+new = "oecumenical"
+page = 13
+
+[[corrections]]
+passage = "2/manner-of-living"
+field = "text"
+old = "thanksgiving,"
+new = "thanksgivings,"
+page = 14
+
+[[corrections]]
+passage = "3/symbol-of-faith"
+field = "text"
+old = "ecumenical,"
+new = "oecumenical,"
+page = 15
+
+[[corrections]]
+passage = "3/symbol-of-faith"
+field = "text"
+old = "recognizing"
+new = "recognising"
+page = 16
+
+[[corrections]]
+passage = "3/symbol-of-faith"
+field = "text"
+old = "coucils,"
+new = "councils,"
+page = 16
+
+[[corrections]]
+passage = "3/next-session"
+field = "text"
+old = "ecumenical,"
+new = "oecumenical,"
+page = 17
+
+[[corrections]]
+passage = "4/canonical-scriptures"
+field = "text"
+old = "the Same three"
+new = "the same three"
+page = 17
+
+[[corrections]]
+passage = "4/canonical-scriptures"
+field = "text"
+old = "Apostolic Sec"
+new = "Apostolic See"
+page = 17
+
+[[corrections]]
+passage = "4/sacred-books"
+field = "text"
+old = "years,"
+new = "ages,"
+page = 19
+
+[[corrections]]
+passage = "4/sacred-books"
+field = "text"
+old = "hence forth"
+new = "henceforth"
+page = 21
+
+[[corrections]]
+passage = "5/original-sin/canon-3"
+field = "text"
+old = "propogation,"
+new = "propagation,"
+page = 22
+
+[[corrections]]
+passage = "5/original-sin/canon-3"
+field = "text"
+old = "justice, santification,"
+new = "justice, sanctification,"
+page = 22
+
+[[corrections]]
+passage = "5/original-sin/canon-3"
+field = "text"
+old = "of the church;"
+new = "of the Church;"
+page = 22
+
+[[corrections]]
+passage = "5/original-sin/canon-5"
+field = "text"
+old = "sin."
+new = "sin. And if any one is of a contrary sentiment, let him be anathema."
+page = 24
+
+[[corrections]]
+passage = "5/reformation/chapter-1"
+field = "text"
+old = "wherein of"
+new = "wherein if"
+page = 26
+
+[[corrections]]
+passage = "5/reformation/chapter-2"
+field = "text"
+old = "even-if"
+new = "even—if"
+page = 28
+
+[[corrections]]
+passage = "5/reformation/chapter-2"
+field = "text"
+old = "expedient-a"
+new = "expedient—a"
+page = 28
+
+[[corrections]]
+passage = "5/reformation/chapter-2"
+field = "text"
+old = "the delegate for"
+new = "the delegates for"
+page = 28
+
+[[corrections]]
+passage = "5/reformation/chapter-2"
+field = "text"
+old = "Questors-of"
+new = "Questors—of"
+page = 29
+
+[[corrections]]
+passage = "5/reformation/chapter-2"
+field = "text"
+old = "the bishop and"
+new = "the bishops and"
+page = 29
+
+[[corrections]]
+passage = "6/justification/chapter-1"
+field = "text"
+old = "Adam-having"
+new = "Adam—having"
+page = 31
+
+[[corrections]]
+passage = "6/justification/chapter-2"
+field = "text"
+old = "Son-who"
+new = "Son—who"
+page = 31
+
+[[corrections]]
+passage = "6/justification/chapter-2"
+field = "text"
+old = "promised-that"
+new = "promised—that"
+page = 31
+
+[[corrections]]
+passage = "6/justification/chapter-7"
+field = "text"
+old = "Church-agreeably"
+new = "Church—agreeably"
+page = 35
+
+[[corrections]]
+passage = "6/justification/chapter-7"
+field = "text"
+old = "apostles-previously"
+new = "apostles—previously"
+page = 35
+
+[[corrections]]
+passage = "6/justification/chapter-8"
+field = "text"
+old = "justification-whether"
+new = "justification—whether"
+page = 36
+
+[[corrections]]
+passage = "6/justification/chapter-8"
+field = "text"
+old = "works-merit"
+new = "works—merit"
+page = 36
+
+[[corrections]]
+passage = "6/justification/chapter-11"
+field = "text"
+old = "thou are"
+new = "thou art"
+page = 38
+
+[[corrections]]
+passage = "6/justification/chapter-11"
+field = "text"
+old = "obligated"
+new = "obliged"
+page = 38
+
+[[corrections]]
+passage = "6/justification/canon-13"
+field = "text"
+old = "disposition,"
+new = "indisposition,"
+page = 46
+
+[[corrections]]
+passage = "6/justification/canon-23"
+field = "text"
+old = "lf"
+new = "If"
+page = 47
+
+[[corrections]]
+passage = "6/justification/canon-25"
+field = "text"
+old = "or-which"
+new = "or—which"
+page = 47
+
+[[corrections]]
+passage = "6/justification/canon-25"
+field = "text"
+old = "still-mortally,"
+new = "still—mortally,"
+page = 47
+
+[[corrections]]
+passage = "6/justification/canon-28"
+field = "text"
+old = "Chris taught;"
+new = "Christian;"
+page = 48
+
+[[corrections]]
+passage = "6/justification/canon-29"
+field = "text"
+old = "Church-instructed"
+new = "Church—instructed"
+page = 48
+
+[[corrections]]
+passage = "6/justification/canon-29"
+field = "text"
+old = "Apostles-has"
+new = "Apostles—has"
+page = 48
+
+[[corrections]]
+passage = "6/justification/canon-29"
+field = "text"
+old = "taugh;"
+new = "taught;"
+page = 48
+
+[[corrections]]
+passage = "6/justification/canon-33"
+field = "text"
+old = "saith,that,by"
+new = "saith, that, by"
+page = 49
+
+[[corrections]]
+passage = "6/justification/canon-33"
+field = "text"
+old = "inset"
+new = "set"
+page = 49
+
+[[corrections]]
+passage = "6/reformation/chapter-1"
+field = "text"
+old = "who-as"
+new = "who—as"
+page = 50
+
+[[corrections]]
+passage = "6/reformation/chapter-1"
+field = "text"
+old = "lamented-forgetful"
+new = "lamented—forgetful"
+page = 50
+
+[[corrections]]
+passage = "6/reformation/chapter-5"
+field = "text"
+old = "regard to"
+new = "regard of"
+page = 53
+
+[[corrections]]
+passage = "6/reformation/chapter-5"
+field = "text"
+old = "ipso facto"
+new = "ipso jure"
+page = 53
+
+[[corrections]]
+passage = "7/sacraments/canon-2"
+field = "text"
+old = "sacramnets"
+new = "sacraments"
+page = 54
+
+[[corrections]]
+passage = "7/sacraments/canon-4"
+field = "text"
+old = "ineed"
+new = "indeed"
+page = 54
+
+[[corrections]]
+passage = "7/sacraments/canon-9"
+field = "text"
+old = "sacrments,"
+new = "sacraments,"
+page = 55
+
+[[corrections]]
+passage = "7/sacraments/canon-9"
+field = "text"
+old = "indelible Sign,"
+new = "indelible sign,"
+page = 55
+
+[[corrections]]
+passage = "7/baptism/canon-9"
+field = "text"
+old = "resemblance"
+new = "remembrance"
+page = 57
+
+[[corrections]]
+passage = "7/baptism/canon-13"
+field = "text"
+old = "bapized"
+new = "baptized"
+page = 57
+
+[[corrections]]
+passage = "7/reformation/chapter-1"
+field = "text"
+old = "born of lawful"
+new = "born of a lawful"
+page = 58
+
+[[corrections]]
+passage = "7/reformation/chapter-3"
+field = "text"
+old = "IIl.,"
+new = "III.,"
+page = 59
+
+[[corrections]]
+passage = "7/reformation/chapter-5"
+field = "text"
+old = "benfices"
+new = "benefices"
+page = 60
+
+[[corrections]]
+passage = "7/reformation/chapter-8"
+field = "text"
+old = "of the Cure"
+new = "of the cure"
+page = 62
+
+[[corrections]]
+passage = "7/reformation/chapter-10"
+field = "text"
+old = "ecclesistical"
+new = "ecclesiastical"
+page = 63
+
+[[corrections]]
+passage = "7/reformation/chapter-11"
+field = "text"
+old = "cause-which"
+new = "cause—which"
+page = 63
+
+[[corrections]]
+passage = "7/reformation/chapter-11"
+field = "text"
+old = "letters-why"
+new = "letters—why"
+page = 63
+
+[[corrections]]
+passage = "7/bull-of-transfer"
+field = "text"
+old = "when soever"
+new = "whensoever"
+page = 66
+
+[[corrections]]
+passage = "7/bull-of-transfer"
+field = "text"
+old = "more Convenient,"
+new = "more convenient,"
+page = 66
+
+[[corrections]]
+passage = "7/bull-of-transfer"
+field = "text"
+old = "safe City,"
+new = "safe city,"
+page = 66
+
+[[corrections]]
+passage = "7/bull-of-transfer"
+field = "text"
+old = "sity"
+new = "city"
+page = 66
+
+[[corrections]]
+passage = "7/bull-of-transfer"
+field = "text"
+old = "apostolical Constitutions"
+new = "apostolical constitutions"
+page = 67
+
+[[corrections]]
+passage = "9/prorogation"
+field = "text"
+old = "opportunie,"
+new = "opportune,"
+page = 69
+
+[[corrections]]
+passage = "12/decree"
+field = "text"
+old = "requirements"
+new = "requirement"
+page = 74
+
+[[corrections]]
+passage = "13/eucharist/introduction"
+field = "text"
+old = "mentally"
+new = "mutually"
+page = 75
+
+[[corrections]]
+passage = "13/eucharist/chapter-1"
+field = "text"
+old = "contentions"
+new = "contentious"
+page = 76
+
+[[corrections]]
+passage = "13/eucharist/chapter-2"
+field = "text"
+old = "sacrement"
+new = "sacrament"
+page = 77
+
+[[corrections]]
+passage = "13/eucharist/chapter-7"
+field = "text"
+old = "recall"
+new = "recal"
+page = 80
+
+[[corrections]]
+passage = "13/eucharist/canon-2"
+field = "text"
+old = "Blood-the species Only"
+new = "Blood—the species only"
+page = 82
+
+[[corrections]]
+passage = "13/eucharist/canon-2"
+field = "text"
+old = "remaining-which"
+new = "remaining—which"
+page = 82
+
+[[corrections]]
+passage = "13/eucharist/canon-8"
+field = "text"
+old = "lf"
+new = "If"
+page = 83
+
+[[corrections]]
+passage = "13/eucharist/canon-11"
+field = "text"
+old = "lf"
+new = "If"
+page = 84
+
+[[corrections]]
+passage = "13/reformation/chapter-1"
+field = "text"
+old = "lenit;"
+new = "lenity;"
+page = 85
+
+[[corrections]]
+passage = "13/reformation/chapter-1"
+field = "text"
+old = "distempers"
+new = "distemper"
+page = 85
+
+[[corrections]]
+passage = "13/reformation/chapter-2"
+field = "text"
+old = "appeal-where"
+new = "appeal—where"
+page = 86
+
+[[corrections]]
+passage = "13/reformation/chapter-2"
+field = "text"
+old = "appeal-from"
+new = "appeal—from"
+page = 86
+
+[[corrections]]
+passage = "13/reformation/chapter-4"
+field = "text"
+old = "others"
+new = "other"
+page = 87
+
+[[corrections]]
+passage = "13/reformation/chapter-6"
+field = "text"
+old = "fear which"
+new = "fear of which"
+page = 88
+
+[[corrections]]
+passage = "13/reformation/chapter-6"
+field = "text"
+old = "compelled-both"
+new = "compelled—both"
+page = 88
+
+[[corrections]]
+passage = "13/reformation/chapter-6"
+field = "text"
+old = "Church-to"
+new = "Church—to"
+page = 88
+
+[[corrections]]
+passage = "13/reformation/chapter-6"
+field = "text"
+old = "forced-not"
+new = "forced—not"
+page = 88
+
+[[corrections]]
+passage = "13/reformation/chapter-6"
+field = "text"
+old = "dignity-to"
+new = "dignity—to"
+page = 88
+
+[[corrections]]
+passage = "14/penance/chapter-1"
+field = "text"
+old = "sins But because"
+new = "sins. But because"
+page = 92
+
+[[corrections]]
+passage = "14/penance/chapter-1"
+field = "text"
+old = "in deed"
+new = "indeed"
+page = 93
+
+[[corrections]]
+passage = "14/penance/chapter-1"
+field = "text"
+old = "neccessary,"
+new = "necessary,"
+page = 93
+
+[[corrections]]
+passage = "14/penance/chapter-1"
+field = "text"
+old = "apostoles, reconmending"
+new = "apostles, recommending"
+page = 93
+
+[[corrections]]
+passage = "14/penance/chapter-1"
+field = "text"
+old = "penitance"
+new = "penitence"
+page = 93
+
+[[corrections]]
+passage = "14/penance/chapter-1"
+field = "text"
+old = "re ceiving"
+new = "receiving"
+page = 93
+
+[[corrections]]
+passage = "14/penance/chapter-1"
+field = "text"
+old = "an nouncing"
+new = "announcing"
+page = 93
+
+[[corrections]]
+passage = "14/penance/chapter-1"
+field = "text"
+old = "saying Receive ye"
+new = "saying, Receive ye"
+page = 93
+
+[[corrections]]
+passage = "14/penance/chapter-2"
+field = "text"
+old = "Church-but"
+new = "Church—but"
+page = 94
+
+[[corrections]]
+passage = "14/penance/chapter-3"
+field = "text"
+old = "neces sary"
+new = "necessary"
+page = 95
+
+[[corrections]]
+passage = "14/penance/chapter-3"
+field = "text"
+old = "exceed ing"
+new = "exceeding"
+page = 95
+
+[[corrections]]
+passage = "14/penance/chapter-4"
+field = "text"
+old = "remissions"
+new = "remission"
+page = 96
+
+[[corrections]]
+passage = "14/penance/chapter-5"
+field = "text"
+old = "humi liation,"
+new = "humiliation,"
+page = 99
+
+[[corrections]]
+passage = "14/penance/chapter-5"
+field = "text"
+old = "it very"
+new = "it be very"
+page = 99
+
+[[corrections]]
+passage = "14/penance/chapter-6"
+field = "text"
+old = "the m,"
+new = "them,"
+page = 100
+
+[[corrections]]
+passage = "14/penance/chapter-6"
+field = "text"
+old = "retained,were"
+new = "retained, were"
+page = 100
+
+[[corrections]]
+passage = "14/penance/chapter-6"
+field = "text"
+old = "care fully"
+new = "carefully"
+page = 101
+
+[[corrections]]
+passage = "14/penance/chapter-7"
+field = "text"
+old = "ordered-but"
+new = "ordered—but"
+page = 101
+
+[[corrections]]
+passage = "14/penance/chapter-8"
+field = "text"
+old = "sat is fac tion,"
+new = "satisfaction,"
+page = 102
+
+[[corrections]]
+passage = "14/penance/chapter-8"
+field = "text"
+old = "the Jay"
+new = "the day"
+page = 102
+
+[[corrections]]
+passage = "14/penance/chapter-8"
+field = "text"
+old = "men 's"
+new = "men's"
+page = 103
+
+[[corrections]]
+passage = "14/penance/chapter-8"
+field = "text"
+old = "thought, by"
+new = "thought, that, by"
+page = 103
+
+[[corrections]]
+passage = "14/penance/chapter-8"
+field = "text"
+old = "a new o be the est penance, as to Fake away"
+new = "a new life to be the best penance, as to take away"
+page = 104
+
+[[corrections]]
+passage = "14/extreme-unction/chapter-1"
+field = "text"
+old = "whose"
+new = "those"
+page = 105
+
+[[corrections]]
+passage = "14/extreme-unction/chapter-3"
+field = "text"
+old = "Cod,"
+new = "God,"
+page = 106
+
+[[corrections]]
+passage = "14/penance/canon-2"
+field = "text"
+old = "two Sacraments"
+new = "two sacraments"
+page = 107
+
+[[corrections]]
+passage = "14/penance/canon-3"
+field = "text"
+old = "the Sacrament"
+new = "the sacrament"
+page = 107
+
+[[corrections]]
+passage = "14/penance/canon-3"
+field = "text"
+old = "sacra ment,"
+new = "sacrament,"
+page = 107
+
+[[corrections]]
+passage = "14/penance/canon-7"
+field = "text"
+old = "Decalogtie,"
+new = "Decalogue,"
+page = 108
+
+[[corrections]]
+passage = "14/penance/canon-8"
+field = "text"
+old = "con fess"
+new = "confess"
+page = 109
+
+[[corrections]]
+passage = "14/penance/canon-14"
+field = "text"
+old = "satisfaction,"
+new = "satisfactions,"
+page = 110
+
+[[corrections]]
+passage = "14/penance/canon-14"
+field = "text"
+old = "enitents"
+new = "penitents"
+page = 110
+
+[[corrections]]
+passage = "14/extreme-unction/canon-2"
+field = "text"
+old = "comfort(h)"
+new = "comfort"
+page = 110
+
+[[corrections]]
+passage = "14/extreme-unction/canon-2"
+field = "text"
+old = "Cures;"
+new = "cures;"
+page = 110
+
+[[corrections]]
+passage = "14/extreme-unction/canon-4"
+field = "text"
+old = "this Cause"
+new = "this cause"
+page = 111
+
+[[corrections]]
+passage = "14/reformation/introduction"
+field = "text"
+old = "ocecumenical"
+new = "oecumenical"
+page = 112
+
+[[corrections]]
+passage = "14/reformation/chapter-6"
+field = "text"
+old = "need ful"
+new = "needful"
+page = 116
+
+[[corrections]]
+passage = "14/reformation/chapter-7"
+field = "text"
+old = "altar, (q)"
+new = "altar,"
+page = 117
+
+[[corrections]]
+passage = "14/reformation/chapter-7"
+field = "text"
+old = "taking"
+new = "taken"
+page = 118
+
+[[corrections]]
+passage = "14/reformation/chapter-8"
+field = "text"
+old = "crime"
+new = "crimes"
+page = 118
+
+[[corrections]]
+passage = "14/reformation/chapter-14"
+field = "text"
+old = "beholden"
+new = "be holden"
+page = 120
+
+[[corrections]]
+passage = "15/prorogation"
+field = "text"
+old = "touchingreligion,and"
+new = "touching religion, and"
+page = 121
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "ocecumenical"
+new = "oecumenical"
+page = 122
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "ten our"
+new = "tenour"
+page = 122
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "what-ever,"
+new = "whatever,"
+page = 123
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "aiid"
+new = "and"
+page = 123
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "laiiguage"
+new = "language"
+page = 123
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "mayjustlyapprove"
+new = "may justly approve"
+page = 124
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "commend-the"
+new = "commend—the"
+page = 124
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "of ten"
+new = "often"
+page = 124
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "stiffer"
+new = "suffer"
+page = 125
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "niost"
+new = "most"
+page = 125
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "forbid—the forms"
+new = "forefend—the form"
+page = 125
+
+[[corrections]]
+passage = "15/safe-conduct"
+field = "text"
+old = "safe- conduct"
+new = "safe-conduct"
+page = 125
+
+[[corrections]]
+passage = "16/suspension"
+field = "text"
+old = "Marcellsu"
+new = "Marcellus"
+page = 126
+
+[[corrections]]
+passage = "16/suspension"
+field = "text"
+old = "ocecumenical"
+new = "oecumenical"
+page = 126
+
+[[corrections]]
+passage = "16/suspension"
+field = "text"
+old = "concurse"
+new = "concourse"
+page = 126
+
+[[corrections]]
+passage = "16/suspension"
+field = "text"
+old = "ocecumenial"
+new = "oecumenical"
+page = 127
+
+[[corrections]]
+passage = "16/suspension"
+field = "text"
+old = "be fore"
+new = "before"
+page = 127
+
+[[corrections]]
+passage = "16/suspension"
+field = "text"
+old = "Iloliness,"
+new = "Holiness,"
+page = 127
+
+[[corrections]]
+passage = "16/suspension"
+field = "text"
+old = "Aposotlic"
+new = "Apostolic"
+page = 127
+
+[[corrections]]
+passage = "16/bull-of-celebration"
+field = "text"
+old = "perpeual"
+new = "perpetual"
+page = 128
+
+[[corrections]]
+passage = "16/bull-of-celebration"
+field = "text"
+old = "ocecumenical"
+new = "oecumenical"
+page = 128
+
+[[corrections]]
+passage = "16/bull-of-celebration"
+field = "text"
+old = "transferred it"
+new = "transferred It"
+page = 128
+
+[[corrections]]
+passage = "16/bull-of-celebration"
+field = "text"
+old = "Trent But,"
+new = "Trent. But,"
+page = 128
+
+[[corrections]]
+passage = "16/bull-of-celebration"
+field = "text"
+old = "pre-served"
+new = "preserved"
+page = 129
+
+[[corrections]]
+passage = "16/bull-of-celebration"
+field = "text"
+old = "the Universal Church, and relying"
+new = "the Universal Church, with the advice and assent of our said venerable brethren, and relying"
+page = 129
+
+[[corrections]]
+passage = "17/celebration"
+field = "text"
+old = "ocecumenical,"
+new = "oecumenical,"
+page = 132
+
+[[corrections]]
+passage = "17/celebration"
+field = "text"
+old = "day-being"
+new = "day—being"
+page = 132
+
+[[corrections]]
+passage = "17/celebration"
+field = "text"
+old = "Peter-according"
+new = "Peter—according"
+page = 132
+
+[[corrections]]
+passage = "18/choice-of-books"
+field = "text"
+old = "unto tke"
+new = "unto the"
+page = 133
+
+[[corrections]]
+passage = "18/choice-of-books"
+field = "text"
+old = "is Contained,"
+new = "is contained,"
+page = 133
+
+[[corrections]]
+passage = "18/choice-of-books"
+field = "text"
+old = "Cod,"
+new = "God,"
+page = 134
+
+[[corrections]]
+passage = "18/choice-of-books"
+field = "text"
+old = "thoir"
+new = "their"
+page = 134
+
+[[corrections]]
+passage = "18/choice-of-books"
+field = "text"
+old = "called, lit"
+new = "called, in"
+page = 134
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "ocecumenical"
+new = "oecumenical"
+page = 135
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "designated,—to Come freely"
+new = "designated,—to come freely"
+page = 135
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "whensover"
+new = "whensoever"
+page = 136
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "such Crime"
+new = "such crime"
+page = 137
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "form, Conditions,"
+new = "form, conditions,"
+page = 137
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "of the City of"
+new = "of the city of"
+page = 137
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "any plaCes"
+new = "any places"
+page = 137
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "the Care of"
+new = "the care of"
+page = 137
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "pro tection"
+new = "protection"
+page = 137
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "for fend-the"
+new = "forefend—the"
+page = 138
+
+[[corrections]]
+passage = "18/safe-conduct"
+field = "text"
+old = "or Contrary"
+new = "or contrary"
+page = 138
+
+[[corrections]]
+passage = "18/safe-conduct-extension"
+field = "text"
+old = "provinces, Cities,"
+new = "provinces, cities,"
+page = 138
+
+[[corrections]]
+passage = "19/prorogation"
+field = "text"
+old = "ocecumenical"
+new = "oecumenical"
+page = 138
+
+[[corrections]]
+passage = "19/prorogation"
+field = "text"
+old = "the Same Legatesof"
+new = "the same Legates of"
+page = 138
+
+[[corrections]]
+passage = "19/prorogation"
+field = "text"
+old = "cerain"
+new = "certain"
+page = 139
+
+[[corrections]]
+passage = "20/prorogation"
+field = "text"
+old = "ocecumenical"
+new = "oecumenical"
+page = 139
+
+[[corrections]]
+passage = "21/communion/introduction"
+field = "text"
+old = "ocecumenical"
+new = "oecumenical"
+page = 140
+
+[[corrections]]
+passage = "21/communion/introduction"
+field = "text"
+old = "com-munion"
+new = "communion"
+page = 140
+
+[[corrections]]
+passage = "21/communion/introduction"
+field = "text"
+old = "faithful in"
+new = "faithful of"
+page = 140
+
+[[corrections]]
+passage = "21/communion/chapter-1"
+field = "text"
+old = "the Son of Man"
+new = "the Son of man"
+page = 141
+
+[[corrections]]
+passage = "21/communion/chapter-1"
+field = "text"
+old = "(lie"
+new = "the"
+page = 141
+
+[[corrections]]
+passage = "21/communion/chapter-2"
+field = "text"
+old = "plea sure,"
+new = "pleasure,"
+page = 142
+
+[[corrections]]
+passage = "21/communion/chapter-4"
+field = "text"
+old = "by th by"
+new = "by"
+page = 143
+
+[[corrections]]
+passage = "21/communion/canon-1"
+field = "text"
+old = "not consecrating;"
+new = "of the Eucharist;"
+page = 143
+
+[[corrections]]
+passage = "21/communion/canon-2"
+field = "text"
+old = "be be"
+new = "be"
+page = 143
+
+[[corrections]]
+passage = "21/communion/canon-3"
+field = "text"
+old = "that-as"
+new = "that—as"
+page = 143
+
+[[corrections]]
+passage = "21/reformation/chapter-1"
+field = "text"
+old = "receive thc"
+new = "receive the"
+page = 145
+
+[[corrections]]
+passage = "21/reformation/chapter-1"
+field = "text"
+old = "notary, Can"
+new = "notary, can"
+page = 145
+
+[[corrections]]
+passage = "21/reformation/chapter-7"
+field = "text"
+old = "patronage-from"
+new = "patronage—from"
+page = 149
+
+[[corrections]]
+passage = "21/reformation/chapter-8"
+field = "text"
+old = "Secular-in"
+new = "Secular—in"
+page = 150
+
+[[corrections]]
+passage = "21/reformation/chapter-8"
+field = "text"
+old = "all appeals,"
+new = "all Appeals,"
+page = 151
+
+[[corrections]]
+passage = "22/mass/introduction"
+field = "text"
+old = "Apostolic Sec"
+new = "Apostolic See"
+page = 152
+
+[[corrections]]
+passage = "22/mass/chapter-1"
+field = "text"
+old = "offer (it);"
+new = "offer;"
+page = 154
+
+[[corrections]]
+passage = "22/mass/chapter-2"
+field = "text"
+old = "propritiatory"
+new = "propitiatory"
+page = 154
+
+[[corrections]]
+passage = "22/mass/chapter-2"
+field = "text"
+old = "agreebly"
+new = "agreeably"
+page = 155
+
+[[corrections]]
+passage = "22/mass/canon-1"
+field = "text"
+old = "sacriflce"
+new = "sacrifice"
+page = 158
+
+[[corrections]]
+passage = "22/celebration-of-mass"
+field = "text"
+old = "Corruption"
+new = "corruption"
+page = 160
+
+[[corrections]]
+passage = "22/reformation/introduction"
+field = "text"
+old = "ecumenical"
+new = "oecumenical"
+page = 162
+
+[[corrections]]
+passage = "22/reformation/chapter-2"
+field = "text"
+old = "conciences"
+new = "consciences"
+page = 163
+
+[[corrections]]
+passage = "22/reformation/chapter-3"
+field = "text"
+old = "the constitution"
+new = "the constitutions"
+page = 164
+
+[[corrections]]
+passage = "22/chalice"
+field = "text"
+old = "in that case, for reasons"
+new = "in case that, for reasons"
+page = 170
+
+[[corrections]]
+passage = "23/order/chapter-2"
+field = "text"
+old = "subdeavonship"
+new = "subdeaconship"
+page = 171
+
+[[corrections]]
+passage = "23/order/chapter-3"
+field = "text"
+old = "love of"
+new = "love and of"
+page = 172
+
+[[corrections]]
+passage = "23/order/chapter-4"
+field = "text"
+old = "indiscrimately"
+new = "indiscriminately"
+page = 172
+
+[[corrections]]
+passage = "23/order/chapter-4"
+field = "text"
+old = "faithful in"
+new = "faithful of"
+page = 173
+
+[[corrections]]
+passage = "23/reformation/chapter-1"
+field = "text"
+old = "periol,"
+new = "peril,"
+page = 176
+
+[[corrections]]
+passage = "23/reformation/chapter-8"
+field = "text"
+old = "the time"
+new = "the times"
+page = 181
+
+[[corrections]]
+passage = "23/reformation/chapter-8"
+field = "text"
+old = "churches,"
+new = "church,"
+page = 181
+
+[[corrections]]
+passage = "23/reformation/chapter-10"
+field = "text"
+old = "considered"
+new = "contained"
+page = 182
+
+[[corrections]]
+passage = "23/reformation/chapter-12"
+field = "text"
+old = "age;"
+new = "his age;"
+page = 183
+
+[[corrections]]
+passage = "23/reformation/chapter-18"
+field = "text"
+old = "Wereas"
+new = "Whereas"
+page = 187
+
+[[corrections]]
+passage = "23/reformation/chapter-18"
+field = "text"
+old = "ordain-with"
+new = "ordain—with"
+page = 188
+
+[[corrections]]
+passage = "23/reformation/chapter-18"
+field = "text"
+old = "himself-as"
+new = "himself—as"
+page = 188
+
+[[corrections]]
+passage = "23/reformation/chapter-18"
+field = "text"
+old = "exemptions-even"
+new = "exemptions—even"
+page = 190
+
+[[corrections]]
+passage = "23/reformation/chapter-18"
+field = "text"
+old = "derogation-any"
+new = "derogation—any"
+page = 190
+
+[[corrections]]
+passage = "23/reformation/chapter-18"
+field = "text"
+old = "noniminate"
+new = "nominate"
+page = 191
+
+[[corrections]]
+passage = "24/matrimony/canon-9"
+field = "text"
+old = "no thing"
+new = "nothing"
+page = 195
+
+[[corrections]]
+passage = "24/reformation-of-marriage/chapter-1"
+field = "text"
+old = "III., it ordains"
+new = "III., It ordains"
+page = 197
+
+[[corrections]]
+passage = "24/reformation-of-marriage/chapter-1"
+field = "text"
+old = "shall-even"
+new = "shall—even"
+page = 198
+
+[[corrections]]
+passage = "24/reformation-of-marriage/chapter-6"
+field = "text"
+old = "abduced"
+new = "abducer"
+page = 202
+
+[[corrections]]
+passage = "24/reformation-of-marriage/chapter-10"
+field = "text"
+old = "allows marriage"
+new = "allows marriages"
+page = 204
+
+[[corrections]]
+passage = "24/reformation/chapter-1"
+field = "text"
+old = "regards the persons to"
+new = "regards the person to"
+page = 206
+
+[[corrections]]
+passage = "24/reformation/chapter-1"
+field = "text"
+old = "cardinal-who"
+new = "cardinal—who"
+page = 206
+
+[[corrections]]
+passage = "24/reformation/chapter-1"
+field = "text"
+old = "consistory-aided"
+new = "consistory—aided"
+page = 206
+
+[[corrections]]
+passage = "24/reformation/chapter-1"
+field = "text"
+old = "cardinals-even"
+new = "cardinals—even"
+page = 207
+
+[[corrections]]
+passage = "24/reformation/chapter-3"
+field = "text"
+old = "Councils"
+new = "Council"
+page = 210
+
+[[corrections]]
+passage = "24/reformation/chapter-4"
+field = "text"
+old = "devine"
+new = "divine"
+page = 211
+
+[[corrections]]
+passage = "24/reformation/chapter-5"
+field = "text"
+old = "heresy-which"
+new = "heresy—which"
+page = 212
+
+[[corrections]]
+passage = "24/reformation/chapter-5"
+field = "text"
+old = "forfend-which"
+new = "forefend—which"
+page = 212
+
+[[corrections]]
+passage = "24/reformation/chapter-9"
+field = "text"
+old = "bishop-as"
+new = "bishop—as"
+page = 215
+
+[[corrections]]
+passage = "24/reformation/chapter-9"
+field = "text"
+old = "See-whose"
+new = "See—whose"
+page = 215
+
+[[corrections]]
+passage = "24/reformation/chapter-11"
+field = "text"
+old = "what soever,"
+new = "whatsoever,"
+page = 216
+
+[[corrections]]
+passage = "24/reformation/chapter-12"
+field = "text"
+old = "year-saving,"
+new = "year—saving,"
+page = 218
+
+[[corrections]]
+passage = "24/reformation/chapter-12"
+field = "text"
+old = "service-otherwise"
+new = "service—otherwise"
+page = 218
+
+[[corrections]]
+passage = "24/reformation/chapter-12"
+field = "text"
+old = "onehalf"
+new = "one half"
+page = 218
+
+[[corrections]]
+passage = "24/reformation/chapter-12"
+field = "text"
+old = "con- stitutions"
+new = "constitutions"
+page = 218
+
+[[corrections]]
+passage = "24/reformation/chapter-12"
+field = "text"
+old = "gaines;"
+new = "games;"
+page = 219
+
+[[corrections]]
+passage = "24/reformation/chapter-13"
+field = "text"
+old = "aind"
+new = "and"
+page = 221
+
+[[corrections]]
+passage = "24/reformation/chapter-20"
+field = "text"
+old = "property"
+new = "poverty"
+page = 230
+
+[[corrections]]
+passage = "24/reformation/chapter-20"
+field = "text"
+old = "they have"
+new = "they may have"
+page = 230
+
+[[corrections]]
+passage = "25/saints-and-images"
+field = "text"
+old = "regard to"
+new = "regard of"
+page = 236
+
+[[corrections]]
+passage = "25/regulars-and-nuns/chapter-1"
+field = "text"
+old = "doth enjoin,"
+new = "doth injoin,"
+page = 237
+
+[[corrections]]
+passage = "25/regulars-and-nuns/chapter-3"
+field = "text"
+old = "amid"
+new = "and"
+page = 239
+
+[[corrections]]
+passage = "25/regulars-and-nuns/chapter-11"
+field = "text"
+old = "Superiors or"
+new = "Superiors of"
+page = 245
+
+[[corrections]]
+passage = "25/regulars-and-nuns/chapter-20"
+field = "text"
+old = "sub-prior"
+new = "sub-priors"
+page = 251
+
+[[corrections]]
+passage = "25/reformation/chapter-1"
+field = "text"
+old = "recom mends"
+new = "recommends"
+page = 254
+
+[[corrections]]
+passage = "25/reformation/chapter-3"
+field = "text"
+old = "yet it is to be used"
+new = "yet is it to be used"
+page = 256
+
+[[corrections]]
+passage = "25/reformation/chapter-3"
+field = "text"
+old = "excomnunication"
+new = "excommunication"
+page = 257
+
+[[corrections]]
+passage = "25/reformation/chapter-7"
+field = "text"
+old = "coajutor"
+new = "coadjutor"
+page = 262
+
+[[corrections]]
+passage = "25/reformation/chapter-8"
+field = "text"
+old = "admonished be"
+new = "admonished by"
+page = 263
+
+[[corrections]]
+passage = "25/reformation/chapter-9"
+field = "text"
+old = "universities, which"
+new = "universities, by which"
+page = 264
+
+[[corrections]]
+passage = "25/reformation/chapter-9"
+field = "text"
+old = "unless-besides"
+new = "unless—besides"
+page = 264
+
+[[corrections]]
+passage = "25/reformation/chapter-9"
+field = "text"
+old = "regard to"
+new = "regard of"
+page = 264
+
+[[corrections]]
+passage = "25/reformation/chapter-9"
+field = "text"
+old = "to wholly"
+new = "to be wholly"
+page = 265
+
+[[corrections]]
+passage = "25/reformation/chapter-9"
+field = "text"
+old = "institution belong"
+new = "institution belongs"
+page = 265
+
+[[corrections]]
+passage = "25/reformation/chapter-11"
+field = "text"
+old = "privelege"
+new = "privilege"
+page = 268
+
+[[corrections]]
+passage = "25/reformation/chapter-11"
+field = "text"
+old = "ecclesiastiscal"
+new = "ecclesiastical"
+page = 268
+
+[[corrections]]
+passage = "25/reformation/chapter-15"
+field = "text"
+old = "any other"
+new = "any others"
+page = 272
+
+[[corrections]]
+passage = "25/reformation/chapter-18"
+field = "text"
+old = "of law,"
+new = "of the law,"
+page = 274
+
+[[corrections]]
+passage = "25/reformation/chapter-19"
+field = "text"
+old = "ease"
+new = "case"
+page = 275
+
+[[corrections]]
+passage = "25/indulgences"
+field = "text"
+old = "ecclesastical"
+new = "ecclesiastical"
+page = 278
+
+[[corrections]]
+passage = "25/indulgences"
+field = "text"
+old = "what soever"
+new = "whatsoever"
+page = 278
+
+[[corrections]]
+passage = "25/indulgences"
+field = "text"
+old = "that this"
+new = "that thus"
+page = 278
+
+[[corrections]]
+passage = "25/receiving-the-decrees"
+field = "text"
+old = "which it has"
+new = "which It has"
+page = 280
+
+[[corrections]]
+passage = "25/acclamations"
+field = "text"
+old = "Soveriegn"
+new = "Sovereign"
+page = 282
+
+[[corrections]]
+passage = "25/acclamations"
+field = "text"
+old = "presidents of"
+new = "presidents in"
+page = 282
+
+[[corrections]]
+passage = "confirmation-of-the-council"
+field = "text"
+old = "takein"
+new = "taken"
+page = 284
+
+[[corrections]]
+passage = "bull-of-confirmation"
+field = "text"
+old = "procure time"
+new = "procure the"
+page = 285
+
+[[corrections]]
+passage = "bull-of-confirmation"
+field = "text"
+old = "Christiain"
+new = "Christian"
+page = 285
+
+[[corrections]]
+passage = "bull-of-confirmation"
+field = "text"
+old = "deprivaiton,"
+new = "deprivation,"
+page = 287
+
+[[corrections]]
+passage = "bull-of-confirmation"
+field = "text"
+old = "honor"
+new = "honour"
+page = 288
+
+[[corrections]]
+passage = "bull-of-confirmation"
+field = "text"
+old = "regard to"
+new = "regard of"
+page = 288

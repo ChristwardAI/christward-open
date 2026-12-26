@@ -8,6 +8,7 @@ Catholic texts with recorded sources and rights, split into passages that can be
 | [Baltimore Catechism No. 3](baltimore-3/work.toml) | 1,400 questions and answers, including all 421 of No. 2 | The [Benziger edition](https://archive.org/details/catechismofchris00unse) of 1921 |
 | [Douay-Rheims Bible](douay-rheims/work.toml) | 73 books and 35,804 verses, with 3,174 other passages such as notes and summaries | The [John Murphy printing](https://archive.org/details/holybibletransla00balt) of 1914, and another of about 1912 |
 | [*Summa Theologica*](summa/work.toml) | 512 questions and 2,669 articles, in 24,391 passages | [London printings](summa/README.md#the-printings) of 1916 to 1929 |
+| [Council of Trent](trent/work.toml) | 131 canons, 209 chapters and 72 other passages from all 25 sessions | The [Dolman printing](https://archive.org/details/TheCanonsAndDecrees) of 1848 |
 
 These are historic texts. Church law and practice have changed since they were written, and a passage without a note has not necessarily been checked against current teaching. The notes were written and checked by AI, not by clergy or a theologian. They have no religious authority.
 
@@ -18,7 +19,7 @@ These are historic texts. Church law and practice have changed since they were w
 | `work.toml` | Title, edition, digital copy, rights and what was left out |
 | `source/` | The downloaded text, without the distributor's header and license, or later wording whose rights are unknown. Do not edit it |
 | `corrections.toml` | Each place where the digital copy was changed to match an old printing, with the page that shows it |
-| `repairs.toml` | For the *Summa* and Baltimore Catechism No. 3: slips in the digital copy that are put right before the text is split |
+| `repairs.toml` | For the *Summa*, Baltimore Catechism No. 3 and the Council of Trent: slips in the digital copy that are put right before the text is split |
 | `notes.toml` | Notes on passages that a later source changes or completes |
 | `passages/` | The result, one passage per line. The Bible has one file per book, and the *Summa* one per part. Made by the script, so do not edit it |
 
@@ -35,11 +36,12 @@ uv run pytest
 |---|---|
 | `id` | Permanent id, such as `baltimore-2/257` |
 | `label` | The citation to show people |
-| `section` | Where the passage is: the lesson (with no number for the prayers at the front of No. 3), or the book and chapter with the modern book name and Psalm number, or the part, question and article with their titles |
+| `section` | Where the passage is: the lesson (with no number for the prayers at the front of No. 3), or the book and chapter with the modern book name and Psalm number, or the part, question and article with their titles, or the council's session, when it was held, the decree and the chapter's title |
 | `question`, `answer` | A catechism passage's text, with corrections applied |
 | `also_in` | For a question of Baltimore Catechism No. 3 that is also in No. 2, its id there |
-| `text` | The text of a passage from the Bible or the *Summa*, with corrections applied |
-| `kind` | What the passage is, listed below for [the Bible](#scripture-and-the-editors-words) and [the *Summa*](#aquinas-and-the-views-he-answers) |
+| `text` | The text of a passage from the Bible, the *Summa* or the council, with corrections applied |
+| `kind` | What the passage is, listed below for [the Bible](#scripture-and-the-editors-words), [the *Summa*](#aquinas-and-the-views-he-answers) and [the council](#the-councils-teaching-and-what-it-condemns) |
+| `about` | For the council: `doctrine`, `reform` (rules for the Church's life) or `procedure` (the council's own business) |
 | `heading` | A heading printed just above a Bible passage, if there is one |
 | `after` | For a footnote in the *Summa*, the words it follows |
 | `corrected` | True if a correction changed this passage |
@@ -80,6 +82,19 @@ An article in the *Summa* starts with views that Aquinas goes on to answer. Each
 The parts are written `1`, `1-2`, `2-2` and `3` in ids.
 
 [How the Summa was checked](summa/README.md) has the method, the results and the known gaps.
+
+## The council's teaching and what it condemns
+
+| `kind` | What it is | Example id |
+|---|---|---|
+| `canon` | A condemnation. **What follows "saith" is condemned, but what follows "denieth" is the council's teaching.** Never quote it without "let him be anathema" | `trent/6/justification/canon-9` |
+| `chapter` | The council's own teaching, or a rule if `about` is `reform` | `trent/6/justification/chapter-7` |
+| `introduction` | The words before a decree's first chapter or canon | `trent/6/justification/introduction` |
+| `decree` | A decree without chapters, a pope's bull, or closing words | `trent/25/purgatory` |
+
+Ids start with the session. A session often has both teaching and reform, each with its own chapter 1.
+
+[How the Council of Trent was checked](trent/README.md) has the method, the results and the known gaps.
 
 ## How the catechisms were checked
 
