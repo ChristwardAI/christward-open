@@ -16,7 +16,7 @@ The 1923 printing wins, in words, capitals and punctuation. [source/catechism.md
 - Every word that isn't in a word list, every heading and the pairing of quotation marks were checked too.
 - We checked the text of the footnotes against the page images. 74 footnote marks that the machine missed were placed by eye.
 - Eight pages picked at random (24, 62, 304, 433, 499, 515, 533 and 547) were then read against the page images. The words were all right. Two slips in punctuation and two misplaced footnote marks were found and fixed.
-- **A separate AI review then found that 63 semicolons were missing.** The book sets a space before its semicolons, and one of our steps had deleted signs that stood apart from a word, as if they were specks. We corrected that step and compared the punctuation after every word with both machine readings again. In all, 65 semicolons and 13 other slips in punctuation were put right, such as a lost question mark on page 172 and commas that should have been full stops on pages 42, 160, 346 and 396.
+- **A separate AI review then found that 63 semicolons were missing.** The book sets a space before its semicolons, and one of our steps had deleted signs that stood apart from a word, as if they were specks. We corrected that step and compared the punctuation after every word with both machine readings again. In all, 64 semicolons and 14 other slips in punctuation were put right, such as a lost question mark on page 172 and commas that should have been full stops on pages 42, 160, 346 and 396.
 
 A few errors probably remain, most likely in punctuation, in the numbers inside footnotes and in where a footnote mark stands. A sign that both machine readings got wrong would not have shown up in the comparison.
 
