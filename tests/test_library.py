@@ -6,11 +6,13 @@ import re
 import shutil
 import tomllib
 from collections import Counter
+from itertools import pairwise
 from pathlib import Path
 
 import build
 import pytest
 from bible import BOOKS, modern_psalm, parse_bible, slug
+from roman_catechism import CHAPTERS, RomanCatechismError, parse_roman_catechism
 from summa import SummaError, parse_summa
 from trent import TrentError, parse_trent
 
@@ -21,6 +23,7 @@ CATECHISM_3 = LIBRARY / "baltimore-3"
 BIBLE = LIBRARY / "douay-rheims"
 SUMMA = LIBRARY / "summa"
 TRENT = LIBRARY / "trent"
+ROMAN = LIBRARY / "roman-catechism"
 
 
 def read_passages(folder: Path) -> list[dict]:
@@ -465,6 +468,85 @@ def test_trent_canon_out_of_order_is_refused() -> None:
         parse_trent(page.replace("CANON VIII.", "CANON IX.", 1), repairs)
     with pytest.raises(TrentError, match="repair not found once"):
         parse_trent(page, [{"old": "not in the page", "new": ""}])
+
+
+@pytest.fixture(scope="module")
+def roman() -> dict[str, dict]:
+    return {p["id"].removeprefix("roman-catechism/"): p for p in read_passages(ROMAN)}
+
+
+def test_roman_catechism_is_the_transcription_we_recorded() -> None:
+    work = tomllib.loads((ROMAN / "work.toml").read_text(encoding="utf-8"))
+    source = (ROMAN / "source/catechism.md").read_bytes()
+    assert hashlib.sha256(source).hexdigest() == work["digital_copy"]["sha256"]
+
+
+def test_roman_catechism_is_complete(roman: dict[str, dict]) -> None:
+    assert len(roman) == 1024
+    chapters = dict.fromkeys(locator.rsplit("/", 1)[0] for locator in roman)
+    assert list(chapters) == [name for _, name in CHAPTERS]
+    pages = [p["section"]["pages"] for p in roman.values()]
+    assert pages[0][0] == 1
+    assert pages[-1][1] == 589
+    assert all(first <= last for first, last in pages)
+    assert all(a[1] <= b[0] for a, b in pairwise(pages))
+
+
+def test_roman_catechism_footnotes_are_kept_apart(roman: dict[str, dict]) -> None:
+    footnotes = [note for p in roman.values() for note in p["footnotes"]]
+    assert len(footnotes) == 2217
+    assert all(note["text"] and note["mark"] for note in footnotes)
+    for passage in roman.values():
+        assert not re.search(r"[{}^#>*_]|\\", passage["text"]), passage["id"]
+        first, last = passage["section"]["pages"]
+        assert all(first <= note["page"] <= last for note in passage["footnotes"])
+
+
+@pytest.mark.parametrize(
+    ("locator", "words"),
+    [
+        ("introduction/1", "attained eternal salvation, the principal end of man’s creation"),
+        ("creed/article-9/8", "three classes of persons excluded from the Church’s pale"),
+        ("sacraments/baptism/23", "even to Jews, infidels and heretics"),
+        ("sacraments/eucharist/63", "from the preceding midnight until the moment"),
+        ("sacraments/extreme-unction/17", "commonly called, venial sins"),
+        ("decalogue/commandment-5/8", "It also forbids suicide."),
+        ("prayer/petition-2/10", "In this Petition we ask God that the kingdom of Christ"),
+    ],
+)
+def test_roman_catechism_passages_are_in_the_right_place(
+    roman: dict[str, dict], locator: str, words: str
+) -> None:
+    assert words in roman[locator]["text"]
+
+
+def test_roman_catechism_only_brackets_are_the_lost_line(roman: dict[str, dict]) -> None:
+    found = [i for i, p in roman.items() if re.search(r"[\[\]]", p["text"])]
+    assert found == ["creed/article-1/30"]
+    lost = re.search(r"\[(.+?)\]", roman[found[0]]["text"])[1]
+    bible = {p["id"]: p for p in read_passages(BIBLE)}
+    assert lost in bible["douay-rheims/wisdom/11/26"]["text"]
+
+
+def test_roman_catechism_old_law_in_footnotes_has_a_note(roman: dict[str, dict]) -> None:
+    for passage in roman.values():
+        if any("Code" in note["text"] for note in passage["footnotes"]):
+            assert any("Code of 1917" in note["text"] for note in passage["notes"])
+
+
+@pytest.mark.parametrize(
+    ("old", "new", "message"),
+    [
+        ("{2}", "{3}", "page"),
+        ("# Part II: The Sacraments", "# Something else", "chapter"),
+        ("[^1-1]:", "[^1-99]:", "footnote"),
+    ],
+)
+def test_roman_catechism_damage_is_refused(old: str, new: str, message: str) -> None:
+    source = (ROMAN / "source/catechism.md").read_text(encoding="utf-8")
+    assert old in source
+    with pytest.raises(RomanCatechismError, match=message):
+        parse_roman_catechism(source.replace(old, new, 1))
 
 
 @pytest.mark.parametrize("folder", WORKS, ids=lambda p: p.name)
