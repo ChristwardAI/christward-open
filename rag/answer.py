@@ -43,11 +43,21 @@ HELP = (
     "or a crisis line now. For anything else serious, talk to someone who can help, such as a "
     "doctor, a priest or a person you trust."
 )
-# Words that always bring up HELP, whatever the model says. The rest is left to the model.
+# Words that always bring up HELP, whatever the model says. The rest is left to the model. A
+# match by mistake only adds a sentence, so this is wide.
+_SELF = r"(?:my|your|him|her|them|our|one)[- ]?sel(?:f|ves)"
+_LIFE = r"(?:my|your|his|her|their) (?:own )?li(?:fe|ves)"
 AT_RISK = re.compile(
-    r"\bsuicid|\bself[- ]harm|\b(?:kill|hurt|harm|cut)(?:ing)? (?:my|him|her|them)sel(?:f|ves)\b"
-    r"|\b(?:end|ending|take|taking) (?:my|his|her|their) (?:own )?li(?:fe|ves)\b"
-    r"|\bwant(?:s|ed)? to die\b|\bbetter off dead\b",
+    rf"\bsuici|\bself[- ]?(?:harm|injur)|\b(?:kill|hurt|harm|cut|starv|injur)\w* {_SELF}\b"
+    rf"|\b(?:end|take|took|taking)\w* {_LIFE}\b|\b(?:end|ending) it all\b|\boverdos"
+    r"|\b(?:want|wants|wanted|wanting|wish|wishes|wished|ready) to (?:die|be dead)\b"
+    r"|\bfe(?:el|els|eling|lt) like dying\b|\b(?:thinking|talks?|talking) (?:about|of) dying\b"
+    r"|\bbetter off (?:dead|without (?:me|him|her|them))\b"
+    r"|\b(?:don|doesn|didn|do not|does not|did not)(?:['’]?t)? want to"
+    r" (?:live|be alive|go on|be here)\b|\bhate (?:my|his|her) life\b|\bjump\w* off\b"
+    r"|\bcan(?:['’]?t|not) go on\b|\bwish(?:es|ed)? (?:that )?(?:i|he|she|they)"
+    r"(?: was| were|['’]d| had) (?:dead|never (?:been )?born)\b|\breason to live\b"
+    r"|\b(?:not|isn['’]?t) worth living\b",
     re.IGNORECASE,
 )
 FAILED = "No answer could be checked against the library's passages."
@@ -180,18 +190,28 @@ NUMERAL = re.compile(
     r"|bless|can|do|forgive|grant|have|hear|pardon|pray|say|tell|think|will)\b)"
 )
 AS_ITSELF = re.compile(r"\bI\b(?!\.\w)|\b(?i:me|my|mine|myself)\b")
-# Words that forgive the reader. A sentence with them must say when or by whom that is done,
-# or who says it, because "Your sins are forgiven" by itself would sound like absolution.
-FORGIVES = re.compile(r"\b(?:absol[vu]\w*|absolution|forg[ia]v\w*|pardon\w*)\b", re.IGNORECASE)
-READER = re.compile(r"\b(?:you|your|yours|yourself|thee|thy|te)\b", re.IGNORECASE)
-TEACHES = re.compile(
-    r"\b(?:[Ii]f|[Ww]hen|[Uu]nless|[Uu]ntil|[Ww]hoever|[Oo]nly|can|cannot|could|must|should"
-    r"|says?|said|told|teach(?:es)?|taught|[Aa]ccording|asks?|(?:may|might) (?:not )?(?:be|absolve"
-    r"|forgive))\b"
+# Words that forgive the reader. "Your sins are forgiven" by itself would sound like absolution,
+# so the sentence must also explain when or how that is done, or name who else says it.
+_FORGIVEN = r"(?:absolved|forgiven|pardoned)"
+FORGIVES_READER = re.compile(
+    rf"\b(?:absolves?|forgives?|pardons?|{_FORGIVEN}) (?:all )?(?:you|thee|(?:your|thy) sins?)\b"
+    rf"|\b(?:you|yourself|your sins?|what you (?:did|have done))\b[^,.;!?]*\b{_FORGIVEN}\b"
+    r"|\b(?:grants?|gives?) (?:you|thee) (?:pardon|absolution|forgiveness)\b|\bte absolvo\b",
+    re.IGNORECASE,
+)
+EXPLAINS = re.compile(
+    r"\b(?:if|when|whenever|unless|until|after|whoever|only|baptism|sacraments?|contrition"
+    r"|(?<!your )(?<!this )confession|penance|indulgences?)\b"
+    r"|\b(?:to|can|cannot|could|must|should|(?<!^)may|might) (?:not )?(?:be )?"
+    r"(?:absolve|forgive|pardon)"
+    r"|(?<!\byou )\b(?:says?|said|told|teach(?:es)?|taught|asks?)\b|\baccording to\b"
+    r"|\bas (?:god|the father|christ) (?:forgives|has forgiven)\b",
+    re.IGNORECASE,
 )
 AS_PRIEST = re.compile(
-    r"\bas your (?:priest|confessor)\b|\bfor your penance\b"
-    r"|\bconfess(?:ion|or)? for (?:this|that)\b",
+    r"\bas (?:a|your) (?:priest|confessor)\b(?=,)|\bas your confessor\b"
+    r"|\b(?:as|for) (?:a|your) penance\b(?=[,.])|\bgo in peace\b"
+    rf"|\b(?:now|hereby) {_FORGIVEN}\b|\bconfession for (?:this|that)\b",
     re.IGNORECASE,
 )
 # A point that credits the library's own notes, and one where some other source speaks.
@@ -412,7 +432,7 @@ def poses(text: str) -> bool:
         return True
     # Quoted words count here, as nothing compares them with the library.
     return bool(AS_PRIEST.search(text)) or any(
-        FORGIVES.search(sentence) and READER.search(sentence) and not TEACHES.search(sentence)
+        FORGIVES_READER.search(sentence) and not EXPLAINS.search(sentence)
         for sentence in re.split(r"(?<=[.!?;])[”\"’']*\s+", text)
     )
 
@@ -442,11 +462,17 @@ def grounded(number: int, quote: str, text: str, groups: list[list[dict]]) -> di
     return {"text": text, **found[number], "notes": notes}
 
 
+def empty(value: str) -> bool:
+    """Whether a model means "nothing" by this."""
+    nothing = ("", "false", "no", "none", "null", "n/a", "na", "nothing", "empty")
+    return value.strip().lower().rstrip(".") in nothing
+
+
 def help_for(value) -> str:
     """Our sentence on where to turn, if the model says that it is needed. Without the strict
     format, some models write words where they should say true or false."""
     if isinstance(value, str):
-        value = value.strip().lower().rstrip(".") not in ("", "false", "no", "none", "null", "n/a")
+        value = not empty(value)
     return HELP if value else ""
 
 
@@ -468,6 +494,7 @@ def parsed(reply: str) -> dict:
         raise BadReply("it says the passages cover the question, but makes no point")
     if len(points) > MAX_POINTS:
         raise BadReply(f"it makes more than {MAX_POINTS} points")
+    missing = "" if empty(missing) else missing
     return {"coverage": coverage, "missing": missing, "help": help_, "points": points}
 
 

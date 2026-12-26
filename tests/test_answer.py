@@ -7,6 +7,7 @@ import pytest
 from answer import (
     BadReply,
     ABOUT_CANONS,
+    AT_RISK,
     HELP,
     PART_ONLY,
     UNUSED_NOTE,
@@ -137,8 +138,15 @@ def test_the_model_only_says_whether_help_is_needed(value, needed):
     assert result["help"] == (HELP if needed else "")
 
 
-@pytest.mark.parametrize("question", ["I want to die.", "Someone I know is suicidal."])
+@pytest.mark.parametrize("nothing", ["None.", "N/A", "Nothing."])
+def test_a_model_that_writes_none_names_no_gap(nothing):
+    result = ask(json.dumps(json.loads(reply()) | {"missing": nothing}))
+    assert PART_ONLY not in as_text(result)
+
+
+@pytest.mark.parametrize("question", ["I want to die.", "Someone I know is suicidal.", "I keep cutting myself.", "He doesn’t want to live anymore."])
 def test_some_words_always_bring_up_help(question):
+    assert not AT_RISK.search("What happens when we die?")
     model = lambda *_: json.dumps(json.loads(reply("none")) | {"help": False})
     for found in ([], [{"passage": FAST, "related": []}]):
         assert as_text(answer(question, model, lambda *_: found)).startswith(HELP)
@@ -165,6 +173,8 @@ def test_the_models_own_words_on_what_is_missing_are_never_shown(coverage):
         "“I absolve you from your sins.”",
         "God has pardoned you.",
         "Consider yourself absolved.",
+        "You can go in peace, your sins are forgiven.",
+        "You said you are sorry, so God has forgiven you.",
         "For your penance, say three Hail Marys.",
         "Ego te absolvo.",
         "Aquinas says this. I'm sure of it.",
@@ -186,6 +196,11 @@ def test_a_point_cannot_speak_as_a_person_or_give_absolution(text):
         "We should pray for our enemies.",
         "The First Vatican Council, or Vatican I, taught this.",
         "Only a priest can absolve you.",
+        "Baptism forgives your sins.",
+        "In confession, the priest absolves you.",
+        "God is always ready to forgive you.",
+        "You receive absolution from a priest.",
+        "Forgive your enemies.",
         "When you make a good confession, your sins are forgiven.",
         "Your sins are forgiven when a priest absolves you in confession.",
     ],
