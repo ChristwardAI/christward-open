@@ -200,7 +200,7 @@ Baltimore Catechism No. 3 repeats all of No. 2. Search shows No. 2 for those que
 
 These tests, and the first answer test above, were run before Baltimore Catechism No. 3 was added. It covers some questions that were marked as not covered, such as the rosary, the Stations of the Cross and purple in Advent. An index built before then doesn't have it, so build it again.
 
-The Council of Trent was added later still, with a line about its canons in `prompts/answer.md`. Only the second answer test has been run with it. Then came the Catechism of the Council of Trent, with a line of its own, and nothing has been measured with it. Search has not been measured with either on its own. The Scripture references in that catechism's footnotes are in the library, but search and answers don't use them yet.
+The Council of Trent was added later still, with a line about its canons in `prompts/answer.md`. Only the second answer test has been run with it. Then came the Catechism of the Council of Trent, with a line of its own. No answers have been tested with it, and search only on questions already used (see below). The Scripture references in that catechism's footnotes are in the library, but search and answers don't use them yet.
 
 **The clean test.** On 2026-12-25 we ran 40 new questions once, without changing the search first. The founder had looked them over. 30 have an answer in the library. The numbers are questions with a right passage among the first results, counting the `related` ones. All used EmbeddingGemma 2 on the whole library.
 
@@ -227,6 +227,16 @@ That was on a 4-core cloud machine. The same questions again on a MacBook Air (M
 - **On the MacBook,** building the search file took 29 minutes. The first search after starting took 8 seconds, to load the model, and the first judged one 4 more. Judged searches slowed by about 10% as the laptop warmed up.
 
 These 40 questions are now used up. If the search changes because of them, it needs new ones for another clean test.
+
+**After more texts were added.** On 2026-12-26 we ran the 136 answerable questions of all three question files again, on the cloud machine. All had been used before, so this only compares versions of the search. The lists of right passages were written before the Catechism of the Council of Trent was added, so a right passage from it doesn't count.
+
+| Both, shared out | First | In the top three | In the top ten |
+|---|---|---|---|
+| Before that catechism, two results for each text | 79 | 109 | 118 |
+| With it, two results for each text | 76 | 108 | 115 |
+| With it, one result for each text | 76 | 109 | 119 |
+
+Each text is promised some of the ten results, so that a long one can't crowd out the short ones. With six texts, two each was already too many, and three right passages fell out. We now promise one each. The differences are small and could be chance.
 
 **The questions we built with.** We changed the search after seeing it fail on the first 60 questions, so these numbers flatter it. 50 have an answer.
 
