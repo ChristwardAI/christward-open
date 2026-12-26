@@ -55,6 +55,13 @@ new = "languor"
 page = 314
 
 [[corrections]]
+passage = "sacraments/matrimony/17"
+field = "text"
+old = "any incomparably higher end"
+new = "an incomparably higher end"
+page = 345
+
+[[corrections]]
 passage = "prayer/introduction/61"
 field = "text"
 old = "asistance"

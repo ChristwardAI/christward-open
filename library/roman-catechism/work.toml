@@ -18,7 +18,7 @@ scan_url = "https://archive.org/details/catechismofcounc0000jose"
 provider = "ChristwardAI, from the Internet Archive's page images"
 url = "https://archive.org/details/catechismofcounc0000jose"
 downloaded_on = 2026-12-26
-sha256 = "eb8c0ae2bcedc5b6ce7ea098319a8c6b0b1a85960927c763b7182cb1502ab369"
+sha256 = "dc1f1bc022b10a1209ec2250c0b39b9b602cabab0e302ece75b845496c3878c9"
 transcriber = "Claude (AI), December 2026, with machine readings of the page images"
 changes = "Italics are lost, headings in small capitals are written in title case, words split at the end of a line are joined, and page numbers and footnotes are marked in our own way. The fingerprint is of our transcription in source/."
 

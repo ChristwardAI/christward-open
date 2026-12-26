@@ -320,7 +320,7 @@ Let him, however, who by the divine bounty believes these truths, constantly bes
 
 ### “Almighty”
 
-The Sacred Scriptures, in order to mark the piety and devotion with which the most holy name of God is to be adored, usually express His supreme power and infinite majesty in a variety of ways but the pastor should, first of all, teach that almighty power is most frequently attributed to Him. Thus He says of Himself: {24} I am the almighty Lord;[^24-42] and again, Jacob when sending his sons to Joseph thus prayed for them: May my almighty God make him favourable to you.[^24-43] In the Apocalypse also it is written: The Lord God, who is, and who was, and who is to come, the almighty;[^24-44] and in another place the last day is called the great day of the almighty God.[^24-45] Sometimes the same attribute is expressed in many words; thus: No word shall be impossible with God;[^24-46] Is the hand of the Lord unable?[^24-47] Thy power is at hand when thou wilt,[^24-48] and so on.
+The Sacred Scriptures, in order to mark the piety and devotion with which the most holy name of God is to be adored, usually express His supreme power and infinite majesty in a variety of ways; but the pastor should, first of all, teach that almighty power is most frequently attributed to Him. Thus He says of Himself: {24} I am the almighty Lord;[^24-42] and again, Jacob when sending his sons to Joseph thus prayed for them: May my almighty God make him favourable to you.[^24-43] In the Apocalypse also it is written: The Lord God, who is, and who was, and who is to come, the almighty;[^24-44] and in another place the last day is called the great day of the almighty God.[^24-45] Sometimes the same attribute is expressed in many words; thus: No word shall be impossible with God;[^24-46] Is the hand of the Lord unable?[^24-47] Thy power is at hand when thou wilt,[^24-48] and so on.
 [^24-42]: Gen. xvii. 1.
 [^24-43]: Gen. xliii. 14.
 [^24-44]: Apoc. i. 8.
@@ -540,7 +540,7 @@ This indeed, we promised at the doors of the church when about to be baptized; f
 The pastor, then, should enter on the exposition of this third Article by developing the grandeur of this mystery, which the Sacred Scriptures very frequently propose for our consideration as the principal source of our eternal salvation. Its meaning he should teach to be that we believe and confess that the same Jesus Christ, our only Lord, the Son of God, when He assumed human flesh for us in the womb of the Virgin, was not conceived like other men, from the seed of man, but in a manner transcending the order of nature, that is, by the power of the Holy Ghost;[^41-1] so that the same Person, remaining God as He was from eternity, became man, what He was not before.
 [^41-1]: Matt. i. 20; Luke i. 35.
 
-That such is the meaning of the above words is clear from the Creed of the Holy Council of Constantinople, which says: Who for us men, and for our salvation, came down from heaven, {42} and became incarnate by the Holy Ghost of the Virgin Mary, and was made man, The same truth we also find unfolded by St. John the Evangelist, who imbibed from the bosom of the Lord and Saviour Himself the knowledge of this most profound mystery. For when he had declared the nature of the Divine Word as follows: In the beginning was the Word, and the Word was with God, and the Word was God, he concluded: And the Word was made flesh and dwelt among us.[^42-2]
+That such is the meaning of the above words is clear from the Creed of the Holy Council of Constantinople, which says: Who for us men, and for our salvation, came down from heaven, {42} and became incarnate by the Holy Ghost of the Virgin Mary, and was made man. The same truth we also find unfolded by St. John the Evangelist, who imbibed from the bosom of the Lord and Saviour Himself the knowledge of this most profound mystery. For when he had declared the nature of the Divine Word as follows: In the beginning was the Word, and the Word was with God, and the Word was God, he concluded: And the Word was made flesh and dwelt among us.[^42-2]
 [^42-2]: John i. 1, 14.
 
 The Word, which is a Person of the Divine Nature, assumed human nature in such a manner that there should be one and the same Person in both the divine and human natures. Hence this admirable union preserved the actions and properties of both natures; and as Pope St. Leo the Great said: The lowliness of the inferior nature was not consumed in the glory of the superior, nor did the assumption of the inferior lessen the glory of the superior.[^42-3]
@@ -608,7 +608,7 @@ The Virgin Mother we may also compare to Eve, making the second Eve, that is, Ma
 
 ### Types and Prophecies of the Conception and Nativity
 
-The mysteries of this admirable Conception and Nativity being, therefore, so great and so numerous, it accorded with the plan of divine Providence to signify them by many types and prophecies. Hence the holy Fathers understood many things which we meet in the Sacred Scriptures to refer to these mysteries, particularly that gate of the sanctuary which Ezechiel saw closed ;[^46-18] the stone cut out of the mountain without hands, which became a {47} great mountain and filled the universe, of which we read in Daniel;[^47-19] the rod of Aaron, which alone budded of all the rods of the princes of Israel;[^47-20] and the bush which Moses saw burn without being consumed.[^47-21]
+The mysteries of this admirable Conception and Nativity being, therefore, so great and so numerous, it accorded with the plan of divine Providence to signify them by many types and prophecies. Hence the holy Fathers understood many things which we meet in the Sacred Scriptures to refer to these mysteries, particularly that gate of the sanctuary which Ezechiel saw closed;[^46-18] the stone cut out of the mountain without hands, which became a {47} great mountain and filled the universe, of which we read in Daniel;[^47-19] the rod of Aaron, which alone budded of all the rods of the princes of Israel;[^47-20] and the bush which Moses saw burn without being consumed.[^47-21]
 [^46-18]: Ezech. xliv. 2.
 [^47-19]: Dan. ii. 35.
 [^47-20]: Num. xvii. 8.
@@ -624,10 +624,10 @@ The pastor should labor to impress deeply on the minds and hearts of the faithfu
 
 #### Humility and Poverty of Christ
 
-What can be more useful, what better calculated to subdue the pride and haughtiness of the human heart, than to reflect frequently that God humbles Himself in such a manner as to assume our frailty and weakness, in order to communicate to us His glory; that God becomes man, and that He at whose nod, to use the words of Scripture, the pillars of heaven tremble and are affrighted,[^47-24] bows His supreme and infinite majesty to minister to man; that He whom the Angels adore in heaven is born on earth! When such is the goodness of God towards us, what, I ask, should we not do to testify our obedience to His will? With what willingness and alacrity should we not love, embrace, and perform all the duties of humility.
+What can be more useful, what better calculated to subdue the pride and haughtiness of the human heart, than to reflect frequently that God humbles Himself in such a manner as to assume our frailty and weakness, in order to communicate to us His glory; that God becomes man, and that He at whose nod, to use the words of Scripture, the pillars of heaven tremble and are affrighted,[^47-24] bows His supreme and infinite majesty to minister to man; that He whom the Angels adore in heaven is born on earth! When such is the goodness of God towards us, what, I ask, should we not do to testify our obedience to His will? With what willingness and alacrity should we not love, embrace, and perform all the duties of humility?
 [^47-24]: Job xxvi. 11.
 
-The faithful should also consider the salutary lessons which Christ at His birth teaches before He begins to speak. He is born in poverty; He is born a stranger under a roof not His own; He is born in a lonely crib; He is born in the depth of winter! For St. Luke writes as follows: And it came to pass, that when they were there, her days were accomplished, that she {48} should be delivered. And she brought forth her first-born, and wrapped him up in swaddling clothes, and laid him in a manger because there was no room for them in the inn.[^48-25] Could the Evangelist have described under more humble terms the majesty and glory that filled the heavens and the earth? He does not say, there was no room in the inn, but there was no room for him who says, the world is mine, and the fullness thereof.[^48-26] As another Evangelist has expressed it: He came unto his own, and his own received him not.[^48-27]
+The faithful should also consider the salutary lessons which Christ at His birth teaches before He begins to speak. He is born in poverty; He is born a stranger under a roof not His own; He is born in a lonely crib; He is born in the depth of winter! For St. Luke writes as follows: And it came to pass, that when they were there, her days were accomplished, that she {48} should be delivered. And she brought forth her first-born, and wrapped him up in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.[^48-25] Could the Evangelist have described under more humble terms the majesty and glory that filled the heavens and the earth? He does not say, there was no room in the inn, but there was no room for him who says, the world is mine, and the fullness thereof.[^48-26] As another Evangelist has expressed it: He came unto his own, and his own received him not.[^48-27]
 [^48-25]: Luke ii. 6, 7.
 [^48-26]: Ps. xlix. 12.
 [^48-27]: John i. 11.
@@ -769,7 +769,7 @@ But that Christ the Lord was also delivered over to death by the Father and by H
 The next subject of the pastor’s instruction is the bitterness of the Redeemer’s Passion. If we bear in mind that his sweat became as drops of blood, trickling down upon the ground,[^58-32] and this, at the sole anticipation of the torments and agony which He was about to endure, we must at once perceive that His sorrows admitted of no increase. For if the very idea of impending evils was overwhelming, and the sweat of blood shows that it was, what are we to suppose their actual endurance to have been?
 [^58-32]: Luke xxii. 44.
 
-That Christ our Lord suffered the most excruciating torments of mind and body is certain. In the first place, there was no part of His body that did not experience the most agonizing torture. His hands and feet were fastened with nails to the cross; His head was pierced with thorns and smitten with a reed; His face was befouled with spittle and buffeted with blows His whole body was covered with stripes.
+That Christ our Lord suffered the most excruciating torments of mind and body is certain. In the first place, there was no part of His body that did not experience the most agonizing torture. His hands and feet were fastened with nails to the cross; His head was pierced with thorns and smitten with a reed; His face was befouled with spittle and buffeted with blows; His whole body was covered with stripes.
 
 Furthermore men of all ranks and conditions were gathered together against the Lord, and against his Christ.[^58-33] Gentiles and Jews were the advisers, the authors, the ministers of His Passion; Judas betrayed Him, Peter denied Him, all the rest deserted Him.
 [^58-33]: Ps. ii. 2.
@@ -831,7 +831,7 @@ In the first part of this Article, then, we profess that immediately after the d
 
 ### “Hell”
 
-As the pastor, by explaining the meaning of the word hell in this place may throw considerable light on the exposition of this Article, it is to be observed that by the word hell is not {63} here meant the sepulchre, as some have not less impiously than ignorantly imagined for in the preceding Article we learned that Christ the Lord was buried, and there was no reason why the Apostles, in delivering an Article of faith, should repeat the same thing in other and more obscure terms.
+As the pastor, by explaining the meaning of the word hell in this place may throw considerable light on the exposition of this Article, it is to be observed that by the word hell is not {63} here meant the sepulchre, as some have not less impiously than ignorantly imagined; for in the preceding Article we learned that Christ the Lord was buried, and there was no reason why the Apostles, in delivering an Article of faith, should repeat the same thing in other and more obscure terms.
 
 Hell, then, here signifies those secret abodes in which are detained the souls that have not obtained the happiness of heaven. In this sense the word is frequently used in Scripture. Thus the Apostle says: At the name of Jesus every knee shall bow, of these that are in heaven, on earth, and in hell;[^63-1] and in the Acts of the Apostles St. Peter says that Christ the Lord is again risen, having loosed the sorrows of hell.[^63-2]
 [^63-1]: Philip. ii. 10.
@@ -860,7 +860,7 @@ This we shall easily understand by comparing the causes of the descent of Christ
 
 #### To Liberate the Just
 
-Having explained these things, the pastor should next proceed to teach that Christ the Lord descended into hell, in order that, having despoiled the demons, He might liberate from prison those holy Fathers and the other just souls, and might bring them into heaven with Himself. This He accomplished in an admirable and most glorious manner for His august presence at once shed a celestial lustre upon the captives and filled them with inconceivable joy and delight. He also imparted to them that supreme happiness {65} which consists in the vision of God, thus verifying His promise to the thief on the cross: This day thou shalt be with me in paradise.[^65-6]
+Having explained these things, the pastor should next proceed to teach that Christ the Lord descended into hell, in order that, having despoiled the demons, He might liberate from prison those holy Fathers and the other just souls, and might bring them into heaven with Himself. This He accomplished in an admirable and most glorious manner; for His august presence at once shed a celestial lustre upon the captives and filled them with inconceivable joy and delight. He also imparted to them that supreme happiness {65} which consists in the vision of God, thus verifying His promise to the thief on the cross: This day thou shalt be with me in paradise.[^65-6]
 [^65-6]: Luke xxiii. 43.
 
 This deliverance of the just was long before predicted by Osee in these words: O death, I will be thy death; O hell, I will be thy bite;[^65-7] and also by the Prophet Zachary: Thou also by the blood of thy testament hast sent forth thy prisoners out of the pit, wherein is no water;[^65-8] and lastly, the same is expressed by the Apostle in these words: Despoiling the principalities and powers, he hath exposed them confidently in open show, triumphing over them in himself.[^65-9]
@@ -933,7 +933,7 @@ To understand still better the force and meaning of this Article, there are thre
 With regard to the first, it was necessary that Christ should rise again in order to manifest the justice of God; for it was most congruous that He who through obedience to God was degraded, and loaded with ignominy, should by Him be exalted. This is a reason assigned by the Apostle when he says to the Philippians: He humbled himself, becoming obedient unto death, even to the death of the cross. For which cause God also hath exalted him.[^69-25]
 [^69-25]: Philip. ii. 8, 9.
 
-He rose also to confirm our faith, which is necessary for justification for the Resurrection of Christ from the dead by His own power affords an irrefragable proof that He was the Son of God.
+He rose also to confirm our faith, which is necessary for justification; for the Resurrection of Christ from the dead by His own power affords an irrefragable proof that He was the Son of God.
 
 Again the Resurrection nourishes and sustains our hope. As Christ rose again, we rest on an assured hope that we too shall rise again; the members must necessarily arrive at the condition of their head. This is the conclusion which St. Paul seems to draw when he writes to the Corinthians[^69-26] and to the Thessalonians.[^69-27] And Peter, the Prince of the Apostles, says: Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy hath regenerated us unto a lively hope, by the {70} resurrection of Jesus Christ from the dead, unto the inheritance incorruptible.[^70-28]
 [^69-26]: 1 Cor. xv. 12.
@@ -959,7 +959,7 @@ The same may be said of a soul dead in sin. How the Resurrection of Christ is pr
 
 #### Advantages of the Resurrection
 
-From the Resurrection of Christ, therefore, we should draw two lessons: the one, that after we have washed away the stains of sin, we should begin to lead a new life, distinguished by integrity, innocence, holiness, modesty, justice, beneficence and humility the other, that we should so persevere in that newness of life as never more, with the divine assistance, to stray from the paths of virtue on which we have once entered.
+From the Resurrection of Christ, therefore, we should draw two lessons: the one, that after we have washed away the stains of sin, we should begin to lead a new life, distinguished by integrity, innocence, holiness, modesty, justice, beneficence and humility; the other, that we should so persevere in that newness of life as never more, with the divine assistance, to stray from the paths of virtue on which we have once entered.
 
 Nor do the words of the Apostle prove only that the Resurrection of Christ is proposed as the model of our resurrection; they also declare that it gives us power to rise again, and imparts to us strength and courage to persevere in holiness and righteousness, and in the observance of the Commandments of God. For as His death not only furnishes us with an example, but also supplies us with strength to die to sin, so also His Resurrection invigorates us to attain righteousness, so that thenceforward serving God in piety and holiness, we may walk in the newness of life to which we have risen. By His Resurrection, our Lord accomplished this especially that we, who before died with Him to sin and to the world, should rise also with Him to a new order and manner of life.[^71-a]
 [^71-a]: On the advantages of the Resurrection of Christ see Summa Theol. 3a. lvi.
@@ -976,7 +976,7 @@ When he adds: Mind the things that are above, not the things that are upon the e
 
 #### Importance of This Article
 
-{73} Filled with the Spirit of God, and contemplating the blessed and glorious Ascension of our Lord, the Prophet David exhorts all to celebrate that splendid triumph with the greatest joy and gladness: Clap your hands, all ye nations: shout unto God with the voice of joy... God is ascended with jubilee.[^73-1]
+{73} Filled with the Spirit of God, and contemplating the blessed and glorious Ascension of our Lord, the Prophet David exhorts all to celebrate that splendid triumph with the greatest joy and gladness: Clap your hands, all ye nations: shout unto God with the voice of joy.... God is ascended with jubilee.[^73-1]
 [^73-1]: Ps. xlvi. 1, 6.
 
 The pastor will hence learn that this mystery should be explained with the greatest diligence; and that he should take care that the people not only perceive it with faith and understanding, but that they also strive as far as possible, with the Lord’s help to reflect it in their lives and actions.
@@ -1134,7 +1134,7 @@ Besides, it was right that the just should be encouraged by the hope, the wicked
 
 #### The Judge
 
-That the judgment of the world has been assigned to Christ the Lord, not only as God, but also as man, is declared in Scripture. {84} Although the power of judging is common to all the Persons of the Blessed Trinity, yet it is specially attributed to the Son, because to Him also in a special manner is ascribed wisdom. But that as man, He will judge the world, is taught by our Lord Himself when He says: As the Father hath life in himself, so he hath given to the Son also, to have life in himself and he hath given him power to do judgment, because he is the son of man.[^84-9]
+That the judgment of the world has been assigned to Christ the Lord, not only as God, but also as man, is declared in Scripture. {84} Although the power of judging is common to all the Persons of the Blessed Trinity, yet it is specially attributed to the Son, because to Him also in a special manner is ascribed wisdom. But that as man, He will judge the world, is taught by our Lord Himself when He says: As the Father hath life in himself, so he hath given to the Son also, to have life in himself; and he hath given him power to do judgment, because he is the son of man.[^84-9]
 [^84-9]: John v. 26, 27.
 
 There is a peculiar propriety in Christ the Lord sitting in judgment; for sentence is to be pronounced on mankind, and they are thus enabled to see their Judge with their eyes and hear Him with their ears, and so learn their judgment through the medium of the senses.
@@ -1327,7 +1327,7 @@ This Article hinges upon the preceding one; for, it having been already shown th
 
 ### “Church”
 
-The word ecclesia (church) means a calling forth. But writers afterward used it to signify a meeting or assembly, whether the people gathered together were members of a true or of a false religion. Thus in the Acts it is written of the people of Ephesus that when the town-clerk had appeased a tumultuous assemblage he said: And if you inquire after any other matter, it may be decided in a lawful church.[^97-2] The Ephesians, who were worshippers of Diana, are thus called a lawful church (ecclesia). Nor are the Gentiles only, who knew not God, called a church (ecclesia) by the same name at times are also designated the councils of wicked and impious men. I have hated the church (ecclesiam) of the malignant, says the Prophet, and with the wicked I will not sit.[^97-3]
+The word ecclesia (church) means a calling forth. But writers afterward used it to signify a meeting or assembly, whether the people gathered together were members of a true or of a false religion. Thus in the Acts it is written of the people of Ephesus that when the town-clerk had appeased a tumultuous assemblage he said: And if you inquire after any other matter, it may be decided in a lawful church.[^97-2] The Ephesians, who were worshippers of Diana, are thus called a lawful church (ecclesia). Nor are the Gentiles only, who knew not God, called a church (ecclesia); by the same name at times are also designated the councils of wicked and impious men. I have hated the church (ecclesiam) of the malignant, says the Prophet, and with the wicked I will not sit.[^97-3]
 [^97-2]: Acts xix. 39.
 [^97-3]: Ps. xxv. 5.
 
@@ -1386,7 +1386,7 @@ But although the Catholic faith uniformly and truly teaches that the good and th
 
 #### Those Who Are Not Members of the Church
 
-{101} Hence there are but three classes of persons excluded from the Church’s pale: infidels, heretics and schismatics, and excommunicated persons. Infidels are outside the Church because they never belonged to, and never knew the Church, and were never made partakers of any of her Sacraments. Heretics and schismatics are excluded from the Church, because they have separated from her and belong to her only as deserters belong to the army from which they have deserted. It is not, however, to be denied that they are still subject to the jurisdiction of the Church, inasmuch as they may be called before her tribunals, punished and anathematized. Finally, excommunicated persons are not members of the Church, because they have been cut off by her sentence from the number of her children and belong not to her communion until they. repent.
+{101} Hence there are but three classes of persons excluded from the Church’s pale: infidels, heretics and schismatics, and excommunicated persons. Infidels are outside the Church because they never belonged to, and never knew the Church, and were never made partakers of any of her Sacraments. Heretics and schismatics are excluded from the Church, because they have separated from her and belong to her only as deserters belong to the army from which they have deserted. It is not, however, to be denied that they are still subject to the jurisdiction of the Church, inasmuch as they may be called before her tribunals, punished and anathematized. Finally, excommunicated persons are not members of the Church, because they have been cut off by her sentence from the number of her children and belong not to her communion until they repent.
 
 But with regard to the rest, however wicked and evil they may be, it is certain that they still belong to the Church. Of this the faithful are frequently to be reminded, in order to be convinced that, were even the lives of her ministers debased by crime, they are still within the Church, and therefore lose nothing of their power.[^101-a]
 [^101-a]: On the members of the Church see Summa Theol. 3a. viii.
@@ -1475,7 +1475,7 @@ Moreover, the Church alone has the legitimate worship of sacrifice, and the salu
 The third mark of the Church is that she is Catholic; that is, universal. And justly is she called Catholic, because, as St. Augustine says, she is diffused by the splendor of one faith from the rising to the setting sun.[^106-47]
 [^106-47]: S. Aug. Serm. ccxl. ii. 4.
 
-Unlike states of human institution, or the sects of heretics, she is not confined to any one country or class of men, but embraces within the amplitude of her love all mankind, whether barbarians or Scythians, slaves or freemen, male or female. Therefore it is written: Thou hast redeemed us to God, in thy blood, out of every tribe, and tongue, and people, and nation, and hast made us to our God a kingdom.[^106-48] Speaking of the Church, David says: Ask of me and I will give thee the Gentiles for thy inheritance, and the utmost parts of the earth for thy possession;[^106-49] and also, I will be mindful of Rahab and of Babylon knowing me;[^106-50] and man is born in her.[^106-51][^106-a]
+Unlike states of human institution, or the sects of heretics, she is not confined to any one country or class of men, but embraces within the amplitude of her love all mankind, whether barbarians or Scythians, slaves or freemen, male or female. Therefore it is written: Thou... hast redeemed us to God, in thy blood, out of every tribe, and tongue, and people, and nation, and hast made us to our God a kingdom.[^106-48] Speaking of the Church, David says: Ask of me and I will give thee the Gentiles for thy inheritance, and the utmost parts of the earth for thy possession;[^106-49] and also, I will be mindful of Rahab and of Babylon knowing me;[^106-50] and man is born in her.[^106-51][^106-a]
 [^106-48]: Apoc. v. 9, 10.
 [^106-49]: Ps. ii. 8.
 [^106-50]: Ps. lxxxvi. 4.
@@ -1526,7 +1526,7 @@ The Evangelist St. John, writing to the faithful on the divine mysteries, explai
 
 #### Importance of This Truth
 
-Would that in its exposition pastors imitated the zeal of Paul and of the other Apostles. For not only is it a development of the preceding Article and a doctrine productive of abundant fruit it also teaches the use to be made of the mysteries contained in the Creed, because the great end to which we should direct all our study and knowledge of them is that we may be admitted into this most august and blessed society of the Saints, and may steadily persevere therein, giving thanks with joy to God the Father, who hath made us worthy to be partakers of the lot of the saints in light.[^109-60]
+Would that in its exposition pastors imitated the zeal of Paul and of the other Apostles. For not only is it a development of the preceding Article and a doctrine productive of abundant fruit; it also teaches the use to be made of the mysteries contained in the Creed, because the great end to which we should direct all our study and knowledge of them is that we may be admitted into this most august and blessed society of the Saints, and may steadily persevere therein, giving thanks with joy to God the Father, who hath made us worthy to be partakers of the lot of the saints in light.[^109-60]
 [^109-60]: Col. i. 12.
 
 ### Meaning of “The Communion of Saints”
@@ -1535,7 +1535,7 @@ The faithful, therefore, in the first place are to be informed that this part of
 
 #### Communion of Sacraments
 
-{110} The fruit of all the Sacraments is common to all the faithful, and these Sacraments, particularly Baptism, the door, as it were, by which we are admitted into the Church, are so many sacred bonds which bind and unite them to Christ. That this communion of Saints implies a communion of Sacraments, the Fathers declare in these words of the Creed: I confess one Baptism. After Baptism, the Eucharist holds the first place in reference to this communion, and after that the other Sacraments for although this name (communion) is applicable to all the Sacraments, inasmuch as they unite us to God, and render us partakers of Him whose grace we receive, yet it belongs in a peculiar manner to the Eucharist which actually produces this communion.
+{110} The fruit of all the Sacraments is common to all the faithful, and these Sacraments, particularly Baptism, the door, as it were, by which we are admitted into the Church, are so many sacred bonds which bind and unite them to Christ. That this communion of Saints implies a communion of Sacraments, the Fathers declare in these words of the Creed: I confess one Baptism. After Baptism, the Eucharist holds the first place in reference to this communion, and after that the other Sacraments; for although this name (communion) is applicable to all the Sacraments, inasmuch as they unite us to God, and render us partakers of Him whose grace we receive, yet it belongs in a peculiar manner to the Eucharist which actually produces this communion.
 
 #### Communion of Good Works
 
@@ -1551,7 +1551,7 @@ The same may be observed in the Church. She is composed of various members; that
 
 #### Those Who Share in This Communion
 
-The advantages of so many and such exalted blessings bestowed by Almighty God are enjoyed by those who lead a Christian life in charity, and are just and beloved of God. As to the dead members; that is, those who are bound in the thraldom of sin and estranged from the grace of God, they are not so deprived of these advantages as to cease to be members of this body; but since they are dead members, they do not share in the spiritual fruit which is communicated to the just and pious. However, as they are in the Church, they are assisted in recovering lost grace and life by those who live by the Spirit and they also enjoy those benefits which are without doubt denied to those who are entirely cut off from the Church.
+The advantages of so many and such exalted blessings bestowed by Almighty God are enjoyed by those who lead a Christian life in charity, and are just and beloved of God. As to the dead members; that is, those who are bound in the thraldom of sin and estranged from the grace of God, they are not so deprived of these advantages as to cease to be members of this body; but since they are dead members, they do not share in the spiritual fruit which is communicated to the just and pious. However, as they are in the Church, they are assisted in recovering lost grace and life by those who live by the Spirit; and they also enjoy those benefits which are without doubt denied to those who are entirely cut off from the Church.
 
 #### Communion in Other Blessings
 
@@ -1604,7 +1604,7 @@ Furthermore, the exercise of this power is not restricted to particular times. W
 
 #### It Is Limited as to Its Ministers and Exercise
 
-But if we look to its ministers, or to the manner in which it is to be exercised, the extent of this divine power will not appear so great; for our Lord gave not the power of so sacred a ministry to all, but to Bishops and priests only. The same must be said regarding the manner in which this power is to be exercised for sins can be forgiven only through the Sacraments, when duly administered. The Church has received no power otherwise to remit sin. Hence it follows that in the forgiveness of sins both priests and Sacraments are, so to speak, the instruments which Christ our Lord, the author and giver of salvation, makes use of, to accomplish in us the pardon of sin and the grace of justification.
+But if we look to its ministers, or to the manner in which it is to be exercised, the extent of this divine power will not appear so great; for our Lord gave not the power of so sacred a ministry to all, but to Bishops and priests only. The same must be said regarding the manner in which this power is to be exercised; for sins can be forgiven only through the Sacraments, when duly administered. The Church has received no power otherwise to remit sin. Hence it follows that in the forgiveness of sins both priests and Sacraments are, so to speak, the instruments which Christ our Lord, the author and giver of salvation, makes use of, to accomplish in us the pardon of sin and the grace of justification.
 
 ### Greatness of this Power
 
@@ -1745,7 +1745,7 @@ It is a truth conveyed by the Apostle when he says: This corruptible must put on
 [^125-28]: 1 Cor. xv. 53.
 [^125-29]: Job xix. 26.
 
-Further, this same truth is inferred from the very definition of resurrection for resurrection, as Damascene defines it, is a return to the state from which one has fallen.[^125-30]
+Further, this same truth is inferred from the very definition of resurrection; for resurrection, as Damascene defines it, is a return to the state from which one has fallen.[^125-30]
 [^125-30]: De Fide Orthod., lib. iv. 27.
 
 Finally, if we bear in mind the arguments by which we have just established a future resurrection, every doubt on the subject must at once disappear.
@@ -1912,7 +1912,7 @@ Solid happiness, which we may designate by the common appellation, essential, co
 
 #### The Light of Glory
 
-For those who enjoy God while they retain their own nature, assume a certain admirable and almost divine form, so as to seem gods rather than men. Why this transformation takes place becomes at once intelligible if we only reflect that a thing is known either from its essence, or from its image and appearance, consequently, as nothing so resembles God as to afford by its resemblance a perfect knowledge of Him, it follows that no creature can behold His Divine Nature and Essence unless this same Divine Essence has joined itself to us, and this St. Paul means when he says: We now see through a glass in a dark manner but then face to face.[^136-15] The words, in a dark manner, St. Augustine understands to mean that we see Him in a resemblance calculated to convey to us some notion of the Deity.[^136-16]
+For those who enjoy God while they retain their own nature, assume a certain admirable and almost divine form, so as to seem gods rather than men. Why this transformation takes place becomes at once intelligible if we only reflect that a thing is known either from its essence, or from its image and appearance, consequently, as nothing so resembles God as to afford by its resemblance a perfect knowledge of Him, it follows that no creature can behold His Divine Nature and Essence unless this same Divine Essence has joined itself to us, and this St. Paul means when he says: We now see through a glass in a dark manner; but then face to face.[^136-15] The words, in a dark manner, St. Augustine understands to mean that we see Him in a resemblance calculated to convey to us some notion of the Deity.[^136-16]
 [^136-15]: 1 Cor. xiii. 12.
 [^136-16]: De Trin., lib. xv. c. 9.
 
@@ -2107,7 +2107,7 @@ These are the chief points that appeared to us necessary for the instruction of 
 
 In the first place, then, it should be explained that the sensible thing which enters into the definition of a Sacrament as already given, although constituting but one sign, is twofold. Every Sacrament consists of two things, matter, which is called the element, and form, which is commonly called the word.
 
-This is the doctrine of the Fathers of the Church; and the {151} testimony of St. Augustine on the subject is familiar to all. The word, he says, is joined to the element, and it becomes a. Sacrament.[^151-25] By the words sensible thing, therefore, the Fathers understand not only the matter or element, such as water in Baptism, chrism in Confirmation, and oil in Extreme Unction, all of which fall under the eye; but also the words which constitute the form, and which are addressed to the ear.
+This is the doctrine of the Fathers of the Church; and the {151} testimony of St. Augustine on the subject is familiar to all. The word, he says, is joined to the element, and it becomes a Sacrament.[^151-25] By the words sensible thing, therefore, the Fathers understand not only the matter or element, such as water in Baptism, chrism in Confirmation, and oil in Extreme Unction, all of which fall under the eye; but also the words which constitute the form, and which are addressed to the ear.
 [^151-25]: In Joan, tract. lxxx. n. 3.
 
 Both are clearly pointed out by the Apostle, when he says: Christ loved the Church, and delivered himself up for it, that he might sanctify it, cleansing it by the laver of water in the word of life.[^151-26] Here both the matter and form of the Sacrament are expressly mentioned.
@@ -2234,7 +2234,7 @@ On the subject of the Sacraments in general, the above are the matters on which 
 
 These objects pastors will find little difficulty in accomplishing, if they call frequently to the attention of the faithful what we have already said on the divine character and fruit of the Sacraments: first, that they were instituted by our Lord and Saviour from whom can proceed nothing but what is most perfect; further that when administered, the most powerful influence of the Holy Ghost is present, pervading the inmost sanctuary of the soul; next that they possess an admirable and unfailing virtue to cure our spiritual maladies, and communicate to us the inexhaustible riches of the Passion of our Lord.
 
-Finally, let them point out, that although the whole edifice of Christian piety rests on the most firm foundation of the cornerstone; yet, unless it be supported on every side by the preaching of the divine Word and by the use of the Sacraments, it is greatly to be feared that it may to a great extent totter and fall to the ground, For as we are ushered into spiritual life by means of the Sacraments, so by the same means are we nourished and preserved, and grow to spiritual increase.[^160-b]
+Finally, let them point out, that although the whole edifice of Christian piety rests on the most firm foundation of the cornerstone; yet, unless it be supported on every side by the preaching of the divine Word and by the use of the Sacraments, it is greatly to be feared that it may to a great extent totter and fall to the ground. For as we are ushered into spiritual life by means of the Sacraments, so by the same means are we nourished and preserved, and grow to spiritual increase.[^160-b]
 [^160-b]: On the respect due the Sacraments see Code of Canon Law, canon 731.
 
 ## The Sacrament of Baptism
@@ -2350,7 +2350,7 @@ Baptism is the work not of the Son alone, of whom St. John says, He it is that b
 
 #### Essential and Non-Essential Words of the Form
 
-It is, however, to be observed that of the words contained in this form, which we have shown to be the complete and perfect one, some are absolutely necessary, so that the omission of them renders the valid administration of the Sacrament impossible while others on the contrary, are not so essential as to affect its validity.
+It is, however, to be observed that of the words contained in this form, which we have shown to be the complete and perfect one, some are absolutely necessary, so that the omission of them renders the valid administration of the Sacrament impossible; while others on the contrary, are not so essential as to affect its validity.
 
 Of the latter kind is the word ego (I), the force of which is included in the word baptizo (I baptize). Nay more, the Greek Church, adopting a different manner of expressing the form, and being of opinion that it is unnecessary to make mention of the minister, omits the pronoun altogether. The form universally used in the Greek Church is: Let this servant of Christ be baptized {168} in the name of the Father, and of the Son, and of the Holy Ghost.[^168-a] It appears, however, from the decision and definition of the Council of Florence, that those who use this form administer the Sacraments validly, because the words sufficiently express what is essential to the validity of Baptism, that is, the ablution which then takes place.
 [^168-a]: Βαπτίζεται ὁ δοῦλος τοῦ Θεοῦ (ὁ δείνας) εἰς τὸ ὄνομα, etc.
@@ -2369,7 +2369,7 @@ And yet, the use of this form by the Apostles seems rather doubtful if we accept
 
 ### Administration of Baptism
 
-{169} What has been said on the matter and form, which are required for the essence of the Sacrament, will be found sufficient for the instruction of the faithful but as in the administration of the Sacrament the legitimate manner of ablution should also be observed, pastors should teach the doctrine of this point also.
+{169} What has been said on the matter and form, which are required for the essence of the Sacrament, will be found sufficient for the instruction of the faithful; but as in the administration of the Sacrament the legitimate manner of ablution should also be observed, pastors should teach the doctrine of this point also.
 
 They should briefly explain that, according to the common custom and practice of the Church, Baptism may be administered in three ways,—by immersion, infusion or aspersion.
 
@@ -2414,13 +2414,13 @@ This is inferred from the authority of the Prince of the Apostles when he says: 
 
 If, then, pastors explain these truths accurately, there can be no doubt that the faithful will recognize the high dignity of this Sacrament and venerate it with the most profound piety, particularly when they reflect that each of them receives in Baptism by the interior operation of the Holy Ghost the same glorious and most ample gifts which were so strikingly manifested by miracles at the Baptism of Christ the Lord.
 
-Were our eyes, like those of the servant of Eliseus,[^171-50] opened to see heavenly things, who can be supposed so senseless as not to be lost in rapturous admiration of the divine mysteries of Baptism! When, therefore, the riches of this Sacrament are unfolded to the faithful by the pastor, so as to enable them to behold them, if not with the eyes of the body, yet with those of the soul illumined {172} by the light of faith, may we not anticipate similar results[^172-a]
+Were our eyes, like those of the servant of Eliseus,[^171-50] opened to see heavenly things, who can be supposed so senseless as not to be lost in rapturous admiration of the divine mysteries of Baptism! When, therefore, the riches of this Sacrament are unfolded to the faithful by the pastor, so as to enable them to behold them, if not with the eyes of the body, yet with those of the soul illumined {172} by the light of faith, may we not anticipate similar results?[^172-a]
 [^171-50]: 4 Kings vi. 17.
 [^172-a]: On the institution of Baptism see Summa Theol. 3a. lxvi. 2.
 
 ### The Ministers of Baptism
 
-In the next place, it appears not only expedient, but necessary to say who are ministers of this Sacrament; both in order that those to whom this office is specially confided may study to perform its functions religiously and holily; and that no one, outstepping, as it were, his proper limits, may unseasonably take possession of, or arrogantly assume, what belongs to another for, as the Apostle teaches, order is to be observed in all things.[^172-51]
+In the next place, it appears not only expedient, but necessary to say who are ministers of this Sacrament; both in order that those to whom this office is specially confided may study to perform its functions religiously and holily; and that no one, outstepping, as it were, his proper limits, may unseasonably take possession of, or arrogantly assume, what belongs to another; for, as the Apostle teaches, order is to be observed in all things.[^172-51]
 [^172-51]: 1 Cor. xiv. 40.
 
 #### Bishops and Priests the Ordinary Ministers
@@ -2546,7 +2546,7 @@ Furthermore, the candidate for Baptism is thus better instructed in the doctrine
 
 Sometimes, however, when there exists a just and necessary cause, as in the case of imminent danger of death, Baptism is not to be deferred, particularly if the person to be baptized is well instructed in the mysteries of faith. This we find to have been done by Philip, and by the Prince of the Apostles, when without any delay, the one baptized the eunuch of Queen Candace; the other, Cornelius, as soon as they expressed a wish to embrace the faith.[^180-68][^180-a]
 [^180-68]: Acts viii. 38; x. 48.
-[^180-a]: On the necessity and recipients of Baptism see Summa Theol. 32a. lxvili. 1-3; 9-12; St. Alphonsus, Theol. Mor. vi. 121-139; Code of Canon Law, canons 745-754.
+[^180-a]: On the necessity and recipients of Baptism see Summa Theol. 3a. lxviii. 1-3; 9-12; St. Alphonsus, Theol. Mor. vi. 121-139; Code of Canon Law, canons 745-754.
 
 ### Dispositions for Baptism
 
@@ -2658,7 +2658,7 @@ In the first place we who by Baptism are united to, and become members of Christ
 The second reason why bodily infirmity, disease, sense of pain and motions of concupiscence remain after Baptism is that in them we may have the seed and material of virtue from which we shall hereafter receive a more abundant harvest of glory and more ample rewards. When, with patient resignation, we bear all the trials of life, and, aided by the divine assistance, subject to the dominion of reason the rebellious desires of the heart, we ought to cherish an assured hope that if, with the Apostle we shall have fought a good fight, finished the course, and kept the faith, the Lord, the just judge, will render to us on that day a crown of justice which is laid up for us.[^186-91]
 [^186-91]: 2 Tim. iv. 7.
 
-Such seems to have been the divine plan with regard to the children of Israel. God delivered them from the bondage of {187} Egypt, having drowned Pharaoh and his hosts in the sea;[^187-92] yet He did not conduct them immediately into the happy land of promise He first tried them by a variety and multiplicity of sufferings. And when He afterwards placed them in possession of the promised land and expelled the previous inhabitants from their native territories, yet He left a few other nations whom the Israelites could not exterminate, in order that His people might always have occasion to exercise fortitude and warlike courage.[^187-93]
+Such seems to have been the divine plan with regard to the children of Israel. God delivered them from the bondage of {187} Egypt, having drowned Pharaoh and his hosts in the sea;[^187-92] yet He did not conduct them immediately into the happy land of promise; He first tried them by a variety and multiplicity of sufferings. And when He afterwards placed them in possession of the promised land and expelled the previous inhabitants from their native territories, yet He left a few other nations whom the Israelites could not exterminate, in order that His people might always have occasion to exercise fortitude and warlike courage.[^187-93]
 [^187-92]: Exod. xiv. 27.
 [^187-93]: Judges iii. 1, 2.
 
@@ -2804,7 +2804,7 @@ Next, standing at the baptismal font, he is interrogated by the priest in these 
 
 {196} When the Sacrament is now about to be administered, the priest asks the candidate if he wishes to be baptized. After an answer in the affirmative has been given by him, or, if he is an infant, by the sponsor, the priest immediately performs the salutary ablution, in the name of the Father, and of the Son, and of the Holy Ghost.
 
-As man, by yielding the assent of his will to the wicked suggestions of Satan, fell under a just sentence of condemnation so God will have none enrolled in the number of His soldiers but those whose service is voluntary, that by a willing obedience to His commands they may obtain eternal salvation.
+As man, by yielding the assent of his will to the wicked suggestions of Satan, fell under a just sentence of condemnation; so God will have none enrolled in the number of His soldiers but those whose service is voluntary, that by a willing obedience to His commands they may obtain eternal salvation.
 
 #### The Ceremonies That Follow Baptism: Chrism
 
@@ -2830,7 +2830,7 @@ Wherefore those are to be reproved who search for the names of heathens, especia
 
 ### Recapitulation
 
-This exposition of the Sacrament of Baptism, if given by pastors, will be found to embrace almost everything which should be known regarding this Sacrament. We have explained the meaning of the word Baptism, the nature and substance of the Sacrament, and also the parts of which it is composed. We have said by whom it was instituted who are the ministers necessary to its administration; who should be, as it were, the tutors whose instructions should sustain the weakness of the person baptized; to whom Baptism should be administered; and how they should be disposed; what are the virtue and efficacy of the Sacrament; finally, we have developed, at sufficient length for our purpose, of {198} our purpose, the rites and ceremonies that should accompany its administration.
+This exposition of the Sacrament of Baptism, if given by pastors, will be found to embrace almost everything which should be known regarding this Sacrament. We have explained the meaning of the word Baptism, the nature and substance of the Sacrament, and also the parts of which it is composed. We have said by whom it was instituted; who are the ministers necessary to its administration; who should be, as it were, the tutors whose instructions should sustain the weakness of the person baptized; to whom Baptism should be administered; and how they should be disposed; what are the virtue and efficacy of the Sacrament; finally, we have developed, at sufficient length for our purpose, of {198} our purpose, the rites and ceremonies that should accompany its administration.
 
 Pastors should recollect that the chief purpose of all these instructions is to induce the faithful to direct their constant attention and solicitude to the fulfilment of the promises so sacredly made at Baptism, and to lead lives not unworthy of the sanctity that should accompany the name and profession of a Christian.
 
@@ -2954,7 +2954,7 @@ A sponsor is also required, as we have already shown to be the case in Baptism. 
 
 ### The Subject of Confirmation
 
-It often happens that, in receiving this Sacrament, the faithful are guilty of either precipitate haste or a gross neglect and delay concerning those who have become so impious as to have the hardihood to contemn and despise it, we have nothing to say. Pastors, therefore, should also explain who may receive Confirmation, and what should be their age and dispositions.
+It often happens that, in receiving this Sacrament, the faithful are guilty of either precipitate haste or a gross neglect and delay; concerning those who have become so impious as to have the hardihood to contemn and despise it, we have nothing to say. Pastors, therefore, should also explain who may receive Confirmation, and what should be their age and dispositions.
 
 #### All Should Be Confirmed
 
@@ -2992,7 +2992,7 @@ But not only does it confirm, it also increases (divine grace), as says Melchiad
 [^209-33]: L. c.; cf. Gratian, p. 3, dist. v. c. 2.
 [^210-34]: Luke xxiv. 49.
 
-If pastors wish to show the divine efficacy of this Sacrament—and this, no doubt, will have great influence in affecting the minds of the faithful—it will be sufficient if they explain what occurred to the Apostles themselves. So weak and timid were they before, and even at the very time of the Passion, that no sooner was our Lord apprehended, than they instantly fled[^210-35] and Peter, who had been designated the rock and foundation of the Church, and who had displayed unshaken constancy and exalted magnanimity, terrified at the voice of one weak woman, denied, not once nor twice only, but a third time, that he was a disciple of Jesus Christ;[^210-36] and after the Resurrection they all remained shut up at home for fear of the Jews.[^210-37] But, on the day of Pentecost, so great was the power of the Holy Ghost with which they were all filled[^210-38] that, while they boldly and freely disseminated the Gospel confided to them, not only through Judea, but throughout the world, they thought no greater happiness could await them than that of being accounted worthy to suffer contumely, chains, torments and crucifixion, for the name of Christ.[^210-39]
+If pastors wish to show the divine efficacy of this Sacrament—and this, no doubt, will have great influence in affecting the minds of the faithful—it will be sufficient if they explain what occurred to the Apostles themselves. So weak and timid were they before, and even at the very time of the Passion, that no sooner was our Lord apprehended, than they instantly fled;[^210-35] and Peter, who had been designated the rock and foundation of the Church, and who had displayed unshaken constancy and exalted magnanimity, terrified at the voice of one weak woman, denied, not once nor twice only, but a third time, that he was a disciple of Jesus Christ;[^210-36] and after the Resurrection they all remained shut up at home for fear of the Jews.[^210-37] But, on the day of Pentecost, so great was the power of the Holy Ghost with which they were all filled[^210-38] that, while they boldly and freely disseminated the Gospel confided to them, not only through Judea, but throughout the world, they thought no greater happiness could await them than that of being accounted worthy to suffer contumely, chains, torments and crucifixion, for the name of Christ.[^210-39]
 [^210-35]: Matt. xxvi. 56.
 [^210-36]: Matt. xxvi. 33, 35, 51, 69.
 [^210-37]: John xx. 19.
@@ -3354,7 +3354,7 @@ Here the pastor should explain that in this Sacrament are contained not only the
 
 #### Presence in Virtue of the Sacrament and in Virtue of Concomitance
 
-{234} Pastors, however, should not fail to observe that in this Sacrament not all these things are contained after the same manner, or by the same power. Some things, we say, are present in virtue of the consecration for as the words of consecration effect what they signify, sacred writers usually say that whatever the form expresses, is contained in the Sacrament by virtue of the Sacrament. Hence, could we suppose any one thing to be entirely separated from the rest, the Sacrament, they teach, would be found to contain solely what the form expresses and nothing more.
+{234} Pastors, however, should not fail to observe that in this Sacrament not all these things are contained after the same manner, or by the same power. Some things, we say, are present in virtue of the consecration; for as the words of consecration effect what they signify, sacred writers usually say that whatever the form expresses, is contained in the Sacrament by virtue of the Sacrament. Hence, could we suppose any one thing to be entirely separated from the rest, the Sacrament, they teach, would be found to contain solely what the form expresses and nothing more.
 
 On the other hand, some things are contained in the Sacrament because they are united to those which are expressed in the form. For instance, the words This is my body, which comprise the form used to consecrate the bread, signify the body of the Lord, and hence the body itself of Christ the Lord is contained in the Eucharist by virtue of the Sacrament. Since, however, to Christ’s body are united His blood, His soul, and His Divinity, all of these also must be found to coexist in the Sacrament; not, however, by virtue of the consecration, but by virtue of the union that subsists between them and His body. All these are said to be in the Eucharist by virtue of concomitance. Hence it is clear that Christ, whole and entire, is contained in the Sacrament; for when two things are actually united, where one is, the other must also be.
 
@@ -3425,7 +3425,7 @@ This conversion, then, is so effected that the whole substance of the bread is c
 This sublime mystery St. Ambrose thus declares: You see how efficacious are the words of Christ. If the word of the Lord Jesus is so powerful as to summon into existence that which did not exist, namely the world, how much more powerful is His word to change into something else that which already has existence?[^238-a]
 [^238-a]: These words are from the work De Sacr. lib. iv. c. 4.
 
-Many other ancient and most authoritative Fathers have written to the same effect. We faithfully confess, says St. Augustine, that before consecration it is bread and wine, the product of nature but after consecration it is the body and blood of Christ, consecrated by the blessing.[^238-63] The body, says Damascene, is truly united to the Divinity, that body which was derived from {239} the virgin; not that the body thus derived descends from heaven, but that the bread and wine are changed into the body and blood of Christ.[^239-64]
+Many other ancient and most authoritative Fathers have written to the same effect. We faithfully confess, says St. Augustine, that before consecration it is bread and wine, the product of nature; but after consecration it is the body and blood of Christ, consecrated by the blessing.[^238-63] The body, says Damascene, is truly united to the Divinity, that body which was derived from {239} the virgin; not that the body thus derived descends from heaven, but that the bread and wine are changed into the body and blood of Christ.[^239-64]
 [^238-63]: Quoted in Gratian, p. 3. dist. ii. c. 41.
 [^239-64]: De Fid. Orth. lib. iv. c. 13.
 
@@ -3460,7 +3460,7 @@ This has been at all times the uniform doctrine of the Catholic Church; and it c
 
 {241} Nothing more becomes the piety of the faithful than, omitting all curious questionings, to revere and adore the majesty of this august Sacrament, and to recognize the wisdom of God in commanding that these holy mysteries should be administered under the species of bread and wine. For since it is most revolting to human nature to eat human flesh or drink human blood, therefore God in His infinite wisdom has established the administration of the body and blood of Christ under the forms of bread and wine, which are the ordinary and agreeable food of man.
 
-There are two further advantages: first, it prevents the calumnious reproaches of the unbeliever, from which the eating of our Lord under His visible form could not easily be defended secondly, the receiving Him under a form in which He is impervious to the senses avails much for increasing our faith. For faith, as the well known saying of St. Gregory declares, has no merit in those things which fall under the proof of reason.[^241-68]
+There are two further advantages: first, it prevents the calumnious reproaches of the unbeliever, from which the eating of our Lord under His visible form could not easily be defended; secondly, the receiving Him under a form in which He is impervious to the senses avails much for increasing our faith. For faith, as the well known saying of St. Gregory declares, has no merit in those things which fall under the proof of reason.[^241-68]
 [^241-68]: St. Greg. the Great, Hom. xxvi. in Evang. n. 1.
 
 The doctrines treated above should be explained with great caution, according to the capacity of the hearers and the necessities of the times.[^241-a]
@@ -3669,7 +3669,7 @@ Priests themselves and the rest of the faithful may hence understand how great s
 
 #### The Unworthiness of the Minister Does Not Invalidate the Sacrament
 
-What, however, has been already said of the other Sacraments, holds good also with regard to the Sacrament of the Eucharist namely, that a Sacrament is validly administered even by the wicked, provided all the essentials have been duly observed. For we are to believe that all these depend not on the merit of the minister, but are operated by the virtue and power of Christ our Lord.[^254-a]
+What, however, has been already said of the other Sacraments, holds good also with regard to the Sacrament of the Eucharist; namely, that a Sacrament is validly administered even by the wicked, provided all the essentials have been duly observed. For we are to believe that all these depend not on the merit of the minister, but are operated by the virtue and power of Christ our Lord.[^254-a]
 [^254-a]: On the minister of the Eucharist see Summa Theol. 3a. lxxxii; St. Alphonsus, Theol. Mor. vi. 230-254; Code of Canon Law, canons 802 ff.; 845 ff.
 
 These are the things necessary to be explained regarding the Eucharist as a Sacrament.
@@ -3892,7 +3892,7 @@ How thankful, then, should not sinners be to God for having bestowed such ample 
 
 The faithful should take great care to observe the rites which accompany the administration of this Sacrament. In this way they will have a higher idea of what they obtain from this Sacrament, that is, that they have been reconciled as slaves to their kind master, or rather, as children to their best of fathers; and at the same time they will also better understand what is the duty of those who desire, as everyone should, to show their gratitude and remembrance of so great a benefit.
 
-The sinner, then, who repents, casts himself humbly and sorrowfully at the feet of the priest, in order that by there humbling himself he may the more easily be led to see that he must {270} tear up the roots of pride whence spring and flourish all the sins he now deplores. In the priest, who is his legitimate judge, he venerates the person and the power of Christ our Lord; for in the administration of the Sacrament of Penance, as in that of the other Sacraments, the priest holds the place of Christ. Next the penitent enumerates his sins, acknowledging, at the same time, that he deserves the greatest and severest chastisements and finally, suppliantly asks pardon for his faults.
+The sinner, then, who repents, casts himself humbly and sorrowfully at the feet of the priest, in order that by there humbling himself he may the more easily be led to see that he must {270} tear up the roots of pride whence spring and flourish all the sins he now deplores. In the priest, who is his legitimate judge, he venerates the person and the power of Christ our Lord; for in the administration of the Sacrament of Penance, as in that of the other Sacraments, the priest holds the place of Christ. Next the penitent enumerates his sins, acknowledging, at the same time, that he deserves the greatest and severest chastisements; and finally, suppliantly asks pardon for his faults.
 
 All these rites have a sure guarantee for their antiquity in the authority of St. Denis.[^270-25][^270-a]
 [^270-25]: Ep. ad Demphilum.
@@ -4455,7 +4455,7 @@ For this reason it was also called by our predecessors in the faith, the Sacrame
 
 ### Extreme Unction Is a True Sacrament
 
-{308} That Extreme Unction is strictly speaking a Sacrament, is first to be explained and this the words of St. James the Apostle, promulgating the law of this Sacrament, clearly establish. Is any man, he says, sick amongst you? Let him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord: and the prayer of faith shall save the sick man; and the Lord shall raise him up; and if he be in sins, they shall be forgiven him.[^308-2] When the Apostle says that sins are forgiven, he ascribes to Extreme Unction the nature and efficacy of a Sacrament.
+{308} That Extreme Unction is strictly speaking a Sacrament, is first to be explained; and this the words of St. James the Apostle, promulgating the law of this Sacrament, clearly establish. Is any man, he says, sick amongst you? Let him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord: and the prayer of faith shall save the sick man; and the Lord shall raise him up; and if he be in sins, they shall be forgiven him.[^308-2] When the Apostle says that sins are forgiven, he ascribes to Extreme Unction the nature and efficacy of a Sacrament.
 [^308-2]: James v. 14.
 
 That such has been at all times the doctrine of the Catholic Church on Extreme Unction, many Councils testify, and the Council of Trent denounces anathema against all who presume to teach or think otherwise.[^308-3] Innocent I also recommends this Sacrament with great earnestness to the attention of the faithful.[^308-4]
@@ -4526,7 +4526,7 @@ Furthermore, all those who have not the use of reason are not fit subjects for t
 
 The Sacred Unction is to be applied not to the entire body, but to the organs of sense only,—to the eyes, on account of sight; to the ears, on account of hearing; to the nostrils, on account of smell; to the mouth, on account of taste and speech; to the hands, on account of touch. The sense of touch, it is true, is diffused throughout the entire body, yet it is more developed in the hands.
 
-This manner of administering Extreme Unction is observed throughout the universal Church, and is in keeping with the medicinal nature of the Sacrament. As in corporal disease, although the malady affects the entire body, yet the cure is applied to that part only which is the seat and origin of the disease {313} so likewise this Sacrament is applied not to the entire body, but to those members in which the power of sensation is most conspicuous, and also to the loins, which are, as it were, the seat of concupiscence, and to the feet, by which we move from one place to another.
+This manner of administering Extreme Unction is observed throughout the universal Church, and is in keeping with the medicinal nature of the Sacrament. As in corporal disease, although the malady affects the entire body, yet the cure is applied to that part only which is the seat and origin of the disease; {313} so likewise this Sacrament is applied not to the entire body, but to those members in which the power of sensation is most conspicuous, and also to the loins, which are, as it were, the seat of concupiscence, and to the feet, by which we move from one place to another.
 
 Here it is to be observed that, during the same illness, and while the danger of dying continues the same, the sick person is to be anointed but once. Should he, however, recover after he has been anointed, he may receive the aid of this Sacrament as often as he shall have relapsed into the same danger of death. This Sacrament, therefore, is evidently to be numbered among those which may be repeated.[^313-a]
 [^313-a]: On the administration and repetition of Extreme Unction see Summa Theol. Suppl. xxxii. 5-7; xxxiii; St. Alphonsus, Theol. Mor. vi. 726-730.
@@ -4558,7 +4558,7 @@ The advantages we receive from this Sacrament are also to be accurately explaine
 
 Pastors, therefore, should teach that by this Sacrament is imparted grace that remits sins, and especially lighter, or as they are commonly called, venial vins; for mortal sins are removed by the Sacrament of Penance. Extreme Unction was not instituted primarily for the remission of grave offences; only Baptism and Penance accomplish this directly.
 
-Another advantage of the Sacred Unction is that it liberates the soul from the langour and infirmity which it contracted from {315} sins, and from all the other remains of sin. The time most opportune for this cure is when we are afflicted with severe illness and danger to life impends, for it has been implanted in man by nature to dread no human visitation so much as death. This dread is greatly augmented by the recollection of our past sins, especially if our conscience accuses us of grave offences; for it is written: They shall come with fear at the thought of their sins, and their iniquities shall stand against them to convict them.[^315-12] Another source of vehement anguish is the anxious thought that we must soon afterwards stand before the judgment seat of God, who will pass on us a sentence of strictest justice according to our deserts. It often happens that, struck with this terror, the faithful feel themselves deeply agitated and nothing conduces more to a tranquil death than to banish sadness, await with a joyous mind the coming of our Lord, and be ready willingly to surrender the deposit entrusted whenever it shall be His will to demand it back. To free the minds of the faithful from this solicitude, and fill the soul with pious and holy joy is, then, an effect of the Sacrament of Extreme Unction.
+Another advantage of the Sacred Unction is that it liberates the soul from the langour and infirmity which it contracted from {315} sins, and from all the other remains of sin. The time most opportune for this cure is when we are afflicted with severe illness and danger to life impends, for it has been implanted in man by nature to dread no human visitation so much as death. This dread is greatly augmented by the recollection of our past sins, especially if our conscience accuses us of grave offences; for it is written: They shall come with fear at the thought of their sins, and their iniquities shall stand against them to convict them.[^315-12] Another source of vehement anguish is the anxious thought that we must soon afterwards stand before the judgment seat of God, who will pass on us a sentence of strictest justice according to our deserts. It often happens that, struck with this terror, the faithful feel themselves deeply agitated; and nothing conduces more to a tranquil death than to banish sadness, await with a joyous mind the coming of our Lord, and be ready willingly to surrender the deposit entrusted whenever it shall be His will to demand it back. To free the minds of the faithful from this solicitude, and fill the soul with pious and holy joy is, then, an effect of the Sacrament of Extreme Unction.
 [^315-12]: Wis. iv. 20.
 
 From it, moreover, we derive another advantage, which may justly be deemed the greatest of all. For although the enemy of the human race never ceases, while we live, to meditate our ruin and destruction, yet at no time does he more violently use every effort utterly to destroy us, and, if possible, deprive us of all hope of the divine mercy, than when he sees the last day of life approach. Therefore arms and strength are supplied to the faithful in this Sacrament to enable them to break the violence and impetuosity of the adversary, and to fight bravely against him; for the soul of the sick is relieved and encouraged by the hope of the divine goodness, strengthened by which it bears more lightly ail the burdens of sickness, and eludes with greater ease the artifice and cunning of the devil who lies in wait for it.
@@ -4578,7 +4578,7 @@ We have thus explained briefly the Sacrament of Extreme Unction. But if these po
 
 #### Importance of Instruction on This Sacrament
 
-{317} If one attentively considers the nature and essence of the other Sacraments, it will readily be seen that they all depend on the Sacrament of Orders to such an extent that without it some of them could not be constituted or administered at all; while others would be deprived of all their solemn ceremonies, as well as of a certain part of the religious respect and exterior honor accorded to them. Wherefore in continuing the exposition of the doctrine of the Sacraments, it will be necessary for pastors to bear in mind that it is their duty to explain with even special care the Sacrament of. Orders.
+{317} If one attentively considers the nature and essence of the other Sacraments, it will readily be seen that they all depend on the Sacrament of Orders to such an extent that without it some of them could not be constituted or administered at all; while others would be deprived of all their solemn ceremonies, as well as of a certain part of the religious respect and exterior honor accorded to them. Wherefore in continuing the exposition of the doctrine of the Sacraments, it will be necessary for pastors to bear in mind that it is their duty to explain with even special care the Sacrament of Orders.
 
 This explanation will be highly advantageous. First of all to the pastor himself, then to all those who have entered on the ecclesiastical state, and finally to the people in general. To the pastor himself, because by treating of this subject he himself will be more deeply moved to stir up within him the grace he has received in this Sacrament; to those who have been called to the portion of the Lord,[^317-a] partly by animating them with a like spirit of piety, and partly by affording them an opportunity of acquiring a knowledge of such things as will enable them all the more easily to advance to higher orders; to the rest of the faithful, first, because it enables them to understand the respect due to the Church’s ministers, and secondly, because as it often happens that many may be present who have destined their children, while yet young, for the Church’s service, or who desire to embrace that life themselves, it is far from right that such persons should be unacquainted with the principal truths regarding this particular state.
 [^317-a]: The clerical state is called “the portion of the Lord” because clerics choose the Lord for their inheritance (see below, on tonsure). On the obligations of clerics see St. Alphonsus, Theol. Mor. vi. 806-830; Code of Canon Law, canons 108 ff.
@@ -4633,7 +4633,7 @@ This power is twofold: the powers of orders and the power of {321} jurisdiction.
 
 #### The Power of Orders
 
-The power of orders not only embraces the power of consecrating the Eucharist, but also fits and prepares the souls of men for its reception. It also embraces all else that can have any reference to the Eucharist. Regarding this power numerous passages of Sacred Scripture may be adduced; but the weightiest and most striking are those which are read in St. John and St. Matthew: As the Father, says our Lord, hath sent me I also send you. Receive ye the Holy Ghost; whose sins you shall forgive they are forgiven them, and whose sins you shall retain they are retained; and: Amen, I say to you, whatsoever you shall bind upon earth shall be bound also in heaven; and whatsoever you shall loose upon earth shall be loosed also in heaven.[^321-8] These texts, when expounded by pastors, in accordance with the teaching and authority of the Fathers, will throw great light on this truth.
+The power of orders not only embraces the power of consecrating the Eucharist, but also fits and prepares the souls of men for its reception. It also embraces all else that can have any reference to the Eucharist. Regarding this power numerous passages of Sacred Scripture may be adduced; but the weightiest and most striking are those which are read in St. John and St. Matthew: As the Father, says our Lord, hath sent me I also send you.... Receive ye the Holy Ghost; whose sins you shall forgive they are forgiven them, and whose sins you shall retain they are retained; and: Amen, I say to you, whatsoever you shall bind upon earth shall be bound also in heaven; and whatsoever you shall loose upon earth shall be loosed also in heaven.[^321-8] These texts, when expounded by pastors, in accordance with the teaching and authority of the Fathers, will throw great light on this truth.
 [^321-8]: John xx. 21-23; Matt. xviii. 18.
 
 #### Greatness of This Power
@@ -5004,7 +5004,7 @@ Thus when Christ our Lord wished to give a sign of the intimate union that exist
 
 #### Marriage Is a Sacrament
 
-That Matrimony is a Sacrament the Church, following the authority of the Apostles, has always held to be certain and incontestable. In his Epistle to the Ephesians he writes: Men should love their wives as their own bodies. He that loveth his wife loveth himself. For no man ever hated his own flesh, but nourisheth it and cherisheth it, as also Christ doth the church; for we are members of his body, of his flesh, and of his bones. {346} For this cause shall a man leave his father and mother, and shall adhere to his wife, and they shall be two in one flesh, This is a great sacrament; but I speak in Christ and in the church.[^346-19] Now his expression, this is a great sacrament, undoubtedly refers to Matrimony, and must be taken to mean that the union of man and wife, which has God for its Author, is a Sacrament, that is, a sacred sign of that most holy union that binds Christ our Lord to His Church.
+That Matrimony is a Sacrament the Church, following the authority of the Apostles, has always held to be certain and incontestable. In his Epistle to the Ephesians he writes: Men should love their wives as their own bodies. He that loveth his wife loveth himself. For no man ever hated his own flesh, but nourisheth it and cherisheth it, as also Christ doth the church; for we are members of his body, of his flesh, and of his bones. {346} For this cause shall a man leave his father and mother, and shall adhere to his wife, and they shall be two in one flesh. This is a great sacrament; but I speak in Christ and in the church.[^346-19] Now his expression, this is a great sacrament, undoubtedly refers to Matrimony, and must be taken to mean that the union of man and wife, which has God for its Author, is a Sacrament, that is, a sacred sign of that most holy union that binds Christ our Lord to His Church.
 [^346-19]: Eph. v. 28, 32.
 
 That this is the true and proper meaning of the Apostle’s words is shown by the ancient holy Fathers who have interpreted them, and by the explanation furnished by the Council of Trent.[^346-20] It is indubitable, therefore, that the Apostle compares the husband to Christ, and the wife to the Church; that the husband is head of the wife as Christ is the head of the Church;[^346-21] and that for this very reason the husband should love his wife and the wife love and respect her husband. For Christ loved his church, and gave himself for her;[^346-22] while as the same Apostle teaches, the church is subject to Christ.[^346-23]
@@ -5090,7 +5090,7 @@ Matrimonial fidelity also demands that they love one another with a special, hol
 
 #### Sacrament
 
-The third advantage is called the Sacrament, that is to say, the indissoluble bond of marriage. As the Apostle has it: The Lord commanded that the wife depart not from the husband, and if she depart that she remain unmarried or be reconciled to her husband and let not the husband put away his wife.[^351-44] And truly, if marriage as a Sacrament represents the union of Christ with His Church, it also necessarily follows that just as Christ never separates Himself from His Church, so in like manner the wife can never be separated from her husband in so far as regards the marriage-tie.[^351-a]
+The third advantage is called the Sacrament, that is to say, the indissoluble bond of marriage. As the Apostle has it: The Lord commanded that the wife depart not from the husband, and if she depart that she remain unmarried or be reconciled to her husband; and let not the husband put away his wife.[^351-44] And truly, if marriage as a Sacrament represents the union of Christ with His Church, it also necessarily follows that just as Christ never separates Himself from His Church, so in like manner the wife can never be separated from her husband in so far as regards the marriage-tie.[^351-a]
 [^351-44]: 1 Cor. vii. 10.
 [^351-a]: On the three blessings of marriage see Summa Theol. Suppl. xlix.
 
@@ -5192,7 +5192,7 @@ Who is not conscious that a law is inscribed on his heart by God, teaching him t
 But, lest the people, aware of the abrogation of the Mosaic Law, may imagine that the precepts of the Decalogue are no longer obligatory, it should be taught that when God gave the Law to Moses, He did not so much establish a new code, as render more luminous that divine light[^358-b] which the depraved morals and long-continued perversity of man had at that time {359} almost obscured. It is most certain that we are not bound to obey the Commandments because they were delivered by Moses, but because they are implanted in the hearts of all, and have been explained and confirmed by Christ our Lord.
 [^358-b]: That is, the law of nature.
 
-The reflection that God is the author of the law is highly useful, and exercises great influence in persuading (to its observance) for we cannot doubt His wisdom and justice, nor can we escape His infinite power and might. Hence, when by His Prophets He commands the law to be observed, He proclaims that He is the Lord God; and the Decalogue itself opens: I am the Lord thy God;[^359-11] and elsewhere (we read): If I am a master, where is my fear?[^359-12]
+The reflection that God is the author of the law is highly useful, and exercises great influence in persuading (to its observance); for we cannot doubt His wisdom and justice, nor can we escape His infinite power and might. Hence, when by His Prophets He commands the law to be observed, He proclaims that He is the Lord God; and the Decalogue itself opens: I am the Lord thy God;[^359-11] and elsewhere (we read): If I am a master, where is my fear?[^359-12]
 [^359-11]: Exod. xx. 2.
 [^359-12]: Mal. i. 6.
 
@@ -5346,7 +5346,7 @@ The (negative) part of this Commandment is comprised in these words: Thou shalt 
 
 #### Sins Against This Commandment
 
-Against this Commandment all those sin who have not faith, hope and charity. Such sinners are very numerous, for they include all who fall into heresy, who reject what holy mother the Church proposes for our belief, who give credit to dreams, fortune-telling, and such illusions those who, despairing of salvation, trust not in the goodness of God; and those who rely solely on wealth, or health and strength of body. But these matters are developed more at length in treatises on sins and vices.[^369-a]
+Against this Commandment all those sin who have not faith, hope and charity. Such sinners are very numerous, for they include all who fall into heresy, who reject what holy mother the Church proposes for our belief, who give credit to dreams, fortune-telling, and such illusions; those who, despairing of salvation, trust not in the goodness of God; and those who rely solely on wealth, or health and strength of body. But these matters are developed more at length in treatises on sins and vices.[^369-a]
 [^369-a]: On the first Commandment see Summa Theol. 2a. 2æ. cxxii. 2; St. Alphonsus, Theol. Mor. ii.; iii. tr. 1.
 
 #### Veneration and Invocation of Angels and Saints Not Forbidden by This Commandment
@@ -5460,13 +5460,13 @@ But the pastor should not content himself with showing that it is lawful to have
 But as the enemy of mankind, by his wiles and deceits, seeks to pervert even the most holy institutions, should the faithful happen at all to offend in this particular, the pastor, in accordance with the decree of the Council of Trent,[^376-52] should use every exertion in his power to correct such an abuse, and, if necessary, explain the decree itself to the people.
 [^376-52]: Sess. xxv.
 
-He will also inform the unlettered and those who may be ignorant of the use of images, that they are intended to instruct in the history of the Old and New Testaments, and to revive from time to time their memory that thus, moved by the contemplation of heavenly things, we may be the more ardently inflamed to adore and love God Himself. He should, also, point out that the images of the Saints are placed in churches, not only to be honored, but also that they may admonish us by their examples to imitate their lives and virtues.[^376-a] {377} “I am the Lord thy God, mighty, jealous, visiting the iniquity of the fathers upon the children, to the third and fourth generation of them that hate me, and showing mercy unto thousands of them that love me, and keep my commandments.”[^377-53]
+He will also inform the unlettered and those who may be ignorant of the use of images, that they are intended to instruct in the history of the Old and New Testaments, and to revive from time to time their memory; that thus, moved by the contemplation of heavenly things, we may be the more ardently inflamed to adore and love God Himself. He should, also, point out that the images of the Saints are placed in churches, not only to be honored, but also that they may admonish us by their examples to imitate their lives and virtues.[^376-a] {377} “I am the Lord thy God, mighty, jealous, visiting the iniquity of the fathers upon the children, to the third and fourth generation of them that hate me, and showing mercy unto thousands of them that love me, and keep my commandments.”[^377-53]
 [^376-a]: On the veneration of images see Summa Theol. 2a. 2æ. xciv.; lxxxi. 3 ad 3; 3a. xxv. 3, 4, 6; Code of Canon Law, canons 1279 ff.
 [^377-53]: Exod. ii. 5.
 
 In this concluding clause of this Commandment two things occur which demand careful exposition. The first is, that while, on account of the enormous guilt incurred by the violation of the first Commandment, and the propensity of man towards its violation, the punishment is properly indicated in this place, it is also attached to all the other Commandments.
 
-Every law enforces its observance by rewards and punishments and hence the frequent and numerous promises of God in Sacred Scripture. To omit those that we meet almost on every page of the Old Testament, it is written in the Gospel: If thou wilt enter into life, keep the commandments;[^377-54] and again: He that doth the will of my Father who is in heaven, he shall enter into the kingdom of heaven;[^377-55] and also: Every tree that doth not yield good fruit shall be cut down and cast into the fire;[^377-56] Whosoever is angry with his brother shall be guilty of the judgment;[^377-57] If you will not forgive men, neither will your Father forgive you your offences.[^377-58]
+Every law enforces its observance by rewards and punishments; and hence the frequent and numerous promises of God in Sacred Scripture. To omit those that we meet almost on every page of the Old Testament, it is written in the Gospel: If thou wilt enter into life, keep the commandments;[^377-54] and again: He that doth the will of my Father who is in heaven, he shall enter into the kingdom of heaven;[^377-55] and also: Every tree that doth not yield good fruit shall be cut down and cast into the fire;[^377-56] Whosoever is angry with his brother shall be guilty of the judgment;[^377-57] If you will not forgive men, neither will your Father forgive you your offences.[^377-58]
 [^377-54]: Matt. xix. 17.
 [^377-55]: Matt. vii. 21.
 [^377-56]: Matt. iii. 10; vii. 19.
@@ -5483,7 +5483,7 @@ But to the carnal man, who is not yet freed from a servile spirit and who abstai
 
 But both the carnal and the spiritual should be spurred on, especially by two considerations which are contained in this concluding clause, and are highly calculated to enforce obedience to the divine law.
 
-The one is that God is called the strong. That appellation needs to be fully expounded because the flesh, unappalled by the terrors of the divine menaces, frequently indulges in the foolish expectation of escaping, in one way or another, God’s wrath and threatened punishment. But when one is deeply impressed with the conviction that God is the strong, he will exclaim with the great David: Whither shall I go from thy spirit? or whither shall I flee from thy face?[^378-59]
+The one is that God is called the strong. That appellation needs to be fully expounded; because the flesh, unappalled by the terrors of the divine menaces, frequently indulges in the foolish expectation of escaping, in one way or another, God’s wrath and threatened punishment. But when one is deeply impressed with the conviction that God is the strong, he will exclaim with the great David: Whither shall I go from thy spirit? or whither shall I flee from thy face?[^378-59]
 [^378-59]: Ps. cxxxviii. 7.
 
 The flesh, also, distrusting the promises of God, sometimes magnifies the power of the enemy to such an extent, as to believe itself unable to withstand his assaults; while, on the contrary, a firm and unshaken faith, which wavers not, but relies confidently on the strength and power of God, animates and confirms man. For it says: The Lord is my light and my salvation; whom shall I fear?[^378-60]
@@ -5537,7 +5537,7 @@ The concluding words: And to them that love me, point out the manner and motive 
 
 #### Why This Commandment Is Distinct from the First
 
-The second Commandment of the divine law is necessarily comprised in the first, which commands us to worship God in piety and holiness. For he who requires that honor be paid him, also requires that he be spoken of with reverence, and must forbid the contrary, as is clearly shown by these words of the Lord in Malachy: The son honoureth the father, and the servant his master if then I be a father, where is my honour?[^382-2]
+The second Commandment of the divine law is necessarily comprised in the first, which commands us to worship God in piety and holiness. For he who requires that honor be paid him, also requires that he be spoken of with reverence, and must forbid the contrary, as is clearly shown by these words of the Lord in Malachy: The son honoureth the father, and the servant his master; if then I be a father, where is my honour?[^382-2]
 [^382-2]: Mal. i. 6.
 
 However, on account of the importance of the obligation, God wished to make the law, which commands His own divine and most holy name to be honored, a distinct Commandment, expressed in the clearest and simplest terms.
@@ -5595,7 +5595,7 @@ The reason of this difference is that oaths have been instituted only as remedie
 
 #### Meaning of an Oath
 
-Since in explaining this part of the Commandment the chief object is to teach the faithful how to render an oath reverential and holy, it is first to be observed, that to swear, whatever the form of words may be, is nothing else than to call God to witness thus to say, God is my witness, and By God, mean one and the same thing.
+Since in explaining this part of the Commandment the chief object is to teach the faithful how to render an oath reverential and holy, it is first to be observed, that to swear, whatever the form of words may be, is nothing else than to call God to witness; thus to say, God is my witness, and By God, mean one and the same thing.
 
 To swear by creatures, such as the holy Gospels, the cross, the names or relics of the Saints, and so on, in order to prove our statements, is also to take an oath. Of themselves, it is true, such objects give no weight or authority to an oath; it is God Himself who does this, whose divine majesty shines forth in them. Hence to swear by the Gospel is to swear by God Himself, whose truth is contained and revealed in the Gospel. (This holds equally true with regard to those who swear) by the Saints, who are the temples of God, who believed the truth of His Gospel, were faithful in its observance, and spread it far and wide among the nations and peoples.
 
@@ -5744,7 +5744,7 @@ Deterred, therefore, by a holy dread, the faithful should use every exertion to 
 
 ## The Third Commandment
 
-> {396} “Remember that thou keep holy the sabbath day, Six days shalt thou labour, and do all thy works; but on the seventh day is the sabbath of the Lord thy God; thou shalt do no work on it, neither thou nor thy son, nor thy daughter, nor thy man-servant, nor thy maid-servant, nor thy beast, nor the stranger that is within thy gates. For in six days the Lord made heaven and earth, and the sea, and all things that are in them, and rested on the seventh day; wherefore the Lord blessed the seventh day and sanctified it.”[^396-1]
+> {396} “Remember that thou keep holy the sabbath day. Six days shalt thou labour, and do all thy works; but on the seventh day is the sabbath of the Lord thy God; thou shalt do no work on it, neither thou nor thy son, nor thy daughter, nor thy man-servant, nor thy maid-servant, nor thy beast, nor the stranger that is within thy gates. For in six days the Lord made heaven and earth, and the sea, and all things that are in them, and rested on the seventh day; wherefore the Lord blessed the seventh day and sanctified it.”[^396-1]
 [^396-1]: Exod. xx. 8-11.
 
 #### Reasons for This Commandment
@@ -5937,7 +5937,7 @@ The pastor should next point out the excellence of this precept. Those who are f
 
 #### Neglect of This Commandment a Great Crime
 
-{407} But those who altogether neglect its fulfilment resist God and His Church; they heed not God’s command, and are enemies of Him and His holy laws, of which the easiness of the command is itself a proof. We should, it is true, be prepared to undergo the severest labor for the sake of God; but in this Commandment He imposes on us no labor; He only commands us to rest and disengage ourselves from worldly cares on those days which are to be kept holy. To refuse obedience to this Commandment is, therefore, a proof of extreme boldness and the punishments with which its infraction has been visited by God, as we learn from the Book of Numbers,[^407-28] should be a warning to us.
+{407} But those who altogether neglect its fulfilment resist God and His Church; they heed not God’s command, and are enemies of Him and His holy laws, of which the easiness of the command is itself a proof. We should, it is true, be prepared to undergo the severest labor for the sake of God; but in this Commandment He imposes on us no labor; He only commands us to rest and disengage ourselves from worldly cares on those days which are to be kept holy. To refuse obedience to this Commandment is, therefore, a proof of extreme boldness; and the punishments with which its infraction has been visited by God, as we learn from the Book of Numbers,[^407-28] should be a warning to us.
 [^407-28]: Num. xv. 35.
 
 In order, therefore, to avoid offending God in this way, we should frequently ponder this word: Remember, and should place before our minds the important advantages and blessings which, as we have already seen, flow from the religious observance of holydays, and also numerous other considerations of the same tendency, which the good and zealous pastor should develop at considerable length to his people as circumstances may require.
@@ -5959,7 +5959,7 @@ The advantages arising from the present subject can scarcely be expressed in wor
 
 The application of this Commandment is of very great extent. Besides our natural parents, there are many others whose power, {409} rank, usefulness, exalted functions or office, entitle them to parental honor.
 
-Furthermore (this Commandment) lightens the labor of parents and superiors for their chief care is that those under them should live according to virtue and the divine Law. Now the performance of this duty will be considerably facilitated, if it be known by all that highest honor to parents is an obligation, sanctioned and commanded by God.[^409-a]
+Furthermore (this Commandment) lightens the labor of parents and superiors; for their chief care is that those under them should live according to virtue and the divine Law. Now the performance of this duty will be considerably facilitated, if it be known by all that highest honor to parents is an obligation, sanctioned and commanded by God.[^409-a]
 [^409-a]: On the fourth Commandment see Summa Theol. 2a. 2æ. cxxii. 5; St. Alphonsus, Theol. Mor. iii. tr. 3. c. 2.
 
 #### The Two Tables of the Law
@@ -6212,7 +6212,7 @@ Finally, if we consider the numerous means by which murder may be committed, the
 
 #### Sinful Anger Is Also Forbidden by the Fifth Commandment
 
-The Jews, with singular dulness of apprehension, thought that to abstain from taking life with their own hands was enough to satisfy the obligation imposed by this Commandment. But the Christian, instructed in the interpretation of Christ, has learned that the precept is spiritual, and that it commands us not only to keep our hands unstained, but our hearts pure and undefiled; hence what the Jews regarded as quite sufficient, is not sufficient at all. For the Gospel has taught that it is unlawful even to be angry with anyone: But I say to you that whosoever is angry with his brother, shall be in danger of the judgment. And whosoever shall say to his brother, “Raca,” shall be in danger of the {424} council. And whosoever shall say, “Thou fool,” shall be in danger of hell fire.[^424-10] From these words it clearly follows that he who is angry with his brother is not free from sin, even though he conceals his resentment; that he who gives indication of his wrath sins grievously and that he who does not hesitate to treat another with harshness, and to utter contumelious reproaches against him, sins still more grievously.[^424-a]
+The Jews, with singular dulness of apprehension, thought that to abstain from taking life with their own hands was enough to satisfy the obligation imposed by this Commandment. But the Christian, instructed in the interpretation of Christ, has learned that the precept is spiritual, and that it commands us not only to keep our hands unstained, but our hearts pure and undefiled; hence what the Jews regarded as quite sufficient, is not sufficient at all. For the Gospel has taught that it is unlawful even to be angry with anyone: But I say to you that whosoever is angry with his brother, shall be in danger of the judgment. And whosoever shall say to his brother, “Raca,” shall be in danger of the {424} council. And whosoever shall say, “Thou fool,” shall be in danger of hell fire.[^424-10] From these words it clearly follows that he who is angry with his brother is not free from sin, even though he conceals his resentment; that he who gives indication of his wrath sins grievously; and that he who does not hesitate to treat another with harshness, and to utter contumelious reproaches against him, sins still more grievously.[^424-a]
 [^424-10]: Matt. v. 22.
 [^424-a]: On contumely, derision and cursing see Summa Theol. 2a. 2æ. lxxii. lxxv. lxxvi.
 
@@ -6257,7 +6257,7 @@ And since the Commandment inculcates charity and love, it must also enjoin all t
 [^426-19]: Luke xxi. 19.
 [^426-20]: 1 Cor. xiii. 4.
 
-These works of beneficence and goodness, in themselves exalted, become still more illustrious when done towards an enemy for our Saviour says: Love your enemies, do good to them that hate you,[^426-21] which also the Apostle enjoins in these words: If thine enemy be hungry, give him to eat: if he thirst, give him to drink. For, doing this, thou shalt heap coals of fire on his head. Be not overcome by evil, but overcome evil by good.[^426-a]
+These works of beneficence and goodness, in themselves exalted, become still more illustrious when done towards an enemy; for our Saviour says: Love your enemies, do good to them that hate you,[^426-21] which also the Apostle enjoins in these words: If thine enemy be hungry, give him to eat: if he thirst, give him to drink. For, doing this, thou shalt heap coals of fire on his head. Be not overcome by evil, but overcome evil by good.[^426-a]
 [^426-21]: Matt. v. 44.
 [^426-a]: On love of neighbor and its effects see Summa Theol. 2a. 2æ. xxvii.-xxiii. On clemency, meekness, modesty, patience see ibid. clvii. ff.; cxxxvi.
 
@@ -6328,7 +6328,7 @@ As, however, the precept contains many things which cannot be passed over in sil
 
 #### Two Parts of This Commandment
 
-{432} This Commandment, then, resolves itself into two heads; the one expressed, which prohibits adultery the other implied, which inculcates purity of mind and body.
+{432} This Commandment, then, resolves itself into two heads; the one expressed, which prohibits adultery; the other implied, which inculcates purity of mind and body.
 
 ### What this Commandment Prohibits
 
@@ -6384,7 +6384,7 @@ The first kind consists chiefly in our forming a just conception of the filthine
 
 #### Impurity Is a Filthy Sin
 
-The above-mentioned calamity is indeed common to every mortal sin. But what is peculiar to this sin is that fornicators are said to sin against their own bodies, according to the words of the Apostle: Fly fornication. Every sin that a man doth is without the body; but he that committeth fornication, sinneth against his own body.[^434-16] The reason is that such a one does an injury to his own body by violating its sanctity. Hence St. Paul, writing to the Thessalonians, says: This is the will of God, your sanctification; {435} that you should abstain from fornication, that every one of you should know how to possess his vessel in sanctification and honour not in the passion of lust, like the Gentiles that know not God.[^435-17]
+The above-mentioned calamity is indeed common to every mortal sin. But what is peculiar to this sin is that fornicators are said to sin against their own bodies, according to the words of the Apostle: Fly fornication. Every sin that a man doth is without the body; but he that committeth fornication, sinneth against his own body.[^434-16] The reason is that such a one does an injury to his own body by violating its sanctity. Hence St. Paul, writing to the Thessalonians, says: This is the will of God, your sanctification; {435} that you should abstain from fornication, that every one of you should know how to possess his vessel in sanctification and honour; not in the passion of lust, like the Gentiles that know not God.[^435-17]
 [^434-16]: 1 Cor. vi. 18.
 [^435-17]: 1 Thess. iv. 3-5.
 
@@ -6734,7 +6734,7 @@ Hence the faithful are to be exhorted to thank God as much as they can for havin
 
 ### Negative Part of this Commandment
 
-With regard to the prohibitory part of this Commandment, although by false testimony is understood whatever is positively but falsely affirmed of anyone, be it for or against him, be it in a public court or elsewhere; yet the Commandment specially prohibits that species of false testimony which is given on oath in a court of justice. For a witness swears by the Deity, because the words of a man thus giving evidence and using the divine name, have very great weight and possess the strongest claim to credit. Such testimony, therefore, because it is dangerous, is specially prohibited for even the judge himself cannot reject the testimony of sworn witnesses, unless they be excluded by exceptions made in the law, or unless their dishonesty and malice are notorious. This is especially true since it is commanded by divine authority that in the mouth of two or three every word shall stand.[^455-5]
+With regard to the prohibitory part of this Commandment, although by false testimony is understood whatever is positively but falsely affirmed of anyone, be it for or against him, be it in a public court or elsewhere; yet the Commandment specially prohibits that species of false testimony which is given on oath in a court of justice. For a witness swears by the Deity, because the words of a man thus giving evidence and using the divine name, have very great weight and possess the strongest claim to credit. Such testimony, therefore, because it is dangerous, is specially prohibited; for even the judge himself cannot reject the testimony of sworn witnesses, unless they be excluded by exceptions made in the law, or unless their dishonesty and malice are notorious. This is especially true since it is commanded by divine authority that in the mouth of two or three every word shall stand.[^455-5]
 [^455-5]: Matt. xviii. 16; Deut. xix. 15.
 
 #### “Against Thy Neighbour”
@@ -6794,7 +6794,7 @@ To the same category belong those who cunningly foment divisions and excite quar
 
 #### This Commandment Forbids Flattery
 
-{459} Among the transgressors of this Commandment are to be numbered those fawners and sycophants who, by flattery and insincere praise, gain the hearing and good will of those whose favor, money and honors they seek, calling good evil, and evil good, as the Prophet says.[^459-19] Such characters David admonishes us to repel and banish from our society. The just man, he says, shall correct me in mercy, and shall reprove me; but let not the oil of the sinner fatten my head.[^459-20] This class of persons do not, it is true, speak ill of their neighbor but they greatly injure him, since by praising his sins they cause him to continue in vice to the end of his life.
+{459} Among the transgressors of this Commandment are to be numbered those fawners and sycophants who, by flattery and insincere praise, gain the hearing and good will of those whose favor, money and honors they seek, calling good evil, and evil good, as the Prophet says.[^459-19] Such characters David admonishes us to repel and banish from our society. The just man, he says, shall correct me in mercy, and shall reprove me; but let not the oil of the sinner fatten my head.[^459-20] This class of persons do not, it is true, speak ill of their neighbor; but they greatly injure him, since by praising his sins they cause him to continue in vice to the end of his life.
 [^459-19]: Isa. v. 20.
 [^459-20]: Ps. clx. 5.
 
@@ -6979,7 +6979,7 @@ This kind of covetousness is condemned, either because it desires what is evil, 
 [^470-12]: 1 Cor. x. 6.
 [^470-13]: Deut. vii. 25, 26.
 
-{471} Another reason why this sort of vicious desire is condemned is that it has for its object that which belongs to another, such as a house, maid-servant, field, wife, ox, ass and many other things, all of which the law of God forbids us to covet, simply because they belong to another. The desire of such things, when consented to, is criminal, and is numbered among the most grievous sins. For sin is committed the moment the soul, yielding to the impulse of corrupt desires, is pleased with evil things, and either consents to, or does not resist them, as St. James, pointing out the beginning and progress of sin, teaches when he says: Every man is tempted by his own concupiscence, being drawn away and allured then, when concupiscence hath conceived, it bringeth forth sin; but sin, when it is completed, begetteth death.[^471-14]
+{471} Another reason why this sort of vicious desire is condemned is that it has for its object that which belongs to another, such as a house, maid-servant, field, wife, ox, ass and many other things, all of which the law of God forbids us to covet, simply because they belong to another. The desire of such things, when consented to, is criminal, and is numbered among the most grievous sins. For sin is committed the moment the soul, yielding to the impulse of corrupt desires, is pleased with evil things, and either consents to, or does not resist them, as St. James, pointing out the beginning and progress of sin, teaches when he says: Every man is tempted by his own concupiscence, being drawn away and allured; then, when concupiscence hath conceived, it bringeth forth sin; but sin, when it is completed, begetteth death.[^471-14]
 [^471-14]: James i. 14.
 
 When, therefore, the Law says: Thou shalt not covet, it means that we are not to desire those things which belong to others. A thirst for what belongs to others is intense and insatiable; for it is written: A covetous man shall not be satisfied with money;[^471-15] and of such a one Isaias says: Woe to you that join house to house, and lay field to field.[^471-16][^471-a]
@@ -7039,7 +7039,7 @@ Concerning the praises of poverty and the contempt of riches, the pastor will fi
 
 #### The Desire of Heavenly and Spiritual Things Enjoined
 
-Likewise this Commandment requires us to desire, with all the ardor and all the earnestness of our souls, the consummation, not of our own wishes, but of the holy will of God, as it is expressed in the Lord’s Prayer. Now it is His will that we be made eminent in holiness; that we preserve our souls pure and undefiled; that we practice those duties of mind and spirit which are opposed to sensuality that we subdue our unruly appetites, and enter, under the guidance of reason and of the spirit, upon a virtuous course of life; and finally that we hold under restraint those senses in particular which supply matter to the passions.
+Likewise this Commandment requires us to desire, with all the ardor and all the earnestness of our souls, the consummation, not of our own wishes, but of the holy will of God, as it is expressed in the Lord’s Prayer. Now it is His will that we be made eminent in holiness; that we preserve our souls pure and undefiled; that we practice those duties of mind and spirit which are opposed to sensuality; that we subdue our unruly appetites, and enter, under the guidance of reason and of the spirit, upon a virtuous course of life; and finally that we hold under restraint those senses in particular which supply matter to the passions.
 
 ### Thoughts which Help one to Keep these Commandments
 
@@ -7539,7 +7539,7 @@ To imagine that He has forgotten us would be an act of folly and nothing short o
 [^504-4]: Ezech. viii. 12.
 [^504-5]: Isa. xlix. 14 ff.
 
-Although these passages clearly establish the point under discussion, yet thoroughly to convince the faithful that never for a moment can God forget man or cease to lavish on him tokens of His paternal tenderness, the pastor should still further confirm this by the striking example of our first parents. They had ignored and violated God’s command. When you hear them sharply accused and that dreadful sentence of condemnation {505} pronounced against them: Cursed is the earth in thy work, with labour and toil shalt thou eat thereof all the days of thy life; thorns and thistles shall it bring forth to thee; and thou shalt eat the herbs of the earth;[^505-6] when you see them driven out of Paradise when you read that to preclude all hope of their return a cherub was stationed at the entrance of Paradise, brandishing a flaming sword turning every way; and finally, when you know that, to avenge the injury done Him, God had afflicted them with punishments, internal and external, would you not be inclined to think that man’s case was hopeless? Would you not consider that not only was he bereft of all divine help, but was even abandoned to every misfortune? Yet, surrounded as he then was by so many evidences of divine wrath and vengeance, a gleam of the goodness of God towards him is seen to shine forth. For the Lord God, says Sacred Scripture, made for Adam and his wife garments of skins and clothed them, which was a very clear proof that at no time would God abandon man.[^505-7]
+Although these passages clearly establish the point under discussion, yet thoroughly to convince the faithful that never for a moment can God forget man or cease to lavish on him tokens of His paternal tenderness, the pastor should still further confirm this by the striking example of our first parents. They had ignored and violated God’s command. When you hear them sharply accused and that dreadful sentence of condemnation {505} pronounced against them: Cursed is the earth in thy work, with labour and toil shalt thou eat thereof all the days of thy life; thorns and thistles shall it bring forth to thee; and thou shalt eat the herbs of the earth;[^505-6] when you see them driven out of Paradise; when you read that to preclude all hope of their return a cherub was stationed at the entrance of Paradise, brandishing a flaming sword turning every way; and finally, when you know that, to avenge the injury done Him, God had afflicted them with punishments, internal and external, would you not be inclined to think that man’s case was hopeless? Would you not consider that not only was he bereft of all divine help, but was even abandoned to every misfortune? Yet, surrounded as he then was by so many evidences of divine wrath and vengeance, a gleam of the goodness of God towards him is seen to shine forth. For the Lord God, says Sacred Scripture, made for Adam and his wife garments of skins and clothed them, which was a very clear proof that at no time would God abandon man.[^505-7]
 [^505-6]: Gen. iii. 17.
 [^505-7]: Gen. iii. 21.
 
@@ -7569,7 +7569,7 @@ By reason of this redemption we have received the Holy Ghost and have been made 
 
 #### Duties We Owe Our Heavenly Father
 
-These points having been explained, the faithful should be reminded of all they owe in return to God, their most loving Father, so that they may be aware of the extent of the love, piety, obedience and respect they are bound to render to Him who has created them, who watches over them, and who has redeemed them and with what hope and trust they should invoke Him.
+These points having been explained, the faithful should be reminded of all they owe in return to God, their most loving Father, so that they may be aware of the extent of the love, piety, obedience and respect they are bound to render to Him who has created them, who watches over them, and who has redeemed them; and with what hope and trust they should invoke Him.
 
 {507} But to enlighten the ignorant and to correct the false ideas of such as imagine prosperity and success in life to be the only test that God preserves and maintains His love towards us, and that the adversities and trials which come from His hand are a sign that He is not well disposed towards us and that He entertains hostile dispositions towards us, it will be necessary to point out that even if the hand of the Lord sometimes presses heavily upon us, it is by no means because He is hostile to us, but that by striking us He heals us, and that the wounds coming from God are remedies.
 
@@ -7581,7 +7581,7 @@ The faithful, therefore, should be recommended to recognize in such chastisement
 [^507-18]: Jer. xxxi. 18.
 [^507-19]: Tobias xi. 17.
 
-In this connection the faithful should be particularly on their guard against believing that any calamity or affliction that befalls them can take place without the knowledge of God; for we have His own words: A hair of your heads shall not perish.[^507-20] Let them rather find consolation in that divine oracle read in the Apocalypse: Those whom I love I rebuke and chastise;[^507-21] and let them find comfort in the exhortation addressed by St. Paul to the Hebrews: My son, neglect not the discipline of the Lord; neither be thou wearied whilst thou art rebuked by him: for {508} whom the Lord loveth he chastiseth, and he scourgeth every son whom he receiveth.... But if you be without chastisement, ... then are you bastards and not sons... Moreover if we have had the fathers of our flesh for instructors, and we reverenced them, shall we not much more obey the Father of spirits and live?[^508-22]
+In this connection the faithful should be particularly on their guard against believing that any calamity or affliction that befalls them can take place without the knowledge of God; for we have His own words: A hair of your heads shall not perish.[^507-20] Let them rather find consolation in that divine oracle read in the Apocalypse: Those whom I love I rebuke and chastise;[^507-21] and let them find comfort in the exhortation addressed by St. Paul to the Hebrews: My son, neglect not the discipline of the Lord; neither be thou wearied whilst thou art rebuked by him: for {508} whom the Lord loveth he chastiseth, and he scourgeth every son whom he receiveth.... But if you be without chastisement, ... then are you bastards and not sons.... Moreover if we have had the fathers of our flesh for instructors, and we reverenced them, shall we not much more obey the Father of spirits and live?[^508-22]
 [^507-20]: Luke xxi. 18.
 [^507-21]: Apoc. iii. 19.
 [^508-22]: Heb. xii. 5.
@@ -7591,7 +7591,7 @@ In this connection the faithful should be particularly on their guard against be
 When we invoke the Father and when each one of us calls Him our Father, we are to understand thereby that from the privilege and gift of divine adoption it necessarily follows that all the faithful are brethren and should love each other as such: You are all brethren for one is your Father who is in heaven.[^508-23] This is why the Apostles in their Epistles address all the faithful as brethren.
 [^508-23]: Matt. xxiii. 8.
 
-Another necessary consequence of this adoption is that not only are the faithful thereby united in the bonds of brotherhood, but that, the Son of God being truly man, we are called and really are his brethren also. Thus, in his Epistle to the Hebrews the Apostle, speaking of the Son of God, wrote as follows: He is not ashamed to call them brethren, saying: “I will declare thy name to my brethren.”[^508-24] And long before this, David had foretold this of Christ the Lord; while Christ Himself thus addresses the women in the Gospel: Go, tell my brethren that they go into Galilee there they shall see me.[^508-25] These words, as we know, He pronounced only after His Resurrection and when He had already put on immortality, thus showing that no one is at liberty to imagine that the bonds of brotherhood with us have been severed by His Resurrection and Ascension into heaven. Not only has the Resurrection of Christ not dissolved this union and love, but we know that one day, when from His throne of glory and majesty He shall judge mankind of all ages, He will call even the very least of the faithful by the name of brethren.
+Another necessary consequence of this adoption is that not only are the faithful thereby united in the bonds of brotherhood, but that, the Son of God being truly man, we are called and really are his brethren also. Thus, in his Epistle to the Hebrews the Apostle, speaking of the Son of God, wrote as follows: He is not ashamed to call them brethren, saying: “I will declare thy name to my brethren.”[^508-24] And long before this, David had foretold this of Christ the Lord; while Christ Himself thus addresses the women in the Gospel: Go, tell my brethren that they go into Galilee; there they shall see me.[^508-25] These words, as we know, He pronounced only after His Resurrection and when He had already put on immortality, thus showing that no one is at liberty to imagine that the bonds of brotherhood with us have been severed by His Resurrection and Ascension into heaven. Not only has the Resurrection of Christ not dissolved this union and love, but we know that one day, when from His throne of glory and majesty He shall judge mankind of all ages, He will call even the very least of the faithful by the name of brethren.
 [^508-24]: Heb. ii. 11.
 [^508-25]: Matt. xxviii. 10.
 
@@ -7616,7 +7616,7 @@ Now this is a point which calls for accuracy on the part of the pastor of souls,
 
 #### Filial Confidence and Piety
 
-Do not, then, forget, oh Christian, that when about to address this prayer to God, you ought to approach Him as a son to his Father and hence in beginning your prayers and in pronouncing the words Our Father you should consider the rank to which God in His goodness has raised you when He commands you to fly to Him, not as a timid and fearful servant to his master, but willingly and confidently, like a child to its father.
+Do not, then, forget, oh Christian, that when about to address this prayer to God, you ought to approach Him as a son to his Father; and hence in beginning your prayers and in pronouncing the words Our Father you should consider the rank to which God in His goodness has raised you when He commands you to fly to Him, not as a timid and fearful servant to his master, but willingly and confidently, like a child to its father.
 
 {511} In this remembrance and in this thought, consider with what fervor and piety you should pray. Endeavor to act as becomes a child of God; that is to say, see that your prayers and actions are never unworthy of that divine origin with which He has been pleased in His infinite bounty to ennoble you. It is to the discharge of this duty that the Apostle exhorts us when he says: Be ye therefore imitators of God as most dear children,[^511-31] so that what the Apostle wrote to the Thessalonians may be truly said of us: You are all the children of light, and the children of the day.[^511-32]
 [^511-31]: Eph. v. 1.
@@ -7683,7 +7683,7 @@ In other words we pray that our minds, our souls and our lips may be so devoted 
 
 #### That Unbelievers May Be Converted
 
-Thus, then, as the heavenly spirits with perfect unanimity exalt and glorify God, so do we pray that the same be done over all the earth; that all nations may come to know, worship, and reverence God; that all without a single exception may embrace the Christian religion, may devote themselves wholly to the service of God, and may be convinced that in Him is the source of all sanctity and that there is nothing pure, nothing holy, that does not proceed from the sanctity of His divine name. According to the testimony of the Apostle, The church is cleansed by the laver of water in the word of life,[^515-2] and the word of life signifies the name of the Father and of the Son and of the Holy Ghost in which we are baptized and sanctified.
+Thus, then, as the heavenly spirits with perfect unanimity exalt and glorify God, so do we pray that the same be done over all the earth; that all nations may come to know, worship, and reverence God; that all without a single exception may embrace the Christian religion, may devote themselves wholly to the service of God, and may be convinced that in Him is the source of all sanctity and that there is nothing pure, nothing holy, that does not proceed from the sanctity of His divine name. According to the testimony of the Apostle, The church is cleansed by the laver of water in the word of life:[^515-2] and the word of life signifies the name of the Father and of the Son and of the Holy Ghost in which we are baptized and sanctified.
 [^515-2]: Eph. v. 26.
 
 And since there is no expiation, no purity, no integrity, in him over whom the divine name has not been invoked, we desire and pray that all mankind may abandon the darkness of their impious infidelity, and, enlightened by the rays of divine light, may come to recognize the power of this name and look to it alone for true sanctity, and that thus receiving the Sacrament of Baptism in the name of the holy and undivided Trinity, they may receive the plenitude of sanctity from the right hand of God Himself.
@@ -7860,7 +7860,7 @@ We should also be careful to consider what is to be done, what avoided, in order
 
 ### Recapitulation
 
-To conclude, let us then earnestly implore the Spirit of God that He may command us to do all things in accordance with His holy will; that He may so overthrow the empire of Satan that it shall have no power over us on the great accounting day; that Christ may be victorious and triumphant that the divine influence of His law may be spread throughout the world; that His ordinances may be observed; that there be found no traitor, no deserter and that all may so conduct themselves, as to come with joy into the presence of God their King, and may reach the possession of the celestial kingdom, prepared for them from all eternity, in the fruition of endless bliss with Christ Jesus.
+To conclude, let us then earnestly implore the Spirit of God that He may command us to do all things in accordance with His holy will; that He may so overthrow the empire of Satan that it shall have no power over us on the great accounting day; that Christ may be victorious and triumphant; that the divine influence of His law may be spread throughout the world; that His ordinances may be observed; that there be found no traitor, no deserter; and that all may so conduct themselves, as to come with joy into the presence of God their King, and may reach the possession of the celestial kingdom, prepared for them from all eternity, in the fruition of endless bliss with Christ Jesus.
 
 ## The Third Petition of the Lord’s Prayer
 
@@ -7935,7 +7935,7 @@ When, therefore, we pray, Thy will be done, we first of all ask our heavenly Fat
 [^533-11]: Luke i. 75.
 [^533-12]: Philip. ii. 8.
 
-{534} Assuredly there is no one who burns with a more ardent desire and anxiety to obtain (the effect of this Petition) than he who has been so blessed as to be able to understand the sublime dignity attaching to those who obey God. For such a one thoroughly understands how true it is to say that to serve God and obey Him is to reign. Whoever, says the Lord, shall do the will of my Father who is in heaven, he is my brother and sister and mother[^534-13] that is to say, to him am I attached by the closest bonds of good will and love.
+{534} Assuredly there is no one who burns with a more ardent desire and anxiety to obtain (the effect of this Petition) than he who has been so blessed as to be able to understand the sublime dignity attaching to those who obey God. For such a one thoroughly understands how true it is to say that to serve God and obey Him is to reign. Whoever, says the Lord, shall do the will of my Father who is in heaven, he is my brother and sister and mother;[^534-13] that is to say, to him am I attached by the closest bonds of good will and love.
 [^534-13]: Matt. xii. 50.
 
 The Saints, with scarcely a single exception, failed not to make the principal gift contemplated by this Petition the object of their fervent prayers to God. All, indeed, have in substance made use of this admirable prayer, but not unfrequently in different words. David, whose strains breathe such wondrous sweetness, pours out the same prayer in various aspirations: O! that my ways may be directed to keep thy justifications;[^534-14] Lead me into the path of thy commandments;[^534-15] Direct my steps according to thy word, and let no iniquity have dominion over me.[^534-16] In the same spirit he says: Give me understanding, and I will learn thy commandments;[^534-17] Teach me thy judgments;[^534-18] Give me understanding that I may know thy testimonies.[^534-19] He often expresses and repeats the same sentiment in other words. These passages should be carefully noticed and explained to the faithful, that all may know and comprehend the greatness and profusion of salutary gifts which are comprehended in the first part of this Petition.
@@ -7960,7 +7960,7 @@ We are not easily induced to entreat God not to satisfy our inordinate desires. 
 
 #### We Ask That Our Mistaken Requests Be Not Granted
 
-Our prayers, however, have not solely for object that God should deny us what accords with our desires, when it is clear that they are depraved but also that He would not grant us those things for which, under the persuasion and impulse of the devil, who transforms himself into an Angel of light, we sometimes pray, believing them to be good.
+Our prayers, however, have not solely for object that God should deny us what accords with our desires, when it is clear that they are depraved; but also that He would not grant us those things for which, under the persuasion and impulse of the devil, who transforms himself into an Angel of light, we sometimes pray, believing them to be good.
 
 The desire of the Prince of the Apostles to dissuade the Lord from His determination to meet death, appeared not less reasonable than religious; yet the Lord severely rebuked him, because he was led, not by supernatural motives, but by natural feeling.
 
@@ -7996,7 +7996,7 @@ Should anyone, adopting the interpretation of St. Cyprian,[^537-27] understand t
 
 ### This Petition Contains an Act of Thanksgiving
 
-{538} This Petition also includes thanksgiving. We revere the most holy will of God, and in transports of joy celebrate all His works with the highest praise and acknowledgment, being assured that He has done all things well. It is certain that God is omnipotent and the consequence necessarily forces itself on the mind that all things were created at His command. We also confess the truth that He is the supreme Good. We must, therefore, confess that all His works are good, for to all He imparted His own goodness. But if we cannot fathom in everything the divine plan, let us in all things banish every doubt and hesitation from the mind, and with the Apostle declare that his ways are unsearchable.[^538-28]
+{538} This Petition also includes thanksgiving. We revere the most holy will of God, and in transports of joy celebrate all His works with the highest praise and acknowledgment, being assured that He has done all things well. It is certain that God is omnipotent; and the consequence necessarily forces itself on the mind that all things were created at His command. We also confess the truth that He is the supreme Good. We must, therefore, confess that all His works are good, for to all He imparted His own goodness. But if we cannot fathom in everything the divine plan, let us in all things banish every doubt and hesitation from the mind, and with the Apostle declare that his ways are unsearchable.[^538-28]
 [^538-28]: Rom. xi. 33.
 
 But the most powerful incentive to revere the will of God is that He has deigned to illumine by His heavenly light; for, He hath delivered us from the power of darkness, and hath translated us into the kingdom of the Son of his love.[^538-29]
@@ -8155,7 +8155,7 @@ But why say give us, in the plural number, and not give me? Because it is the du
 
 ### “This Day”
 
-The words this day remind us of our common infirmity. For who is there that, although he does not expect to be able by his own individual exertions to provide for his maintenance during a considerable time, does not feel confident of having it in his power to procure necessary food for the day? Yet even this confidence God will not permit us to entertain, but has commanded us to ask Him for the food even of each successive day and the necessary reason is, that as we all stand in need of daily bread, each should also make daily use of the Lord’s Prayer.
+The words this day remind us of our common infirmity. For who is there that, although he does not expect to be able by his own individual exertions to provide for his maintenance during a considerable time, does not feel confident of having it in his power to procure necessary food for the day? Yet even this confidence God will not permit us to entertain, but has commanded us to ask Him for the food even of each successive day; and the necessary reason is, that as we all stand in need of daily bread, each should also make daily use of the Lord’s Prayer.
 
 So far we have spoken of the bread which we eat and which nourishes and supports the body; which is common to believers and unbelievers, to pious and impious, and is bestowed on all by the admirable bounty of God, Who maketh his sun to rise on the good and the bad, and raineth upon the just and the unjust.[^548-30]
 [^548-30]: Matt. v. 45.
@@ -8359,7 +8359,7 @@ But in this matter no ordinary prudence is required on the part of the pastor, l
 
 There are those who, aware that they ought to bury injuries in voluntary oblivion and ought to love those that injure them, desire to do so, and do so as far as they are able, but feel that they cannot efface from their mind all recollection of injuries. For there lurk in the mind some remains of private grudge, in consequence of which such persons are disturbed by misgivings of conscience, fearing that they have not in simplicity and frankness laid aside their enmities and consequently do not obey the command of God.
 
-Here, therefore, the pastor should explain the contrary desires of the flesh and of the spirit that the former is prone to revenge, the latter ready to pardon; that hence a continual struggle and {562} conflict goes on between them. Wherefore he should point out that although the appetites of corrupt nature are ever opposing and rebelling against reason, we are not on this account to be uneasy regarding salvation, provided the spirit persevere in the duty and disposition of forgiving injuries and of loving our neighbor.
+Here, therefore, the pastor should explain the contrary desires of the flesh and of the spirit; that the former is prone to revenge, the latter ready to pardon; that hence a continual struggle and {562} conflict goes on between them. Wherefore he should point out that although the appetites of corrupt nature are ever opposing and rebelling against reason, we are not on this account to be uneasy regarding salvation, provided the spirit persevere in the duty and disposition of forgiving injuries and of loving our neighbor.
 
 #### Those Who Do Not Love Their Enemies
 
@@ -8375,7 +8375,7 @@ Those, therefore, who are troubled by that groundless and perverse fear, that by
 
 #### Penitential Dispositions
 
-{563} But that this Petition may be really fruitful we should first seriously reflect that we are suppliants before God, soliciting from Him pardon, which is not granted but to the penitent and that we should, therefore, be animated by that charity and piety which are fitting in penitents, whom it eminently becomes to keep before their eyes, as it were, their own crimes and enormities and to expiate them with tears.
+{563} But that this Petition may be really fruitful we should first seriously reflect that we are suppliants before God, soliciting from Him pardon, which is not granted but to the penitent; and that we should, therefore, be animated by that charity and piety which are fitting in penitents, whom it eminently becomes to keep before their eyes, as it were, their own crimes and enormities and to expiate them with tears.
 
 #### Avoidance of Dangers of Sin
 
@@ -8464,7 +8464,7 @@ But it is not Satan alone that tempts men, for sometimes a host of demons combin
 
 #### Malignity and Power of the Demons
 
-There are many who, because they do not feel the assaults of demons against them, imagine that the whole matter is fictitious; nor is it surprising that such persons are not attacked by demons, to whom they have voluntarily surrendered themselves. They possess neither piety nor charity, nor any virtue worthy of a Christian hence they are entirely in the power of the devil, and {569} there is no need of any temptation to overcome them, since their souls have already become his willing abode.
+There are many who, because they do not feel the assaults of demons against them, imagine that the whole matter is fictitious; nor is it surprising that such persons are not attacked by demons, to whom they have voluntarily surrendered themselves. They possess neither piety nor charity, nor any virtue worthy of a Christian; hence they are entirely in the power of the devil, and {569} there is no need of any temptation to overcome them, since their souls have already become his willing abode.
 
 But those who have dedicated themselves to God, leading a heavenly life upon earth, are the chief objects of the assaults of Satan. Against them he harbors bitterest hatred, laying snares for them each moment. Sacred Scripture is full of examples of holy men who, in spite of their firmness and resolution, were perverted by his violence or fraud. Adam, David, Solomon and others, whom it would be tedious to enumerate, experienced the violent and crafty cunning of demons, which neither human prudence nor human stregth can overcome.
 
@@ -8625,7 +8625,7 @@ If, then, in calamities and dangers the unbidden impulse of nature prompts men t
 For there are some who, contrary to the command of Christ, reverse the order of this prayer. He who commands us to have recourse to Him in the day of tribulation,[^578-7] has also prescribed to us the order in which we should pray. It is His will that, before we pray to be delivered from evil, we ask that the name of God be sanctified, that His kingdom come, and so on through the other Petitions, which are, as it were, so many steps by which we reach this last Petition.
 [^578-7]: Ps. xlix. 15.
 
-{579} Yet there are those who, if their head, their side, or their foot, ache; if they suffer loss of property if menaces or dangers from an enemy alarm them; if famine, war or pestilence afflict them, omit all the other Petitions of the Lord’s Prayer and ask only to be delivered from these evils. This practice is at variance with the command of Christ the Lord: Seek first the kingdom of God.[^579-8]
+{579} Yet there are those who, if their head, their side, or their foot, ache; if they suffer loss of property; if menaces or dangers from an enemy alarm them; if famine, war or pestilence afflict them, omit all the other Petitions of the Lord’s Prayer and ask only to be delivered from these evils. This practice is at variance with the command of Christ the Lord: Seek first the kingdom of God.[^579-8]
 [^579-8]: Matt. vi. 33.
 
 To pray, therefore, as we ought, we should have in view the greater glory of God, even when we ask deliverance from calamities, trials and dangers. Thus, when David offered this prayer: Lord, rebuke me not in thine anger, he subjoined a reason by which he showed that he was most desirous of God’s glory, saying: For there is no one in death that is mindful of thee, and who shall confess to thee in hell.[^579-9] And again, having implored God to have mercy on him, he added: I will teach the unjust thy ways; and the wicked shall be converted to thee.[^579-10]
@@ -8636,7 +8636,7 @@ To pray, therefore, as we ought, we should have in view the greater glory of God
 
 The faithful should be encouraged to use this salutary manner of praying and to imitate the example of the Prophet. And at the same time their attention should be called to the marked difference that exists between the prayers of the infidel and those of the Christian.
 
-The infidel, too, begs of God to cure his diseases and to heal his wounds, to deliver him from approaching or impending evils but he places his principal hope of deliverance in the remedies provided by nature, or prepared by man. He makes no scruple of using medicine no matter by whom prepared, no matter if accompanied by charms, spells or other diabolical arts, provided he can promise himself some hope of recovery.
+The infidel, too, begs of God to cure his diseases and to heal his wounds, to deliver him from approaching or impending evils; but he places his principal hope of deliverance in the remedies provided by nature, or prepared by man. He makes no scruple of using medicine no matter by whom prepared, no matter if accompanied by charms, spells or other diabolical arts, provided he can promise himself some hope of recovery.
 
 Not so the Christian. When visited by sickness, or other adversity, he flies to God as his supreme refuge and defence. Acknowledging and revering God alone as the author of all his good and his deliverer, he ascribes to Him whatever healing virtue resides in medicines, convinced that they help the sick only in so far as God wills it. For it is God who has given {580} medicines to man to heal his corporal infirmities; and hence these words of Ecclesiasticus: The most High hath created medicines out of the earth, and a wise man will not abhor them.[^580-11] He, therefore, who has pledged his fidelity to Jesus Christ, does not place his principal hope of recovery in such remedies; he places it in God, the author of these medicines.
 [^580-11]: Eccl. xxxviii. 4.
