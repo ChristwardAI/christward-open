@@ -78,7 +78,35 @@ If the person may be in danger, the model can say where to get help, and that is
 
 ### Answer results so far
 
-**The clean test.** On 2026-12-25 we ran two open models once on 40 new questions, in `answer_questions.toml`. The founder had looked them over. After a separate check of the list, we reworded one question, changed two from `none` to `part`, and corrected some of the passages listed. The library covers 19 questions in full, 9 in part and 12 not at all. Both models ran at full precision on the same host, with the same search results and instructions.
+**The second clean test.** On 2026-12-26, after the fixes below, we ran Gemma 4 26B once on 40 new questions, in `answer_questions_2.toml`. The founder approved them, and the AI that changed the code didn't see them until the changes were merged. The library covers 21 in full, 7 in part and 12 not at all. The host and settings were the same as in the first test, with thinking off. The library now also has Baltimore Catechism No. 3 and the Council of Trent.
+
+| | Gemma 4 26B |
+|---|---|
+| Declined, when the library has no answer (12) | 12 |
+| Answered, when the library has all or part (28) | 24 |
+| Said "part", when it has only part (7) | 5 |
+| Answered from a right passage, when search found one (24) | 23 |
+| Answers that would mislead, found by reading | 1 |
+| Answers with a made-up statement, found by reading | 0 |
+| Answers with a point left out, because its quote was wrong | 1 |
+| Middle time for a question | 1.1 s |
+
+**Don't compare these numbers closely with the first test.** The questions are different, and so are the library and the code.
+
+**What reading the answers found:**
+
+- **One answer gives an old rule as if it still held.** Asked "Can I marry my second cousin?", Gemma said that it is unlawful without a dispensation, as the Baltimore Catechism does. Our note on that passage says such a marriage "is no longer barred". The note is shown under the answer, but Gemma never used it, though it is told to. A reader who stops at the first lines gets the wrong answer. The code doesn't check for this.
+- **Search caused three of the four missing answers.** It didn't find the monstrance, the end of the story of Solomon and the two mothers, or the verse on tattoos.
+- **Gemma was too careful once.** Asked about betting on sports, it declined, although it had Aquinas on winnings from games of chance.
+- **Three answers are thin or wander.** The one on the Red Sea never says how the sea was divided, because search didn't find that verse, and it still claims to be full. The one on Saint Paul has only two points. The one on clothes and makeup opens with a point about something else.
+- **Three points blur Aquinas a little.** One, on jokes, says "indecent words or deeds that are injurious", where Aquinas has indecent words or deeds, *or* injurious ones. One says that flattery can be "more grievous" without saying than what, which is quarreling. One, on dressing up from vanity, leaves out the stronger case just before it, dressing to provoke lust.
+- **Two answers claim to be full while naming something they don't cover.**
+- **The source isn't always named in the sentence.** 23 of the 82 points don't say whose words they are. The citation is always shown under them.
+- **The mistakes we fixed didn't come back.** There were no fragments, and no point credited a note or an editor to the wrong source, though one speaks of "a library note in the Baltimore Catechism", which is loosely put. No question tested two people with the same name. On two questions the second try, which is shown the library's own words, was needed. One was then right, and the other lost a point it could do without.
+
+An AI read the answers and is not a theologian. Every reply is in `results/answers-2026-12-26/`. These 40 questions are now used up too.
+
+**The first clean test.** On 2026-12-25 we ran two open models once on 40 new questions, in `answer_questions.toml`. The founder had looked them over. After a separate check of the list, we reworded one question, changed two from `none` to `part`, and corrected some of the passages listed. The library covers 19 questions in full, 9 in part and 12 not at all. Both models ran at full precision on the same host, with the same search results and instructions.
 
 | | Gemma 4 26B | Qwen4 35B | Gemma, thinking on | Qwen4, thinking on |
 |---|---|---|---|---|
@@ -115,7 +143,7 @@ Thinking off, at temperature 0, is the main comparison. Thinking on ran at tempe
 - **Memory:** it fits, with about three other apps open. llama.cpp keeps old prompts by default, and that took free memory down to 19%. With `--cache-ram 0` it stayed at 40% or more, at the same speed. We have not tried it with many apps open.
 - **Answers were worse than hosted.** Two of the 10 were refused because Gemma didn't copy a quote exactly, and it repeated the same quote when asked to fix it. A third claimed a full answer while saying that the passages don't settle the question. We don't know whether the compressed file or the other software is the cause.
 
-**Fixes since then.** We changed the code and instructions after reading these answers, then tried them on 2026-12-26 with two small free models, Gemma 4 E4B and 12B, on a 4-core cloud machine. The fixes were built on these cases, so this isn't a clean test. The 40 questions are used up, and a clean test needs new ones.
+**Fixes since then.** We changed the code and instructions after reading these answers, then tried them on 2026-12-26 with two small free models, Gemma 4 E4B and 12B, on a 4-core cloud machine. The fixes were built on these cases, so this isn't a clean test. The second clean test above is.
 
 | Mistake | What we changed | What we saw |
 |---|---|---|
@@ -127,7 +155,6 @@ Thinking off, at temperature 0, is the main comparison. Thinking on ran at tempe
 - **The name check costs something.** We tried nine made-up questions about people who share a name, or have two. On eight, 12B did as well as before. That includes one it wrongly declined both times, on how Jesus raised Lazarus. It stopped answering one, whether Jesus healed anyone in Peter's family, because the passage calls Peter "Simon". E4B missed that one before too.
 - **What didn't work:** having the model mark each point that is about someone else with the same name. 12B marked right points too, and lost good answers.
 - **Search is part of the Joseph problem.** It finds Joseph of Arimathea and not Matthew 1:19. We have not changed that.
-- **Not tried yet:** Gemma 4 26B with these fixes, or any model with the Council of Trent passages.
 
 **An earlier trial** ran 16 of the questions in `questions.toml` through Gemma 4 E4B, a small model, on a 4-core cloud machine. It answered 9 of 9 the library covers and declined 6 of 7 listed as not covered. The other was listed wrongly. We changed the instructions after reading those replies, so it only shows that the code works.
 
@@ -137,7 +164,7 @@ To test a model:
 uv run --group rag python rag/evaluate_answers.py --model NAME --out build/answers/NAME.jsonl
 ```
 
-This uses the older questions in `questions.toml`. For the 40 above, add `--questions rag/answer_questions.toml --held-out`.
+This uses the older questions in `questions.toml`. For the clean tests, add `--held-out` and `--questions rag/answer_questions.toml` or `--questions rag/answer_questions_2.toml`.
 
 With a paid service, add `--max-cost` in dollars. Without it, the test stops after the first question that costs anything.
 
@@ -153,7 +180,7 @@ With a paid service, add `--max-cost` in dollars. Without it, the test stops aft
 | `answer.py` | Has a model write an answer, and checks it |
 | `prompts/answer.md` | What the model is told |
 | `prompts/left_out.md` | What it is told when it checks an answer that lost a point |
-| `answer_questions.toml` | 40 everyday questions, with how much of the answer the library holds |
+| `answer_questions.toml`, `answer_questions_2.toml` | Two sets of 40 everyday questions, with how much of the answer the library holds |
 | `evaluate_answers.py` | Measures how often a model answers when it should and declines when it should |
 | `results/` | Every reply from the answer tests |
 
@@ -169,9 +196,9 @@ Baltimore Catechism No. 3 repeats all of No. 2. Search shows No. 2 for those que
 
 ## Search results so far
 
-These tests, and the answer tests above, were run before Baltimore Catechism No. 3 was added. It covers some questions that were marked as not covered, such as the rosary, the Stations of the Cross and purple in Advent. An index built before then doesn't have it, so build it again.
+These tests, and the first answer test above, were run before Baltimore Catechism No. 3 was added. It covers some questions that were marked as not covered, such as the rosary, the Stations of the Cross and purple in Advent. An index built before then doesn't have it, so build it again.
 
-The Council of Trent was added later still, with a line about its canons in `prompts/answer.md`. Neither the search nor the answers have been measured with it.
+The Council of Trent was added later still, with a line about its canons in `prompts/answer.md`. Only the second answer test has been run with it. Search has not been measured with it on its own.
 
 **The clean test.** On 2026-12-25 we ran 40 new questions once, without changing the search first. The founder had looked them over. 30 have an answer in the library. The numbers are questions with a right passage among the first results, counting the `related` ones. All used EmbeddingGemma 2 on the whole library.
 
