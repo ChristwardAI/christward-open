@@ -20,6 +20,7 @@ from pathlib import Path
 
 PROMPT = Path(__file__).resolve().parent / "prompts" / "answer.md"
 LEFT_OUT_PROMPT = PROMPT.with_name("left_out.md")
+UNUSED_NOTE_PROMPT = PROMPT.with_name("unused_note.md")
 ADDRESS = "http://127.0.0.1:8080/v1"
 PASSAGES = 10
 MAX_TOKENS = 4000
@@ -29,6 +30,7 @@ TRIES = 2
 QUOTE_WORDS = 4
 MAX_POINTS = 6
 MAX_MERGED = 10  # With limits that only the second try sets, which may repeat a point.
+MAX_NOTED = 3  # Points added from notes that the answer passed over.
 # What services answer when they don't know a setting. Retrying would not help with others.
 UNSUPPORTED = (400, 404, 422)
 
@@ -39,6 +41,10 @@ LEFT_OUT = (
     "passages. "
     "It may have held an exception, a condition or a passage that says otherwise, so this "
     "answer is not complete."
+)
+UNUSED_NOTE = (
+    "Read our notes below as well. They add to or update something quoted here, and this answer "
+    "doesn't use all of them."
 )
 CLOSING = (
     "Written by AI from historic texts. It may be wrong and has no religious authority. "
@@ -97,6 +103,28 @@ LEFT_OUT_SCHEMA = {
     "required": ["check", "show"],
     "additionalProperties": False,
 }
+UNUSED_NOTE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "check": {"type": "string"},
+        "points": {
+            "type": "array",
+            "maxItems": MAX_NOTED,
+            "items": {
+                "type": "object",
+                "properties": {
+                    "note": {"type": "integer"},
+                    "quote": {"type": "string"},
+                    "text": {"type": "string"},
+                },
+                "required": ["note", "quote", "text"],
+                "additionalProperties": False,
+            },
+        },
+    },
+    "required": ["check", "points"],
+    "additionalProperties": False,
+}
 # Signs that a point leans on an earlier one. The first list only counts at its start.
 LEANS = re.compile(
     r"^(?:but|yet|so|thus|hence|then|however|therefore|otherwise|instead|still|similarly"
@@ -124,6 +152,7 @@ FILLER = frozenset(
 )
 SAME_POINT = 0.7  # How much of a refused point must be in another for it to be the same.
 SAME_NOTE = 0.5  # Lower, because blocking an answer by mistake costs less.
+SAME_SUBJECT = 0.6  # How much of one note must be in another for them to say much the same.
 
 
 # A point that credits the library's own notes, and one where some other source speaks.
@@ -136,6 +165,21 @@ SPEAKER = re.compile(
     rf"|\baccording to (?:[\w’']+\s+){{0,3}}?{SOURCES}\b",
     re.IGNORECASE,
 )
+# Notes on every canon of Trent. They explain what a canon is, not what has changed.
+ABOUT_CANONS = (
+    "This note is about people, and does not take back what the council taught.",
+    "The Code of Canon Law of 1983 does not use the word anathema.",
+)
+# Words that say something is not as it was. The second list is only searched for in our
+# notes, where "current law" is enough to show that a rule has changed.
+CHANGE = re.compile(
+    r"\b(?:now|no longer|(?:not|n['’]t) any ?more|chang\w+|end(?:ed|s)|stopp?(?:ed|s)|used to"
+    r"|ceas\w+|g[ai]ven? up|reject\w*|overturn\w*|replac\w+|dropp?\w+|abolish\w*|abandon\w*"
+    r"|repeal\w*|revers\w+|lifted|removed|formerly|previously|once)\b",
+    re.IGNORECASE,
+)
+CHANGED = re.compile(rf"{CHANGE.pattern}|\b(?:since|new|current(?:ly)?)\b", re.IGNORECASE)
+DENIAL = re.compile(r"\b(?:not?|never|none|nor|neither|cannot|without)\b|n['’]t\b", re.IGNORECASE)
 STOCK_WORDS = re.compile(
     r"\bif any ?one,? (?:\w+,? )?(?:saith|says|asserts|denieth|denies)\b(?:,? that\b)?"
     r"|\blet him be anathema\b"
@@ -519,6 +563,96 @@ def stands_without(question: str, result: dict, complete) -> tuple[bool, str]:
         return False, reply
 
 
+def stems(text: str) -> set[str]:
+    """The starts of a text's longer words, so that "marry" matches "marriage"."""
+    return {word[:4] for word in WORD.findall(text.lower()) if len(word) >= 4}
+
+
+def unused_notes(points: list[dict]) -> list[dict]:
+    """Our notes shown with the points that none of them uses.
+
+    Without them, a point may give an old rule as if it still held. Each note counts by
+    itself, unless a used one says most of the same.
+    """
+    used = [point["note"]["text"] for point in points if point["note"]]
+    unused = {}
+    for point in points:
+        notes = [n for n in point["notes"] if not n["text"].startswith(ABOUT_CANONS)]
+        # A point may speak of a note while it quotes the passage. We only know which if
+        # there is just one.
+        if len(notes) == 1 and OURS.search(point["text"]):
+            used.append(notes[0]["text"])
+        unused |= {note["text"]: note for note in notes}
+    return [
+        note
+        for text, note in unused.items()
+        if not any(share(text, other) >= SAME_SUBJECT for other in used)
+    ]
+
+
+def points_from_notes(question: str, points: list[dict], groups, complete) -> tuple[list, str]:
+    """Asks the model for points from the notes that its answer passes over. Those that
+    can't be checked are left out. Also gives the raw reply, or why there is none.
+
+    The model sees only the notes, not the passages, because a small model went back to
+    the passages instead.
+    """
+    # The same note can be on several passages. The one that the answer quotes counts first.
+    quoted_ids = {passage["id"] for point in points for passage in point["passages"]}
+    holders = {}
+    for group in sorted(groups, key=lambda g: not any(p["id"] in quoted_ids for p in g)):
+        for passage in sorted(group, key=lambda p: p["id"] not in quoted_ids):
+            for note in passage["notes"]:
+                holders.setdefault(note["text"], (passage, group))
+    unused = unused_notes(points)
+    answered = "\n".join(f"- {point['text']}" for point in points)
+    listed = "\n".join(
+        f"{number}. On {holders[note['text']][0]['label']}: {note['text']} "
+        f"({note['source']['title']}, {note['source']['locator']}; authority: {note['authority']})"
+        for number, note in enumerate(unused, 1)
+    )
+    messages = [
+        {"role": "system", "content": UNUSED_NOTE_PROMPT.read_text("utf-8")},
+        {
+            "role": "user",
+            "content": f"QUESTION: {question.strip()}\n\nANSWER:\n{answered}\n\nNOTES:\n{listed}",
+        },
+    ]
+    try:
+        reply = complete(messages, UNUSED_NOTE_SCHEMA)
+    except Exception as error:  # Whatever went wrong, the answer itself is still good.
+        return [], f"No reply: {error!r}"
+    try:
+        found = [
+            (number_in(p["note"]), p["quote"].strip(), p["text"].strip())
+            for p in read(reply, "points")["points"][:MAX_NOTED]
+        ]
+    except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
+        return [], reply
+    added = {}
+    for number, quote, text in found:
+        if not 1 <= number <= len(unused):
+            continue
+        note = unused[number - 1]
+        shown = in_context(quote, note["text"])
+        if not shown or not SENTENCE.fullmatch(text):
+            continue
+        # A note that says a teaching still holds must not be read as saying that it changed,
+        # or that it is not so.
+        changed = CHANGE.search(text) and not CHANGED.search(note["text"])
+        denied = DENIAL.search(text) and not DENIAL.search(shown)
+        if not changed and not denied:
+            if not OURS.search(text):
+                text = f"A library note says this: {text}"
+            passage, group = holders[note["text"]]
+            notes = [n for p in group for n in p["notes"]]
+            words = {"text": text, "quote": shown, "passages": [passage]}
+            added[text] = {"place": 0, **words, "note": note, "notes": notes}
+    # A model may lead with a general rule. What names the person's own case goes first.
+    asked = stems(question)
+    return sorted(added.values(), key=lambda p: -len(asked & stems(p["text"]))), reply
+
+
 def suggestions(reply: str, groups: list[list[dict]]) -> str:
     """The library's real words for each quote that isn't in the passages."""
     try:
@@ -631,13 +765,14 @@ def answer(question: str, complete, search=None) -> dict:
     passages they are in, and all notes on those and the passages read with them. If the
     sentences are from one of our notes, note is that note. help says where to turn if
     the person may need it. left_out is whether a point was. replies, verdict (the model's
-    word on whether the rest can be shown), problems and seen are for testing.
+    word on whether the rest can be shown), problems, noted (its reply about notes that the
+    answer passed over) and seen are for testing. unused_note is whether one still is.
     """
     if search is None:
         from search import search
     groups = groups_of(search(question, PASSAGES))
     result = {"coverage": "none", "points": [], "missing": "", "help": ""}
-    replies, problems, verdict = [], [], ""
+    replies, problems, verdict, noted = [], [], "", ""
     if groups:
         messages = messages_for(question, groups)
         for _ in range(TRIES):
@@ -667,6 +802,10 @@ def answer(question: str, complete, search=None) -> dict:
                     raise BadReply("the rest may not make sense without the dropped point")
             # Help is never lost, even if only an earlier reply offered it.
             result = answered | {"help": answered["help"] or help_in(replies)}
+            if unused_notes(result["points"]):
+                added, noted = points_from_notes(question, result["points"], groups, complete)
+                # First, because a reader may stop after the first lines.
+                result["points"] = [*added, *result["points"]]
         except BadReply as problem:
             problems.append(str(problem))
             result |= {"coverage": "failed", "help": help_in(replies)}
@@ -675,9 +814,11 @@ def answer(question: str, complete, search=None) -> dict:
         "question": question,
         **result,
         "left_out": "left_out" in result,
+        "unused_note": bool(unused_notes(result["points"])),
         "replies": replies,
         "verdict": verdict,
         "problems": problems,
+        "noted": noted,
         "seen": seen,
     }
 
@@ -713,6 +854,8 @@ def as_text(result: dict) -> str:
     else:
         if result["left_out"]:
             parts.append(LEFT_OUT)
+        if result["unused_note"]:
+            parts.append(UNUSED_NOTE)
         parts += [*body_of(result), CLOSING]
     return "\n\n".join(filter(None, parts))
 

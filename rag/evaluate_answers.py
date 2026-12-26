@@ -14,7 +14,7 @@ import time
 import tomllib
 from pathlib import Path
 
-from answer import ADDRESS, LEFT_OUT_PROMPT, PROMPT, answer, local_model, read
+from answer import ADDRESS, LEFT_OUT_PROMPT, PROMPT, UNUSED_NOTE_PROMPT, answer, local_model, read
 from evaluate import QUESTIONS, first_hit
 
 
@@ -105,6 +105,7 @@ if __name__ == "__main__":
         "settings": args.settings,
         "prompt": PROMPT.read_text("utf-8"),
         "left_out_prompt": LEFT_OUT_PROMPT.read_text("utf-8"),
+        "unused_note_prompt": UNUSED_NOTE_PROMPT.read_text("utf-8"),
     }
     saved = args.out.read_text("utf-8").splitlines() if args.out.exists() else []
     if saved and json.loads(saved[0]) != setup:
