@@ -1,0 +1,268 @@
+# Notes on passages that a later source changes or completes.
+# These are the cases we know of. More may exist.
+
+[[notes]]
+passages = ["254", "257", "258"]
+text = "The fast is now shorter: at least one hour before Communion, from food and drink other than water and medicine. The elderly, the sick and those who care for them may receive even if they have eaten within the hour."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 919 §§1, 3"
+
+[[notes]]
+passages = ["167", "168"]
+text = "The bishop is still the ordinary minister. A priest can also confirm validly when the law or the competent authority gives him the faculty, for example when he baptizes an adult by virtue of his office, or when someone is in danger of death."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 882-883"
+
+[[notes]]
+passages = ["170"]
+text = "The words of Confirmation in the Latin Church were changed in 1971. The rite now uses a shorter formula, taken from the Byzantine rite, about being sealed with the gift of the Holy Spirit."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Divinae consortium naturae"
+author = "Paul VI"
+date = "15 August 1971"
+locator = "The decree near the end, on the words of the sacrament (read in Latin)"
+
+[[notes]]
+passages = ["137", "142", "143", "271", "272", "273", "274", "276", "277"]
+text = "Church law now calls Extreme Unction the anointing of the sick. It can be given as soon as a member of the faithful who has reached the use of reason begins to be in danger from sickness or old age, and it can be repeated."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 998, 1004"
+
+[[notes]]
+passages = ["288", "289", "389"]
+text = "A Catholic may marry a baptized Christian who is not Catholic with the permission of the local ordinary (usually the bishop or his vicar), under set conditions. For a Catholic, marriage with an unbaptized person is invalid without a dispensation."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1086 §§1-2, 1124-1125"
+
+[[notes]]
+passages = ["389", "403"]
+text = "Marriage between blood relatives in the collateral line is now invalid up to and including the fourth degree. Degrees are now counted by adding the persons in both lines and leaving out the common ancestor, so first cousins are in the fourth degree. The third degree in this catechism meant second cousins, whose marriage is no longer barred. An 1891 book that prints this catechism says \"fourth degree\" here."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 108 §3, 1091 §2"
+
+[[notes]]
+passages = ["389", "393", "394", "396"]
+text = "Current law sets abstinence from meat, or another food the bishops' conference chooses, on Fridays that are not solemnities. Fasting and abstinence are required on Ash Wednesday and Good Friday. A bishops' conference can set the details and allow other penances instead."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1250-1253"
+
+[[notes]]
+passages = ["121"]
+text = "The Church still teaches that those who know Christ made the Catholic Church necessary, and refuse to enter it or stay in it, cannot be saved. This does not mean that everyone outside it is lost. Those who through no fault of their own do not know the Gospel or the Church, but sincerely seek God and with the help of grace try to do His will as they know it, can be saved."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Lumen Gentium"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "nos. 14, 16"
+
+[[notes]]
+passages = ["154"]
+text = "The Church still teaches that Baptism is necessary for those who have heard the Gospel and been able to ask for it. God is not bound by His sacraments. Martyrs who die unbaptized, catechumens who desired Baptism, and those who seek the truth and do God's will without knowing the Gospel can be saved. The Church entrusts children who die without Baptism to the mercy of God and allows us to hope for their salvation."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Catechism of the Catholic Church"
+author = "Catholic Church, promulgated by John Paul II"
+date = "English edition as published on the Vatican website; year not stated"
+locator = "nos. 1257-1261"
+
+[[notes]]
+passages = ["155"]
+text = "The ordinary minister of Baptism is a bishop, priest or deacon. In a case of necessity, any person with the right intention can baptize."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 861"
+
+[[notes]]
+passages = ["278"]
+text = "Current law names three orders: bishop, priest and deacon."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1009 §1"
+
+[[notes]]
+passages = ["389", "404"]
+text = "When at least one of the two is Catholic, a marriage is generally valid only when it takes place before two witnesses and the local ordinary, the pastor, or a priest or deacon delegated by one of them. The law allows some exceptions, such as danger of death or a dispensation in a mixed marriage."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1108, 1112, 1116-1117, 1127"
+
+[[notes]]
+passages = ["389", "405"]
+text = "The Code of 1983 replaced the older Code of 1917, and its canons on marriage have no rule against solemn weddings in Advent or Lent. This note covers the Code only, not the rules in the liturgical books."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 6 §1, 1055-1165"
+
+[[notes]]
+passages = ["355", "389", "390"]
+text = "Mass on the evening before a Sunday or holy day also meets the obligation."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1248 §1"
+
+[[notes]]
+passages = ["358", "359", "360"]
+text = "Current law does not speak of servile work. On Sundays and holy days it asks the faithful to avoid work and business that hinder the worship of God, the joy of the Lord's day, or proper rest of mind and body."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1247"
+
+[[notes]]
+passages = ["259", "389", "400", "401"]
+text = "The yearly Communion is to be received during the Easter season, or at another time in the year for a just cause. The dates for the United States in question 401 have not been checked against current rules."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 920"
+
+[[notes]]
+passages = ["163"]
+text = "Current law does not require a saint's name. Parents, sponsors and the pastor are to see that the name is not foreign to Christian sensibility."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-25
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 855"
+
+[[notes]]
+passages = ["169"]
+text = "The holy oils may now be pressed from olives or from other plants. In a case of necessity, a priest can bless the oil for the anointing of the sick during the sacrament itself."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-25
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 847 §1, 999"
+
+[[notes]]
+passages = ["323"]
+text = "The Second Vatican Council teaches that people born into separated Christian communities today, who grow up believing in Christ there, cannot be accused of the sin of the separation. Those who are truly baptized are in communion with the Catholic Church, though imperfectly, and Catholics should accept them as brothers."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-25
+
+[notes.source]
+title = "Unitatis redintegratio"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "no. 3"

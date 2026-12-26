@@ -1,0 +1,751 @@
+# Places where the digital copy differs from the old printing, which wins.
+# "page" is the printed page that shows the new words. The page image is two
+# higher, so printed page 27 is image 29.
+# "[later wording removed]" marks words from a later reprint. We don't know who
+# holds rights in them, so they are not kept here or in source/.
+#
+# Exceptions. Both copies share a plain misprint in questions 60, 551, 746, 1089, 1146
+# and 1287, so there "page" shows the misprint. Pages 110 and 111 are missing from the
+# 1921 scan, so page 111 (questions 551 and 556) was read in the 1974 reprint.
+
+[[corrections]]
+passage = "60"
+field = "answer"
+old = "prophesy fulfilled"
+new = "prophecy fulfilled"
+page = 18
+
+[[corrections]]
+passage = "90"
+field = "answer"
+old = "ever-lasting"
+new = "everlasting"
+page = 24
+
+[[corrections]]
+passage = "97"
+field = "answer"
+old = "ever-lasting"
+new = "everlasting"
+page = 25
+
+[[corrections]]
+passage = "109"
+field = "question"
+old = "Hope, Love, and"
+new = "Hope, Love and"
+page = 27
+
+[[corrections]]
+passage = "118"
+field = "answer"
+old = "must:--"
+new = "must--"
+page = 29
+
+[[corrections]]
+passage = "118"
+field = "answer"
+old = "has, reached"
+new = "has reached"
+page = 29
+
+[[corrections]]
+passage = "125"
+field = "answer"
+old = "serve God:"
+new = "serve God;"
+page = 31
+
+[[corrections]]
+passage = "151"
+field = "answer"
+old = "know Him because"
+new = "know him because"
+page = 35
+
+[[corrections]]
+passage = "177"
+field = "answer"
+old = "fulfill"
+new = "fulfil"
+page = 39
+
+[[corrections]]
+passage = "215"
+field = "answer"
+old = "(2) Things"
+new = "(2) things"
+page = 46
+
+[[corrections]]
+passage = "215"
+field = "answer"
+old = "(3) Things"
+new = "(3) things"
+page = 46
+
+[[corrections]]
+passage = "215"
+field = "answer"
+old = "(4) Things"
+new = "(4) things"
+page = 46
+
+[[corrections]]
+passage = "252"
+field = "answer"
+old = "(2) She"
+new = "(2) she"
+page = 52
+
+[[corrections]]
+passage = "280"
+field = "answer"
+old = "offense"
+new = "offence"
+page = 58
+
+[[corrections]]
+passage = "290"
+field = "answer"
+old = "slight offense"
+new = "slight offence"
+page = 60
+
+[[corrections]]
+passage = "290"
+field = "answer"
+old = "an offense"
+new = "an offence"
+page = 60
+
+[[corrections]]
+passage = "292"
+field = "question"
+old = "offenses"
+new = "offences"
+page = 60
+
+[[corrections]]
+passage = "292"
+field = "answer"
+old = "offenses"
+new = "offences"
+page = 60
+
+[[corrections]]
+passage = "322"
+field = "question"
+old = "signify and"
+new = "signify, and"
+page = 65
+
+[[corrections]]
+passage = "331"
+field = "answer"
+old = "created us;"
+new = "created us:"
+page = 67
+
+[[corrections]]
+passage = "359"
+field = "answer"
+old = "Joseph: (1) Because"
+new = "Joseph (1) because"
+page = 72
+
+[[corrections]]
+passage = "359"
+field = "answer"
+old = "(2) Because"
+new = "(2) because"
+page = 72
+
+[[corrections]]
+passage = "375"
+field = "answer"
+old = "offenses"
+new = "offences"
+page = 75
+
+[[corrections]]
+passage = "384"
+field = "answer"
+old = "By His death"
+new = "By his death"
+page = 77
+
+[[corrections]]
+passage = "393"
+field = "answer"
+old = "worshipping"
+new = "worshiping"
+page = 79
+
+[[corrections]]
+passage = "402"
+field = "answer"
+old = "dammed"
+new = "damned"
+page = 81
+
+[[corrections]]
+passage = "447"
+field = "question"
+old = "Confirmation"
+new = "confirmation"
+page = 89
+
+[[corrections]]
+passage = "487"
+field = "answer"
+old = "worshipped"
+new = "worshiped"
+page = 97
+
+[[corrections]]
+passage = "490"
+field = "answer"
+old = "namely, the"
+new = "namely the"
+page = 97
+
+[[corrections]]
+passage = "493"
+field = "answer"
+old = "practice"
+new = "practise"
+page = 98
+
+[[corrections]]
+passage = "510"
+field = "answer"
+old = "person: (1)"
+new = "person (1)"
+page = 101
+
+[[corrections]]
+passage = "510"
+field = "answer"
+old = "practices"
+new = "practises"
+page = 102
+
+[[corrections]]
+passage = "541"
+field = "answer"
+old = "defense"
+new = "defence"
+page = 108
+
+[[corrections]]
+passage = "551"
+field = "answer"
+old = "clerical rules"
+new = "clerical rulers"
+page = 111
+
+[[corrections]]
+passage = "556"
+field = "question"
+old = "put firm belief"
+new = "put a firm belief"
+page = 111
+
+[[corrections]]
+passage = "561"
+field = "answer"
+old = "teaching us our"
+new = "teaching as our"
+page = 112
+
+[[corrections]]
+passage = "607"
+field = "answer"
+old = "(3) To have"
+new = "(3) to have"
+page = 124
+
+[[corrections]]
+passage = "625"
+field = "answer"
+old = "practice"
+new = "practise"
+page = 128
+
+[[corrections]]
+passage = "630"
+field = "answer"
+old = "(1) Of"
+new = "(1) of"
+page = 129
+
+[[corrections]]
+passage = "647"
+field = "answer"
+old = "(6) The"
+new = "(6) the"
+page = 133
+
+[[corrections]]
+passage = "686"
+field = "answer"
+old = "practice"
+new = "practise"
+page = 141
+
+[[corrections]]
+passage = "687"
+field = "question"
+old = "practice"
+new = "practise"
+page = 142
+
+[[corrections]]
+passage = "687"
+field = "answer"
+old = "practice"
+new = "practise"
+page = 142
+
+[[corrections]]
+passage = "709"
+field = "answer"
+old = "practice"
+new = "practise"
+page = 146
+
+[[corrections]]
+passage = "734"
+field = "answer"
+old = "sins: (1)"
+new = "sins (1)"
+page = 153
+
+[[corrections]]
+passage = "734"
+field = "answer"
+old = "and; (2)"
+new = "and (2)"
+page = 153
+
+[[corrections]]
+passage = "743"
+field = "answer"
+old = "faults: (1)"
+new = "faults (1)"
+page = 155
+
+[[corrections]]
+passage = "746"
+field = "answer"
+old = "pretented"
+new = "pretended"
+page = 156
+
+[[corrections]]
+passage = "762"
+field = "answer"
+old = "offense"
+new = "offence"
+page = 160
+
+[[corrections]]
+passage = "775"
+field = "answer"
+old = "theaters"
+new = "theatres"
+page = 162
+
+[[corrections]]
+passage = "795"
+field = "question"
+old = "offense"
+new = "offence"
+page = 167
+
+[[corrections]]
+passage = "795"
+field = "answer"
+old = "offense"
+new = "offence"
+page = 167
+
+[[corrections]]
+passage = "868"
+field = "answer"
+old = "Purgatory; so"
+new = "Purgatory so"
+page = 184
+
+[[corrections]]
+passage = "891"
+field = "answer"
+old = "of Me.\""
+new = "of me.\""
+page = 190
+
+[[corrections]]
+passage = "892"
+field = "answer"
+old = "\"Do this"
+new = "\"do this"
+page = 190
+
+[[corrections]]
+passage = "892"
+field = "answer"
+old = "of Me\" mean"
+new = "of me\" mean"
+page = 190
+
+[[corrections]]
+passage = "901"
+field = "answer"
+old = "[later wording removed]"
+new = "to be fasting from midnight."
+page = 192
+
+[[corrections]]
+passage = "905"
+field = "answer"
+old = "[later wording removed]"
+new = "The fast necessary for Holy Communion is the abstaining from midnight from everything which is taken as food or drink."
+page = 193
+
+[[corrections]]
+passage = "906"
+field = "answer"
+old = "[later wording removed]"
+new = "Medicine taken by necessity or food taken by accident, or anything that enters our body and is there changed, breaks the fast for Holy Communion, even if only a crumb or drop be taken."
+page = 193
+
+[[corrections]]
+passage = "907"
+field = "answer"
+old = "[later wording removed]"
+new = "Anyone in danger of death is allowed to receive Communion when not fasting."
+page = 194
+
+[[corrections]]
+passage = "914"
+field = "answer"
+old = "Thanksgiving"
+new = "thanksgiving"
+page = 195
+
+[[corrections]]
+passage = "943"
+field = "answer"
+old = "on Sundays"
+new = "on the Sundays"
+page = 202
+
+[[corrections]]
+passage = "945"
+field = "answer"
+old = "during the Benediction"
+new = "during Benediction"
+page = 203
+
+[[corrections]]
+passage = "950"
+field = "answer"
+old = "things that these"
+new = "things these"
+page = 204
+
+[[corrections]]
+passage = "957"
+field = "answer"
+old = "Sacrament in, which"
+new = "Sacrament in which"
+page = 206
+
+[[corrections]]
+passage = "979"
+field = "answer"
+old = "sub-deacons"
+new = "subdeacons"
+page = 212
+
+[[corrections]]
+passage = "984"
+field = "answer"
+old = "her pastor, the"
+new = "her pastors the"
+page = 213
+
+[[corrections]]
+passage = "985"
+field = "answer"
+old = "whole country;"
+new = "whole country,"
+page = 214
+
+[[corrections]]
+passage = "987"
+field = "answer"
+old = "having, its"
+new = "having its"
+page = 215
+
+[[corrections]]
+passage = "1008"
+field = "answer"
+old = "marriages"
+new = "marriage"
+page = 220
+
+[[corrections]]
+passage = "1016"
+field = "answer"
+old = "tax be"
+new = "tax may be"
+page = 223
+
+[[corrections]]
+passage = "1018"
+field = "answer"
+old = "three weeks notice"
+new = "three weeks' notice"
+page = 223
+
+[[corrections]]
+passage = "1049"
+field = "answer"
+old = "the sacrament of"
+new = "the Sacrament of"
+page = 232
+
+[[corrections]]
+passage = "1072"
+field = "answer"
+old = "Easter Water"
+new = "Easter water"
+page = 238
+
+[[corrections]]
+passage = "1073"
+field = "answer"
+old = "containing prayers"
+new = "containing the prayers"
+page = 238
+
+[[corrections]]
+passage = "1075"
+field = "answer"
+old = "2nd"
+new = "2d"
+page = 239
+
+[[corrections]]
+passage = "1080"
+field = "question"
+old = "Rosary"
+new = "rosary"
+page = 240
+
+[[corrections]]
+passage = "1086"
+field = "answer"
+old = "(3) The"
+new = "(3) the"
+page = 242
+
+[[corrections]]
+passage = "1093"
+field = "answer"
+old = "practice"
+new = "practise"
+page = 244
+
+[[corrections]]
+passage = "1089"
+field = "answer"
+old = "jealously"
+new = "jealousy"
+page = 243
+
+[[corrections]]
+passage = "1094"
+field = "answer"
+old = "Mount Carmel worn in honor of Our Lord's"
+new = "Mount Carmel, worn in honor of the Blessed Virgin; the red, in honor of Our Lord's"
+page = 245
+
+[[corrections]]
+passage = "1095"
+field = "answer"
+old = "(1) The"
+new = "(1) the"
+page = 245
+
+[[corrections]]
+passage = "1096"
+field = "question"
+old = "What are the seven"
+new = "What are seven"
+page = 245
+
+[[corrections]]
+passage = "1096"
+field = "answer"
+old = "and the say"
+new = "and then say"
+page = 245
+
+[[corrections]]
+passage = "1096"
+field = "answer"
+old = "of the bead following"
+new = "of the beads following"
+page = 245
+
+[[corrections]]
+passage = "1102"
+field = "answer"
+old = "have had;"
+new = "have had,"
+page = 247
+
+[[corrections]]
+passage = "1107"
+field = "answer"
+old = "namely, attention"
+new = "namely, Attention"
+page = 248
+
+[[corrections]]
+passage = "1109"
+field = "answer"
+old = "prayer: (1)"
+new = "prayer (1)"
+page = 248
+
+[[corrections]]
+passage = "1111"
+field = "answer"
+old = "give it to you"
+new = "give it you"
+page = 249
+
+[[corrections]]
+passage = "1141"
+field = "answer"
+old = "worshipped"
+new = "worshiped"
+page = 257
+
+[[corrections]]
+passage = "1146"
+field = "answer"
+old = "make be broken"
+new = "may be broken"
+page = 258
+
+[[corrections]]
+passage = "1156"
+field = "answer"
+old = "immodest books"
+new = "immodest looks"
+page = 260
+
+[[corrections]]
+passage = "1200"
+field = "answer"
+old = "The communion"
+new = "The Communion"
+page = 271
+
+[[corrections]]
+passage = "1203"
+field = "answer"
+old = "honor the Saints"
+new = "honor the saints"
+page = 271
+
+[[corrections]]
+passage = "1235"
+field = "answer"
+old = "alms and they"
+new = "alms, and they"
+page = 279
+
+[[corrections]]
+passage = "1237"
+field = "question"
+old = "fulfill"
+new = "fulfil"
+page = 279
+
+[[corrections]]
+passage = "1237"
+field = "answer"
+old = "fulfill"
+new = "fulfil"
+page = 279
+
+[[corrections]]
+passage = "1287"
+field = "question"
+old = "immodest book and"
+new = "immodest books and"
+page = 289
+
+[[corrections]]
+passage = "1289"
+field = "answer"
+old = "theaters"
+new = "theatres"
+page = 289
+
+[[corrections]]
+passage = "1326"
+field = "question"
+old = "Commandments"
+new = "commandments"
+page = 296
+
+[[corrections]]
+passage = "1332"
+field = "question"
+old = "the church"
+new = "the Church"
+page = 298
+
+[[corrections]]
+passage = "1338"
+field = "answer"
+old = "[later wording removed]"
+new = "It is permitted on fast days, besides the one full meal, to take two ounces of food in the morning and eight ounces in the evening, provided we take only the kind of food allowed at such times."
+page = 299
+
+[[corrections]]
+passage = "1339"
+field = "answer"
+old = "[later wording removed]"
+new = "All persons who have completed their twenty-first year and have not yet begun their sixtieth, and whose age, health and occupation will permit them to fast."
+page = 299
+
+[[corrections]]
+passage = "1341"
+field = "answer"
+old = "[later wording removed]"
+new = "One who doubts whether or not he is obliged to fast should consult his confessor in the Sacrament of Penance and follow the advice he gives."
+page = 299
+
+[[corrections]]
+passage = "1344"
+field = "answer"
+old = "[later wording removed]"
+new = "By days of abstinence I mean days on which we are forbidden to eat flesh-meat, but are allowed the usual number of meals. All the Fridays of the year are days of abstinence except when a Holyday of obligation falls on a Friday outside of Lent."
+page = 300
+
+[[corrections]]
+passage = "1385"
+field = "answer"
+old = "alms, deeds;"
+new = "almsdeeds;"
+page = 308

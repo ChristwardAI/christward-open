@@ -1,0 +1,426 @@
+# Notes on passages that a later source changes or completes.
+# These are the cases we know of. More may exist.
+
+[[notes]]
+passages = [
+    "1-2/81/3/answer",
+    "3/14/3/reply-1",
+    "3/27/1/on-the-contrary",
+    "3/27/1/answer",
+    "3/27/1/reply-3",
+    "3/27/2/on-the-contrary",
+    "3/27/2/answer",
+    "3/27/2/reply-2",
+    "3/27/2/reply-3",
+    "3/27/2/reply-4",
+    "3/27/3/answer",
+    "3/27/3/reply-3",
+    "3/27/5/reply-2",
+    "3/27/6/answer",
+    "3/27/6/reply-1",
+    "3/31/7/on-the-contrary",
+    "3/31/8/reply-2",
+]
+text = "Aquinas wrote about 600 years before the Church defined the Immaculate Conception, and this passage says or assumes that Mary contracted original sin or was cleansed of it. In 1854 Pope Pius IX defined, as revealed by God, that she was preserved from all stain of original sin from the first moment of her conception, by a singular grace of God and in view of the merits of Jesus Christ."
+authority = "defined-dogma"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Ineffabilis Deus"
+author = "Pope Pius IX"
+date = "8 December 1854"
+locator = "the definition"
+
+[[notes]]
+passages = [
+    "2-2/10/8/answer",
+    "2-2/10/8/reply-1",
+    "2-2/10/8/reply-2",
+    "2-2/10/8/reply-3",
+    "2-2/10/8/reply-4",
+    "2-2/10/11/answer",
+    "2-2/11/3/answer",
+    "2-2/11/3/reply-2",
+    "2-2/11/3/reply-3",
+    "2-2/11/4/answer",
+    "2-2/12/2/answer",
+    "2-2/39/4/answer",
+    "2-2/39/4/reply-3",
+]
+text = "The Second Vatican Council teaches that every person has a right to religious freedom. Within due limits, no one may be forced to act against their beliefs or kept from acting on them, and this right rests on the dignity of the person. The Council says that the Church has always taught that no one is to be forced to believe, but that Christians have at times acted in ways hardly in keeping with the Gospel, or even opposed to it."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Dignitatis Humanae"
+author = "Second Vatican Council"
+date = "7 December 1965"
+locator = "nos. 2, 10 and 12"
+
+[[notes]]
+passages = [
+    "2-2/11/3/answer",
+    "2-2/11/3/reply-3",
+    "2-2/11/4/answer",
+    "2-2/25/6/reply-2",
+    "2-2/64/2/answer",
+    "2-2/64/2/reply-1",
+    "2-2/64/2/reply-2",
+    "2-2/64/2/reply-3",
+    "2-2/64/3/answer",
+    "2-2/64/3/reply-2",
+    "2-2/65/1/answer",
+    "2-2/66/6/reply-2",
+    "2-2/99/4/answer",
+    "2-2/108/3/answer",
+]
+text = "Since 2018 the Catechism says that the death penalty is inadmissible, because it is an attack on the inviolability and dignity of the person, and that the Church works for its abolition worldwide. It notes that the death penalty was long considered acceptable, and says that a person's dignity is not lost even after very serious crimes."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Catechism of the Catholic Church, new text of no. 2267"
+author = "Congregation for the Doctrine of the Faith, approved by Pope Francis"
+date = "1 August 2018"
+locator = "no. 2267"
+
+[[notes]]
+passages = [
+    "2-2/10/11/answer",
+    "3/47/5/answer",
+    "3/47/6/answer",
+    "3/68/10/reply-2",
+]
+text = "The Second Vatican Council teaches that Christ's passion cannot be blamed on all Jews of that time or on Jews today, and that they are not to be presented as rejected or cursed by God. It says God still holds them most dear, and it deplores hatred and persecution of them."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Nostra Aetate"
+author = "Second Vatican Council"
+date = "28 October 1965"
+locator = "no. 4"
+
+[[notes]]
+passages = [
+    "2-2/11/3/answer",
+    "2-2/11/4/answer",
+    "2-2/39/4/answer",
+    "3/82/9/answer",
+]
+text = "The Second Vatican Council teaches that people born today into communities separated from the Catholic Church, who grow up believing in Christ, cannot be blamed for the sin of separation. The Church regards them as brothers, with respect and affection."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Unitatis Redintegratio"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "no. 3"
+
+[[notes]]
+passages = [
+    "2-2/2/7/answer",
+    "2-2/2/8/answer",
+]
+text = "The Second Vatican Council teaches that people who, through no fault of their own, do not know the Gospel of Christ or his Church can attain salvation, if they sincerely seek God and, moved by grace, try to do his will as their conscience makes it known to them."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Lumen Gentium"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "no. 16"
+
+[[notes]]
+passages = [
+    "3/52/7/answer",
+    "3/68/3/answer",
+]
+text = "On children who have died without Baptism, the Catechism says that the Church can only entrust them to the mercy of God, and that God's desire for all to be saved and Jesus' tenderness toward children allow us to hope that there is a way of salvation for them."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Catechism of the Catholic Church"
+author = "Catholic Church"
+date = "1997"
+locator = "no. 1261"
+
+[[notes]]
+passages = [
+    "2-2/64/5/answer",
+    "2-2/64/5/reply-3",
+]
+text = "The Catechism also teaches that taking one's own life is gravely wrong, but adds that grave psychological disturbance, anguish, or great fear of hardship, suffering or torture can lessen a person's responsibility. It says we should not despair of the eternal salvation of people who have taken their own lives, and that the Church prays for them."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Catechism of the Catholic Church"
+author = "Catholic Church"
+date = "1997"
+locator = "nos. 2281 to 2283"
+
+[[notes]]
+passages = [
+    "1-2/94/5/reply-3",
+    "2-2/10/10/answer",
+    "2-2/10/10/reply-3",
+    "2-2/57/3/reply-2",
+    "2-2/57/4/answer",
+    "2-2/57/4/reply-1",
+    "2-2/57/4/reply-2",
+    "2-2/65/2/answer",
+    "2-2/108/3/answer",
+    "2-2/108/4/reply-1",
+    "2-2/189/6/reply-2",
+    "3/68/10/reply-2",
+]
+text = "The Second Vatican Council lists slavery among the things that insult human dignity and dishonor the Creator, and calls for a fight against every kind of slavery, social or political."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Gaudium et Spes"
+author = "Second Vatican Council"
+date = "7 December 1965"
+locator = "nos. 27 and 29"
+
+[[notes]]
+passages = [
+    "1/92/1/answer",
+    "1/92/1/reply-1",
+    "1/92/1/reply-2",
+    "1/93/4/reply-1",
+    "1/99/2/reply-1",
+    "2-2/26/10/answer",
+    "2-2/70/3/answer",
+    "2-2/149/4/answer",
+    "2-2/156/1/reply-1",
+    "2-2/165/2/reply-1",
+    "2-2/177/2/answer",
+    "3/27/5/reply-3",
+    "3/55/1/reply-3",
+    "3/67/4/reply-1",
+]
+text = "The Second Vatican Council teaches that all people, created in God's likeness and with the same nature and origin, have a basic equality, and that discrimination in fundamental rights because of sex is contrary to God's intent. Several of these passages rest on Aristotle's biology."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Gaudium et Spes"
+author = "Second Vatican Council"
+date = "7 December 1965"
+locator = "no. 29"
+
+[[notes]]
+passages = ["2-2/177/2/answer"]
+text = "Under current Church law, lay people can be permitted to preach in a church or oratory in certain circumstances. The homily at Mass is reserved to a priest or deacon."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "cann. 766 and 767 §1"
+
+[[notes]]
+passages = [
+    "1/118/2/reply-2",
+    "2-2/64/8/reply-2",
+    "3/33/2/reply-3",
+]
+text = "Aquinas follows the biology of his time, in which the human soul comes some time after conception. The Church has left open the question of when the soul is infused, but teaches that human life must be respected from conception. Even if there were doubt, it is gravely wrong to risk killing a human person."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Declaration on Procured Abortion"
+author = "Congregation for the Doctrine of the Faith"
+date = "18 November 1974"
+locator = "nos. 12 and 13, and note 19"
+
+[[notes]]
+passages = [
+    "3/72/4/on-the-contrary",
+    "3/72/4/answer",
+]
+text = "In the Latin Church the words of Confirmation have changed. Since Pope Paul VI's decision of 1971 the minister anoints the forehead with chrism and says words taken from the ancient Byzantine rite, which name the seal of the gift of the Holy Spirit."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Divinae Consortium Naturae"
+author = "Pope Paul VI"
+date = "15 August 1971"
+locator = "the decree near the end"
+
+[[notes]]
+passages = ["3/82/9/answer"]
+text = "Under current Church law, Catholics may receive Penance, the Eucharist and Anointing of the Sick from ministers of other Churches where these sacraments are valid, but only when need or real spiritual benefit calls for it, there is no danger of error or indifference, and they cannot reach a Catholic minister."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "can. 844 §2"
+
+[[notes]]
+passages = ["3/80/8/answer"]
+text = "The fast before Communion is now at least one hour, from any food and drink except water and medicine. The elderly, the sick and those who care for them may receive even if they have eaten within the hour."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "can. 919"
+
+[[notes]]
+passages = ["3/80/12/answer"]
+text = "Under current law, Communion is given under the form of bread alone or, where the liturgical laws provide for it, under both kinds. In case of necessity it can be given under the form of wine alone."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "can. 925"
+
+[[notes]]
+passages = [
+    "2-2/147/5/answer",
+    "2-2/147/6/answer",
+    "2-2/147/7/answer",
+    "2-2/147/8/answer",
+]
+text = "These fasting rules have changed. Current law requires fasting and abstinence on Ash Wednesday and Good Friday, and abstinence from meat or another food on Fridays, though bishops' conferences can set the details or substitute other penance. Abstinence binds from the age of 14, and fasting from 18 until the 60th year begins."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "cann. 97 §1 and 1251 to 1253"
+
+[[notes]]
+passages = ["2-2/87/1/answer"]
+text = "Current Church law says that the faithful must help with the needs of the Church, for worship, works of charity and the support of its ministers. That law does not name a tenth."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "can. 222 §1"
+
+[[notes]]
+passages = [
+    "3/67/1/answer",
+    "3/67/1/reply-3",
+    "3/67/4/reply-1",
+]
+text = "Under current Church law, deacons are ordinary ministers of Baptism, as bishops and priests are. When no ordinary minister is available, a catechist or another person appointed by the bishop or his equivalent may baptize. In case of necessity, anyone with the right intention may do so."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "can. 861"
+
+[[notes]]
+passages = [
+    "3/82/3/answer",
+    "3/82/3/reply-1",
+]
+text = "Under current Church law, deacons are ordinary ministers of Holy Communion, as bishops and priests are. An acolyte, or another member of the faithful appointed for it, is an extraordinary minister."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "can. 910"
+
+[[notes]]
+passages = ["3/72/11/answer"]
+text = "Under current Church law, the bishop is the ordinary minister of Confirmation, but priests also confirm validly when the law or the competent authority gives them that power. For example, a priest whose office or bishop's mandate lets him baptize someone past infancy can confirm that person, and any priest can confirm someone in danger of death."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Code of Canon Law"
+author = "Pope John Paul II"
+date = "1983"
+locator = "cann. 882 and 883"
+
+[[notes]]
+passages = [
+    "2-2/65/1/answer",
+    "2-2/108/3/answer",
+]
+text = "The Catechism teaches that torture, including physical violence used to punish the guilty, is contrary to respect for the person and for human dignity. It says that lawful governments, and Church courts too, once used cruel practices, and that these were neither necessary for public order nor in keeping with the rights of the person."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Catechism of the Catholic Church"
+author = "Catholic Church"
+date = "1997"
+locator = "nos. 2297 and 2298"

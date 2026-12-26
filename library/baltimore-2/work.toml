@@ -1,0 +1,28 @@
+id = "baltimore-2"
+title = "A Catechism of Christian Doctrine, Prepared and Enjoined by Order of the Third Plenary Council of Baltimore, No. 2"
+short_title = "Baltimore Catechism No. 2"
+author = "not stated"
+translator = "none"
+language = "en"
+kind = "catechism"
+coverage = "The 421 questions and answers. The prayers, hymns and Mass texts in the digital copy are left out, because some of them are newer and their rights are unclear. The old printing's word lists are left out too."
+caution = "This text was approved in 1885. Church law and practice have changed since then. A passage without a note has not necessarily been checked against current teaching."
+
+[edition]
+publisher = "Benziger Brothers, New York"
+date = "not stated"
+date_note = "The text was approved on 6 April 1885 and has an 1885 copyright notice. The latest date in the front matter is 1898, for the word lists, but this copy is probably later than 1917. Questions 389 and 403 say \"third degree\" in type that differs from the lines around it, while an 1891 book that prints this catechism says \"fourth degree\". The 1917 Code of Canon Law set the limit at the third degree."
+scan_url = "https://archive.org/details/catechismofchris0000vari"
+
+[digital_copy]
+provider = "Project Gutenberg, eBook 14552, as updated on 28 October 2024"
+url = "https://www.gutenberg.org/ebooks/14552"
+downloaded_on = 2026-12-24
+sha256 = "f5bf72c0fc3d7eea179026f195afc1bd5348167f4e56ced13ea4b5c9ceecb482"
+transcriber = "Dennis McCarthy, based on files from catholic.net"
+changes = "Kept only the 37 lessons, and changed the line endings. Removed the later wording of questions 254, 256, 257 and 258, and a remark about a 1977 printing, because we do not know who holds rights in them. The fingerprint is of the whole file as downloaded, which is not kept here, so no test checks it."
+
+[rights]
+status = "public-domain"
+country = "United States"
+reason = "The text was published in 1885. The old printing has no copyright notice later than 1898, and its \"third degree\" wording in questions 389 and 403 is also in a No. 3 catalogued as 1921. The digital copy follows a later reprint, so it was compared with the old printing and the differences found were replaced. Other countries have not been checked."

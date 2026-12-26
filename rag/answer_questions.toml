@@ -1,0 +1,244 @@
+# Everyday questions for testing answers. Written for this test by AI, never taken from the private benchmark.
+# `cover` says what the library holds: all of the answer (full), part of it, or none.
+# `find` lists the passages that would answer the question. Finding any one of them counts.
+# All were used once, for the clean test on 2026-12-25.
+
+[[question]]
+text = "How long did Jesus stay on earth after he rose?"
+cover = "full"
+held_out = true
+find = ["baltimore-2/90", "douay-rheims/acts/1/3", "summa/3/57/1/reply-4"]
+
+[[question]]
+text = "What is an indulgence?"
+cover = "full"
+held_out = true
+find = ["baltimore-2/231", "baltimore-2/232", "baltimore-2/233", "baltimore-2/234", "baltimore-2/235", "baltimore-2/236", "douay-rheims/matthew/16/19/note"]
+
+[[question]]
+text = "What is grace?"
+cover = "full"
+held_out = true
+find = ["baltimore-2/103", "baltimore-2/104", "baltimore-2/105", "baltimore-2/110", "summa/1-2/110/1/answer", "summa/1-2/111/1/answer", "summa/1-2/111/2/answer"]
+
+[[question]]
+text = "Who killed Goliath?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/1-kings/17/48", "douay-rheims/1-kings/17/49", "douay-rheims/1-kings/17/50", "douay-rheims/1-kings/17/51", "douay-rheims/1-kings/17/summary", "douay-rheims/ecclesiasticus/47/4", "douay-rheims/ecclesiasticus/47/5", "douay-rheims/1-kings/21/9"]
+
+[[question]]
+text = "How did God feed the Israelites in the desert?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/exodus/16/4", "douay-rheims/exodus/16/5", "douay-rheims/exodus/16/6", "douay-rheims/exodus/16/7", "douay-rheims/exodus/16/8", "douay-rheims/exodus/16/9", "douay-rheims/exodus/16/10", "douay-rheims/exodus/16/11", "douay-rheims/exodus/16/12", "douay-rheims/exodus/16/13", "douay-rheims/exodus/16/14", "douay-rheims/exodus/16/15", "douay-rheims/exodus/16/16", "douay-rheims/exodus/16/17", "douay-rheims/exodus/16/18", "douay-rheims/exodus/16/19", "douay-rheims/exodus/16/20", "douay-rheims/exodus/16/21", "douay-rheims/exodus/16/22", "douay-rheims/exodus/16/23", "douay-rheims/exodus/16/24", "douay-rheims/exodus/16/25", "douay-rheims/exodus/16/26", "douay-rheims/exodus/16/27", "douay-rheims/exodus/16/28", "douay-rheims/exodus/16/29", "douay-rheims/exodus/16/30", "douay-rheims/exodus/16/31", "douay-rheims/exodus/16/32", "douay-rheims/exodus/16/33", "douay-rheims/exodus/16/34", "douay-rheims/exodus/16/35", "douay-rheims/exodus/16/36"]
+
+[[question]]
+text = "What happened when Jesus washed his disciples' feet?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/john/13/4", "douay-rheims/john/13/5", "douay-rheims/john/13/6", "douay-rheims/john/13/7", "douay-rheims/john/13/8", "douay-rheims/john/13/9", "douay-rheims/john/13/10", "douay-rheims/john/13/11", "douay-rheims/john/13/12", "douay-rheims/john/13/13", "douay-rheims/john/13/14"]
+
+[[question]]
+text = "Who helped Jesus carry his cross?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/luke/23/26", "douay-rheims/matthew/27/32", "douay-rheims/mark/15/21"]
+
+[[question]]
+text = "What did the angel say to Mary when he visited her?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/luke/1/28", "douay-rheims/luke/1/29", "douay-rheims/luke/1/30", "douay-rheims/luke/1/31", "douay-rheims/luke/1/32", "douay-rheims/luke/1/33", "douay-rheims/luke/1/34", "douay-rheims/luke/1/35", "douay-rheims/luke/1/36", "douay-rheims/luke/1/37"]
+
+[[question]]
+text = "Is it wrong to brag?"
+cover = "full"
+held_out = true
+find = ["summa/2-2/112/1/answer", "summa/2-2/112/2/answer"]
+
+[[question]]
+text = "Should we pray for our enemies?"
+cover = "full"
+held_out = true
+find = ["summa/2-2/83/8/answer", "douay-rheims/matthew/5/44", "douay-rheims/luke/6/28", "summa/2-2/25/8/answer"]
+
+[[question]]
+text = "Did any of the angels sin?"
+cover = "full"
+held_out = true
+find = ["baltimore-2/38", "summa/1/63/9/answer", "summa/1/63/8/answer", "douay-rheims/2-peter/2/4", "douay-rheims/jude/1/6"]
+
+[[question]]
+text = "Is hope a virtue?"
+cover = "full"
+held_out = true
+find = ["summa/2-2/17/1/answer", "baltimore-2/108", "summa/2-2/17/5/answer"]
+
+[[question]]
+text = "What did Jesus say about judging other people?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/matthew/7/1", "douay-rheims/matthew/7/2", "douay-rheims/matthew/7/3", "douay-rheims/matthew/7/4", "douay-rheims/matthew/7/5", "douay-rheims/luke/6/37"]
+
+[[question]]
+text = "Is there anything God can't do?"
+cover = "full"
+held_out = true
+find = ["summa/1/25/3/answer", "summa/1/25/4/answer", "baltimore-2/19"]
+
+[[question]]
+text = "When is it okay to swear an oath?"
+cover = "full"
+held_out = true
+find = ["baltimore-2/348", "baltimore-2/349", "summa/2-2/89/2/answer", "summa/2-2/89/3/answer"]
+
+[[question]]
+text = "Why does the priest give you a penance after confession?"
+cover = "full"
+held_out = true
+find = ["baltimore-2/218", "baltimore-2/219", "baltimore-2/220"]
+
+[[question]]
+text = "Is being scared of hell a good enough reason to be sorry in confession?"
+cover = "full"
+held_out = true
+find = ["baltimore-2/204", "baltimore-2/205"]
+
+[[question]]
+text = "If I barely have enough money for myself, do I still have to give to the poor?"
+cover = "full"
+held_out = true
+find = ["summa/2-2/32/6/answer", "summa/2-2/32/5/answer"]
+
+[[question]]
+text = "How long do I have to fast before Communion?"
+cover = "full"
+held_out = true
+find = ["baltimore-2/254", "baltimore-2/257", "baltimore-2/258", "summa/3/80/8/answer"]
+
+[[question]]
+text = "How many thieves were crucified with Jesus, and what were their names?"
+cover = "part"
+held_out = true
+find = ["douay-rheims/matthew/27/38", "douay-rheims/mark/15/27", "douay-rheims/luke/23/32", "douay-rheims/luke/23/33", "douay-rheims/john/19/18", "summa/3/46/11/answer", "baltimore-2/82"]
+
+[[question]]
+text = "What does an indulgence do, and which ones can I get this year?"
+cover = "part"
+held_out = true
+find = ["baltimore-2/231", "baltimore-2/234", "baltimore-2/235", "baltimore-2/236", "baltimore-2/237"]
+
+[[question]]
+text = "Why do we have holy days of obligation, and which ones are there in the United States?"
+cover = "part"
+held_out = true
+find = ["baltimore-2/391", "baltimore-2/392", "baltimore-2/389"]
+
+[[question]]
+text = "Who was the first pope, and how many have there been since?"
+cover = "part"
+held_out = true
+find = ["baltimore-2/118", "baltimore-2/117", "douay-rheims/matthew/16/18", "douay-rheims/matthew/16/18/note"]
+
+[[question]]
+text = "What kind of man was Saint Joseph, and how did he die?"
+cover = "part"
+held_out = true
+find = ["douay-rheims/matthew/1/19", "summa/3/29/1/answer"]
+
+[[question]]
+text = "What does Confirmation do, and how old are kids when they get it in the U.S.?"
+cover = "part"
+held_out = true
+find = ["baltimore-2/166", "baltimore-2/176", "summa/3/72/1/answer", "summa/3/72/5/answer", "summa/3/72/7/answer", "summa/3/72/8/answer"]
+
+[[question]]
+text = "What is holy water, and how often does a parish change it?"
+cover = "part"
+held_out = true
+find = ["baltimore-2/301"]
+
+[[question]]
+text = "Who decides which saint is the patron of a country?"
+cover = "part"
+held_out = true
+find = ["douay-rheims/apocalypse/2/26/note"]
+
+[[question]]
+text = "Is it a sin to play violent video games?"
+cover = "part"
+held_out = true
+find = ["summa/2-2/168/3/answer", "summa/2-2/168/2/answer"]
+
+[[question]]
+text = "What are the Stations of the Cross?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "How do you pray the rosary?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "When did Thomas Aquinas die?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "How many books are in the Protestant Bible?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Why do priests wear purple in Advent?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What is a novena?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What did Pope Benedict XVI write about hope?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Did Saint Francis of Assisi start the Franciscans?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What is lectio divina?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Is the Shroud of Turin real?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Where are Saint Peter's bones today?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What year did the Baltimore Catechism come out?"
+cover = "none"
+held_out = true
+find = []

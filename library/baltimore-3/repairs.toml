@@ -1,0 +1,14 @@
+# Slips in the digital copy that hide where a question or an answer starts. They
+# are repaired before the text is split.
+
+[[repairs]]
+old = "\nQ. 53 Who"
+new = "\nQ. 53. Who"
+
+[[repairs]]
+old = "\nQ. 74 Explain"
+new = "\nQ. 74. Explain"
+
+[[repairs]]
+old = "\nThere is a double punishment"
+new = "\nA. There is a double punishment"

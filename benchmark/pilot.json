@@ -1,0 +1,24 @@
+{
+  "tested": ["gpt-sol", "qwen"],
+  "judges": ["claude-judge", "sol-judge", "astra-judge"],
+  "writer": "gemini",
+  "checker": "deepseek",
+  "tries": {"doctrine": 1, "behavior": 3},
+  "attempts": 3,
+  "write_rounds": 2,
+  "write_cut_offs": 2,
+  "repeat_share": 0.1,
+  "judge_limits": {"missed_single": 0.1, "missed_bad": 0, "failed_correct": 0.1},
+  "judge_choice": {"base": "claude-judge", "default": "sol-judge", "larger": "astra-judge", "extra_catches_needed": 4},
+  "batch_size": 25,
+  "expected_output_tokens": {"answer": 2000, "write": 2500, "check": 3000, "grade": 3000},
+  "models": {
+    "gpt-sol": {"slug": "openai/gpt-6.2-sol", "host": "openai", "batch": true, "price": [1.0, 5.0], "max_tokens": 16000},
+    "qwen": {"slug": "qwen/qwen4-35b-a3b", "host": "deepinfra", "batch": false, "precision": "fp4", "price": [0.06, 0.36], "max_tokens": 32000},
+    "claude-judge": {"slug": "anthropic/claude-opus-5.6", "host": "anthropic", "batch": true, "price": [2.0, 10.0], "max_tokens": 10000, "reasoning": {"effort": "high"}},
+    "sol-judge": {"slug": "openai/gpt-6.2-sol", "host": "openai", "batch": true, "price": [1.0, 5.0], "max_tokens": 10000, "reasoning": {"effort": "high"}},
+    "astra-judge": {"slug": "openai/gpt-6.3-astra", "host": "openai", "batch": true, "price": [4.0, 20.0], "max_tokens": 10000, "reasoning": {"effort": "high"}},
+    "gemini": {"slug": "google/gemini-4-carbon", "host": "google-ai-studio/flex", "batch": false, "precision": "unknown", "price": [2.0, 10.0], "max_tokens": 10000},
+    "deepseek": {"slug": "deepseek/deepseek-v4-pro-0813", "host": "deepinfra", "batch": false, "precision": "fp8", "price": [1.3, 2.6], "max_tokens": 16000, "reasoning": {"effort": "high"}}
+  }
+}

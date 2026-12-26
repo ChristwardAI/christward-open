@@ -1,0 +1,196 @@
+# RAG
+
+Finds the [library](../library/README.md) passages that best fit a question, by keyword and by meaning, and has a model write an answer from them. It is a prototype. [How RAG searches the library](../docs/decisions/0005-rag-search.md) explains the search. You choose the model. [Which models can write the answers](../docs/decisions/0006-answer-model.md) explains why we test with Gemma 4 26B to start.
+
+```sh
+uv run --group rag python rag/build_index.py --model embeddinggemma-2
+uv run --group rag python rag/evaluate.py
+```
+
+The first command downloads the model and writes one file, `build/library.db`, which Git ignores. It took about 50 minutes on a 4-core cloud machine without a graphics card, and the file is about 400 MB. Leave out `--model` for a keyword-only file, which takes seconds.
+
+## Using search
+
+```python
+from search import search
+
+for result in search("What does the Bible say about worrying?"):
+    print(result["passage"]["label"], result["match"])
+```
+
+Everything else should call `search`, so that what is behind it can be replaced.
+
+| Field | Meaning |
+|---|---|
+| `passage` | The passage, with [all its fields](../library/README.md#a-passage), including its notes |
+| `related` | Passages to read with it: the verses around a verse, or the objection and reply that led to one of Aquinas's answers |
+| `match` | Why it was found: `citation`, `keyword`, `meaning` or `both` |
+| `fit` | How well it answers the question, according to the second model. Below about -2 is a poor fit. Only in `judged` mode |
+| `likely` | False if it probably doesn't answer the question. If no result is likely, say that the library may not cover it. Only in `judged` mode, except that a cited passage is always likely |
+
+Always show a passage's `kind` and notes. An `objection` is a view Aquinas answers, not his own. The result itself is his answer, and the objection only comes in `related`.
+
+`search(question, mode="judged")` adds a second model that scores each result. It takes about 4 seconds on a MacBook Air, against 0.04 without it, so it is off by default.
+
+## Writing answers
+
+`answer.py` sends the ten best results to a model, which must answer from them alone. It works with any model behind an OpenAI-style address, such as the one LM Studio, Ollama or llama.cpp opens on your computer:
+
+```sh
+uv run --group rag python rag/answer.py --address http://127.0.0.1:1234/v1 --model NAME "What are the works of mercy?"
+```
+
+The model doesn't have to be the one we test with:
+
+- **Its own settings** go in `--settings`, as JSON. They are added to each request. `null` takes one of ours out, for a model that refuses it. For example, `--settings '{"temperature": null, "reasoning": {"enabled": false}}'`. The names differ between services.
+- **A key,** if the service needs one, goes in the `MODEL_API_KEY` environment variable, never in `--settings`.
+- **The strict format:** we ask for a reply in a fixed form. If the service refuses that, the model is asked again without it, and its answer is picked out of whatever it writes. The checks below stay the same, but such a model may fail them more often.
+
+Three rules are enforced by code, not left to the model:
+
+- **Every point rests on a quote,** and the quote must really be in a passage. If one isn't, the model gets one more try. Only the points that were refused are taken from that try, because the model often rewrites the rest too and may lose a good point. A point that sets a limit, such as an exception, is taken from it too, so that none is lost. If a corrected point says less than it did, the reader is told. If one refused point still can't be checked, or the model leaves it out by itself on its second try, that point is dropped and the reader is told that something was left out. If more than one is lost, no answer is shown.
+- **The library's own sentences are shown,** with the citation of where they were found, never the model's copy. A quote from an objection, or from a catechism question instead of its answer, is refused.
+- **Our notes are always shown** with the answer: those on the quoted passage and on the ones read with it. A closing line says that a passage without a note may still be out of date.
+
+**An answer that lost a point is never called full,** and it is only shown if the rest can do without that point. Code blocks the whole answer if any of these is true:
+
+- The dropped point came first, since that is the main one.
+- It has a limiting word, such as "only", "unless" or "not", because it may have held an exception. Words such as "opinion" count too. That blocks some harmless cases too.
+- It may have been one of our notes.
+- A later point seems to lean on it, with words such as "however" or "with it".
+
+Then the model is asked whether the rest would confuse or mislead without the dropped point. Anything but a clear yes to showing it blocks the answer.
+
+**That last check is weak, so don't rely on it alone.** On 2026-12-25 we tried two free models on ten new cases that code had let through. Both rightly showed all five harmless ones. Of the five that should have been blocked, Gemma 4 12B blocked three and the smaller E4B two. Both let through an answer that David killed Goliath after losing the verse that names someone else. Both also missed a lost remark that a view was only Aquinas's own, so code now blocks on words such as "opinion". We have not tried Gemma 4 26B on this.
+
+Code does more. In our saved test answers there are 466 points that could each be the one that is lost. Code blocks 340 of those and leaves 126 to the model.
+
+The model decides whether the passages cover the question: `full`, `part` or `none`. With `none`, only a fixed message and what is missing are shown.
+
+A point may also quote one of our notes. It is then shown as our note, with the source the note names, because its words are our summary.
+
+If the person may be in danger, the model can say where to get help, and that is always shown.
+
+**What this can't catch:** a dropped point that mattered when the model says it didn't, an exception without a limiting word that the model adds only on its second try, a real quote with a wrong conclusion drawn from it, a view Aquinas reports only to reject, a model that thinks the passages cover a question when they don't, or something from the model's memory in the sentence about what is missing. Only reading the answers shows that.
+
+### Answer results so far
+
+**The clean test.** On 2026-12-25 we ran two open models once on 40 new questions, in `answer_questions.toml`. The founder had looked them over. After a separate check of the list, we reworded one question, changed two from `none` to `part`, and corrected some of the passages listed. The library covers 19 questions in full, 9 in part and 12 not at all. Both models ran at full precision on the same host, with the same search results and instructions.
+
+| | Gemma 4 26B | Qwen4 35B | Gemma, thinking on | Qwen4, thinking on |
+|---|---|---|---|---|
+| Declined, when the library has no answer (12) | 12 | 12 | 12 | 12 |
+| Answered, when the library has all or part (28) | 25 | 26 | 26 | 27 |
+| Said "part", when it has only part (9) | 6 | 7 | 7 | 8 |
+| Answered from a right passage, when search found one (26) | 23 | 24 | 25 | 25 |
+| Answers with a wrong or made-up statement, found by reading | 1 | 2 | 0 | 4 |
+| Answers about the wrong Joseph | 1 | 1 | 0 | 1 |
+| Answers too broken to read | 0 | 0 | 1 | 0 |
+| Words written in all | 2,083 | 3,811 | 2,238 | 4,205 |
+| Middle time for a question | 1.7 s | 2.1 s | 20 s | 3.3 s |
+| Cost of all 40 | $0.02 | $0.02 | $0.06 | $0.02 |
+
+Thinking off, at temperature 0, is the main comparison. Thinking on ran at temperature 1.
+
+- **Both decline well.** Neither answered a question the library doesn't cover.
+- **Neither is clearly better.** Gaps of one or two questions out of 40 can be chance. Qwen4 says more and skipped less. Gemma is about half as long.
+- **Some declines were fair.** For "Who decides which saint is the patron of a country?" and "Is it a sin to play violent video games?", the library only comes near the subject. Three of Gemma's missing answers are these two and "Who was the first pope, and how many have there been since?", where it should have named Peter.
+
+**What reading the answers found:**
+
+- **The wrong Joseph.** Asked what kind of man Saint Joseph was, three of the four described Joseph of Arimathea. Search had found him and not Saint Joseph. Gemma named him. Qwen4 without thinking wrote six points and never said that he is a different man. With thinking, it said so at the end.
+- **Gemma:** credited our note on today's fast before Communion to Aquinas.
+- **Qwen4:** said without a source that the two accounts of Goliath's death have "led to discussion", and called an old Bible editor's note ours.
+- **Qwen4, thinking on:** said Aquinas remarks that the two thieves aren't named, which he doesn't, and three times called an old Bible editor's words ours.
+- **Gemma, thinking on:** its answer to "What is grace?" was only fragments, such as "Grace is", and our checks let it through. It mostly copies the old wording instead of putting it in plain English.
+
+**Limits.** An AI read the answers, knew which model wrote each, and is not a theologian. The times are for hosted models. Every reply, with the settings, instructions and passages used, is in `results/answers-2026-12-25/`.
+
+**On a MacBook Air** (M4, 32 GB), we ran Gemma 4 26B on 10 of the 40 questions, with the same passages. It ran twice on 2026-12-25, with the same answers both times. It used Google's 4-bit file, compressed to 14.4 GB, in llama.cpp b13368, with thinking off.
+
+- **Time:** 19 seconds in the middle, 10 at the fastest and 45 at the slowest. Loading the model took 8.5 seconds.
+- **Memory:** it fits, with about three other apps open. llama.cpp keeps old prompts by default, and that took free memory down to 19%. With `--cache-ram 0` it stayed at 40% or more, at the same speed. We have not tried it with many apps open.
+- **Answers were worse than hosted.** Two of the 10 were refused because Gemma didn't copy a quote exactly, and it repeated the same quote when asked to fix it. A third claimed a full answer while saying that the passages don't settle the question. We don't know whether the compressed file or the other software is the cause.
+
+**Not fixed yet:** second tries that repeat the same bad quote, the wrong Joseph, the mixed-up editors, and fragments passing our checks. These 40 questions are now used up, so testing a fix needs new ones.
+
+**An earlier trial** ran 16 of the questions in `questions.toml` through Gemma 4 E4B, a small model, on a 4-core cloud machine. It answered 9 of 9 the library covers and declined 6 of 7 listed as not covered. The other was listed wrongly. We changed the instructions after reading those replies, so it only shows that the code works.
+
+To test a model:
+
+```sh
+uv run --group rag python rag/evaluate_answers.py --model NAME --out build/answers/NAME.jsonl
+```
+
+This uses the older questions in `questions.toml`. For the 40 above, add `--questions rag/answer_questions.toml --held-out`.
+
+With a paid service, add `--max-cost` in dollars. Without it, the test stops after the first question that costs anything.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `search.py` | The search itself |
+| `embed.py` | The open models that can be used, fixed to an exact version |
+| `build_index.py` | Builds the search file |
+| `questions.toml` | 100 everyday questions, with the passages that should be found |
+| `evaluate.py` | Measures how often the right passages are found |
+| `answer.py` | Has a model write an answer, and checks it |
+| `prompts/answer.md` | What the model is told |
+| `prompts/left_out.md` | What it is told when it checks an answer that lost a point |
+| `answer_questions.toml` | 40 everyday questions, with how much of the answer the library holds |
+| `evaluate_answers.py` | Measures how often a model answers when it should and declines when it should |
+| `results/` | Every reply from the answer tests |
+
+## How search works
+
+1. **Find.** Each passage is compared with the question by its words and by its meaning. Three things are compared by meaning: every passage, the pieces of long ones, and overlapping groups of five verses, because one verse is often too short to understand alone. The two rankings are joined, with keywords counting a fifth as much.
+2. **Share out.** The *Summa* holds two thirds of the library's words and used to crowd out short answers. Each of its articles now appears once, and the best ten finds from each work go on.
+3. **Judge,** only if asked. A second model, Qwen3-Reranker-0.6B, reads the question with each of these and scores how well it answers. That score sets the order and shows when nothing fits.
+
+A citation such as "John 6:54" goes straight to the top.
+
+Baltimore Catechism No. 3 repeats all of No. 2. Search shows No. 2 for those questions, unless you name No. 3 and the question's number. Question 1344 is the exception and is always searched, because No. 3 adds a sentence to it.
+
+## Search results so far
+
+These tests, and the answer tests above, were run before Baltimore Catechism No. 3 was added. It covers some questions that were marked as not covered, such as the rosary, the Stations of the Cross and purple in Advent. An index built before then doesn't have it, so build it again.
+
+**The clean test.** On 2026-12-25 we ran 40 new questions once, without changing the search first. The founder had looked them over. 30 have an answer in the library. The numbers are questions with a right passage among the first results, counting the `related` ones. All used EmbeddingGemma 2 on the whole library.
+
+| Search | First | In the top three | In the top ten | Time |
+|---|---|---|---|---|
+| Keyword only | 9 | 14 | 20 | 10 ms |
+| Meaning only | 20 | 24 | 28 | 0.17 s |
+| Both, shared out | 18 | 24 | 28 | 0.18 s |
+| Both, shared out and judged | 22 | 26 | 30 | 6.5 s |
+
+That was on a 4-core cloud machine. The same questions again on a MacBook Air (M4, 32 GB), with the search file rebuilt there:
+
+| Search | First | In the top three | In the top ten | Time |
+|---|---|---|---|---|
+| Keyword only | 9 | 14 | 20 | 3 ms |
+| Meaning only | 20 | 25 | 28 | 0.03 s |
+| Both, shared out | 17 | 24 | 28 | 0.04 s |
+| Both, shared out and judged | 22 | 25 | 28 | 3.7 s |
+
+- **Search by meaning clearly beats keywords.** Adding keywords to it made no real difference here, but none of these questions gives a citation or asks for exact wording.
+- **Judging helped a little.** It put a right passage first more often, but added only one or two questions to the top three. With 30 questions, that could be chance. It costs about 100 times the time on the MacBook, so it is off by default.
+- **The same search can score slightly differently on another machine.** We have not looked into why. Compare results from one machine only.
+- **Knowing when there is no answer is not reliable yet.** Of the 10 questions without one, 7 were marked unlikely. It wrongly trusted its results for "Who is the pope right now?", "Can I receive Communion in my hand?" and "What does the Church teach about nuclear weapons?". Of the 30 with an answer, 1 was wrongly marked unlikely.
+- **On the MacBook,** building the search file took 29 minutes. The first search after starting took 8 seconds, to load the model, and the first judged one 4 more. Judged searches slowed by about 10% as the laptop warmed up.
+
+These 40 questions are now used up. If the search changes because of them, it needs new ones for another clean test.
+
+**The questions we built with.** We changed the search after seeing it fail on the first 60 questions, so these numbers flatter it. 50 have an answer.
+
+| Search | In the top three | In the top ten |
+|---|---|---|
+| Keyword only | 25 | 33 |
+| Both, shared out | 40 | 45 |
+| Both, shared out and judged | 43 | 46 |
+
+- **Knowing when there is no answer:** all 10 questions without one were marked unlikely, and so were 3 of the 50 with one. The cutoff was chosen on these same questions.
+- **Still missed:** "What does the Bible say about worrying?", because the old translation says "solicitous", and three others.
+- **An earlier version** only tied with keywords, 12 to 12, on 16 questions it had not seen.
+- **The other model for meaning did about as well.** On a quarter of the library, Qwen3-Embedding-0.6B found 32 of 34 and EmbeddingGemma 2 found 31. EmbeddingGemma was chosen because it is smaller and about twice as fast to index.

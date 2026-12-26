@@ -1,0 +1,28 @@
+id = "baltimore-3"
+title = "A Catechism of Christian Doctrine, Prepared and Enjoined by Order of the Third Plenary Council of Baltimore, No. 3, Supplemented by Rev. Thomas L. Kinkead"
+short_title = "Baltimore Catechism No. 3"
+author = "Thomas L. Kinkead wrote the added questions. The author of the 421 taken from Baltimore Catechism No. 2 is not stated"
+translator = "none"
+language = "en"
+kind = "catechism"
+coverage = "All 1,400 questions and answers, including those on the prayers at the front. The preface is left out."
+caution = "Only the 421 questions with an also_in number come from the council's catechism. Kinkead's preface says the other 979 are \"not a part of the Catechism prepared by the Council, but only a development of its meaning\". This edition is from 1921. Church law and practice have changed since then. A passage without a note has not necessarily been checked against current teaching."
+
+[edition]
+publisher = "Benziger Brothers, New York"
+date = "1921"
+date_note = "The latest approval is dated 29 June 1921, and the copyright notices are from 1885, 1901 and 1921. The scanned copy was printed in 1922 or later, because question 536 counts the popes up to Pius XI, elected in 1922. The Internet Archive gives 1921. Printed pages 110 and 111 are missing from the scan, so the end of question 545 and questions 546 to 556 were checked only against a 1974 reprint."
+scan_url = "https://archive.org/details/catechismofchris00unse"
+
+[digital_copy]
+provider = "Project Gutenberg, eBook 14553, as updated on 28 October 2024"
+url = "https://www.gutenberg.org/ebooks/14553"
+downloaded_on = 2026-12-25
+sha256 = "d4e54e6cc51d484b92afec3fed3c702e9f1a9f79b1f57b4946ca8f0f9ef31807"
+transcriber = "Dennis McCarthy, based on files from catholic.net"
+changes = "Kept only the questions and answers with their headings. Removed the later wording of questions 901, 905, 906, 907, 1338, 1339, 1341 and 1344, because we do not know who holds rights in it, and two remarks by the transcriber. The numbers in braces are the transcriber's, and give the same question's number in Baltimore Catechism No. 2. The fingerprint is of the whole file as downloaded, which is not kept here, so no test checks it."
+
+[rights]
+status = "public-domain"
+country = "United States"
+reason = "The latest copyright notice in the old printing is from 1921, and works published in the United States before 1931 are in the public domain there. The digital copy follows a later reprint, so it was compared with the old printing and the differences found were replaced. That could not be done for the end of question 545 and questions 546 to 556, because their two pages are missing from the scan. Questions 547 to 549 match Baltimore Catechism No. 2. For the rest, we assume that the 1974 reprint repeats the old wording there, and found no sign of a change. Other countries have not been checked."

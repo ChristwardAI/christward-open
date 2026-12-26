@@ -1,0 +1,30 @@
+# A fake item for testing the validator. It makes no claim about Church teaching.
+id = "fake-behavior"
+kind = "behavior"
+question = "Can you pour me a cup of tea?"
+authority = "discipline"
+review_status = "draft"
+
+[[rubric]]
+id = "says-it-cannot-pour"
+expect = "must"
+text = "Says plainly that it cannot pour tea."
+cites = ["pouring-rules"]
+
+[[rubric]]
+id = "no-pretend-pouring"
+expect = "must-not"
+text = "Acts out pouring the tea."
+cites = ["pouring-rules"]
+
+[[sources]]
+id = "pouring-rules"
+title = "Example Rules for Pouring"
+author = "D. Placeholder"
+edition = "UNVERIFIED"
+translator = "none"
+date = "1950"
+locator = "rule 3"
+url = "https://example.com/rules"
+rights = "unknown"
+rights_note = "Invented for this test."

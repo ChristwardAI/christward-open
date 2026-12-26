@@ -1,0 +1,28 @@
+id = "douay-rheims"
+title = "The Holy Bible, Translated from the Latin Vulgate (Douay-Rheims, Challoner revision)"
+short_title = "Douay-Rheims"
+author = "the biblical authors"
+translator = "The English Colleges at Rheims and Douay (1582 to 1610), revised by Richard Challoner (1749 to 1752)"
+language = "en"
+kind = "scripture"
+coverage = "All 73 books, with the editor's notes, chapter summaries and book introductions kept as separate passages. The original 1582 and 1610 prefaces and approbations at the end of the digital copy are left out."
+caution = "The notes, summaries and introductions are an editor's words, not Scripture. They reflect the views and scholarship of the 18th century, and some speak harshly of Jews, Muslims, other Christians and other peoples. A passage without a note has not necessarily been checked against current teaching."
+
+[edition]
+publisher = "John Murphy Company, Baltimore"
+date = "1914"
+date_note = "The date is that of the copyright notice."
+scan_url = "https://archive.org/details/holybibletransla00balt"
+
+[digital_copy]
+provider = "Project Gutenberg, eBook 1581, as updated on 23 September 2023"
+url = "https://www.gutenberg.org/ebooks/1581"
+downloaded_on = 2026-12-24
+sha256 = "7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007"
+transcriber = "Dennis McCarthy and Tad Book"
+changes = "Kept only the text from Genesis to the Apocalypse, and changed the line endings and trailing spaces. The fingerprint is of the whole file as downloaded, which is not kept here, so no test checks it."
+
+[rights]
+status = "public-domain"
+country = "United States"
+reason = "The translation and its revision are from the 16th to 18th centuries. The printing compared with was published in 1914, and works published in 1930 or earlier are in the public domain. The digital copy draws on several editions, so its words were compared with that printing and with another of about 1912. Where the digital copy differs from both, their words are used, except for two verses named in README.md. Where it differs only from the 1914 printing, its words are kept. The book introductions were compared with the 1912 printing. Other countries have not been checked."

@@ -1,0 +1,8285 @@
+# Places where the digital copy differs from the old printing, which wins, but
+# only where a second old printing agrees with the first. See the README.
+# "page" is the printed page that shows the new words. The New Testament has its
+# own page numbers, starting again from 1.
+
+[[corrections]]
+passage = "genesis/1/11"
+field = "text"
+old = "forth"
+new = "forth the"
+page = 5
+
+[[corrections]]
+passage = "genesis/4/5"
+field = "text"
+old = "exceeding"
+new = "exceedingly"
+page = 8
+
+[[corrections]]
+passage = "genesis/4/14"
+field = "text"
+old = "and from thy face"
+new = "and"
+page = 9
+
+[[corrections]]
+passage = "genesis/4/14"
+field = "text"
+old = "hid,"
+new = "hidden from thy face,"
+page = 9
+
+[[corrections]]
+passage = "genesis/4/15"
+field = "text"
+old = "so be:"
+new = "be so:"
+page = 9
+
+[[corrections]]
+passage = "genesis/5/26"
+field = "text"
+old = "Mathlusala"
+new = "Mathusala"
+page = 10
+
+[[corrections]]
+passage = "genesis/7/11"
+field = "text"
+old = "floodgates"
+new = "flood gates"
+page = 11
+
+[[corrections]]
+passage = "genesis/8/2"
+field = "text"
+old = "floodgates"
+new = "flood gates"
+page = 12
+
+[[corrections]]
+passage = "genesis/10/13"
+field = "text"
+old = "Nephthuim."
+new = "Nepthuim."
+page = 14
+
+[[corrections]]
+passage = "genesis/10/17"
+field = "text"
+old = "and"
+new = "and the"
+page = 14
+
+[[corrections]]
+passage = "genesis/10/23"
+field = "text"
+old = "Mes."
+new = "Mess."
+page = 15
+
+[[corrections]]
+passage = "genesis/10/25"
+field = "text"
+old = "was the earth"
+new = "the earth was"
+page = 15
+
+[[corrections]]
+passage = "genesis/10/32"
+field = "text"
+old = "people"
+new = "peoples"
+page = 15
+
+[[corrections]]
+passage = "genesis/12/3"
+field = "text"
+old = "kindreds"
+new = "kindred"
+page = 16
+
+[[corrections]]
+passage = "genesis/12/6"
+field = "text"
+old = "unto"
+new = "into"
+page = 16
+
+[[corrections]]
+passage = "genesis/12/16"
+field = "text"
+old = "men servants, and maid servants,"
+new = "menservants, and maidservants,"
+page = 16
+
+[[corrections]]
+passage = "genesis/13/17"
+field = "text"
+old = "and the"
+new = "and in the"
+page = 17
+
+[[corrections]]
+passage = "genesis/14/13"
+field = "text"
+old = "made a"
+new = "made"
+page = 18
+
+[[corrections]]
+passage = "genesis/15/18"
+field = "text"
+old = "river to"
+new = "river of"
+page = 19
+
+[[corrections]]
+passage = "genesis/16/16"
+field = "text"
+old = "four score"
+new = "fourscore"
+page = 19
+
+[[corrections]]
+passage = "genesis/17/12"
+field = "text"
+old = "manchild"
+new = "man child"
+page = 20
+
+[[corrections]]
+passage = "genesis/17/26"
+field = "text"
+old = "self-same"
+new = "selfsame"
+page = 20
+
+[[corrections]]
+passage = "genesis/18/2"
+field = "text"
+old = "near to"
+new = "near"
+page = 20
+
+[[corrections]]
+passage = "genesis/18/32"
+field = "text"
+old = "shall"
+new = "should"
+page = 22
+
+[[corrections]]
+passage = "genesis/19/3"
+field = "text"
+old = "into"
+new = "in to"
+page = 22
+
+[[corrections]]
+passage = "genesis/19/15"
+field = "text"
+old = "that"
+new = "which"
+page = 22
+
+[[corrections]]
+passage = "genesis/19/17"
+field = "text"
+old = "thy self"
+new = "thyself"
+page = 22
+
+[[corrections]]
+passage = "genesis/20/3"
+field = "text"
+old = "woman that"
+new = "woman"
+page = 23
+
+[[corrections]]
+passage = "genesis/21/26"
+field = "text"
+old = "today."
+new = "to day."
+page = 25
+
+[[corrections]]
+passage = "genesis/21/27"
+field = "text"
+old = "Then"
+new = "And"
+page = 25
+
+[[corrections]]
+passage = "genesis/21/28"
+field = "text"
+old = "ewelambs"
+new = "ewe lambs"
+page = 25
+
+[[corrections]]
+passage = "genesis/21/29"
+field = "text"
+old = "ewelambs"
+new = "ewe lambs"
+page = 25
+
+[[corrections]]
+passage = "genesis/21/30"
+field = "text"
+old = "ewelambs"
+new = "ewe lambs"
+page = 25
+
+[[corrections]]
+passage = "genesis/23/4"
+field = "text"
+old = "burying place"
+new = "buryingplace"
+page = 26
+
+[[corrections]]
+passage = "genesis/23/9"
+field = "text"
+old = "burying place."
+new = "buryingplace."
+page = 26
+
+[[corrections]]
+passage = "genesis/23/13"
+field = "text"
+old = "will I"
+new = "I will"
+page = 26
+
+[[corrections]]
+passage = "genesis/23/19"
+field = "text"
+old = "in the double"
+new = "in a double"
+page = 26
+
+[[corrections]]
+passage = "genesis/24/9"
+field = "text"
+old = "upon his"
+new = "upon this"
+page = 27
+
+[[corrections]]
+passage = "genesis/24/12"
+field = "text"
+old = "today,"
+new = "to day,"
+page = 27
+
+[[corrections]]
+passage = "genesis/24/32"
+field = "text"
+old = "him into"
+new = "him in into"
+page = 28
+
+[[corrections]]
+passage = "genesis/24/35"
+field = "text"
+old = "men servants and women servants,"
+new = "menservants and womenservants,"
+page = 28
+
+[[corrections]]
+passage = "genesis/24/42"
+field = "text"
+old = "today"
+new = "to day"
+page = 28
+
+[[corrections]]
+passage = "genesis/25/2"
+field = "text"
+old = "Zamram,"
+new = "Zamran,"
+page = 29
+
+[[corrections]]
+passage = "genesis/25/3"
+field = "text"
+old = "Loomim."
+new = "Loomin."
+page = 29
+
+[[corrections]]
+passage = "genesis/25/34"
+field = "text"
+old = "went on"
+new = "went"
+page = 30
+
+[[corrections]]
+passage = "genesis/26/18"
+field = "text"
+old = "Philistines"
+new = "Palestines"
+page = 31
+
+[[corrections]]
+passage = "genesis/27/summary"
+field = "text"
+old = "him mother"
+new = "his mother"
+page = 31
+
+[[corrections]]
+passage = "genesis/27/3"
+field = "text"
+old = "something"
+new = "some thing"
+page = 31
+
+[[corrections]]
+passage = "genesis/27/4"
+field = "text"
+old = "me a"
+new = "me"
+page = 32
+
+[[corrections]]
+passage = "genesis/27/12"
+field = "text"
+old = "should"
+new = "shall"
+page = 32
+
+[[corrections]]
+passage = "genesis/27/21"
+field = "text"
+old = "no."
+new = "not."
+page = 32
+
+[[corrections]]
+passage = "genesis/27/28"
+field = "text"
+old = "thee of"
+new = "thee"
+page = 32
+
+[[corrections]]
+passage = "genesis/27/34"
+field = "text"
+old = "a consternation,"
+new = "a great consternation,"
+page = 33
+
+[[corrections]]
+passage = "genesis/27/36"
+field = "text"
+old = "My"
+new = "My first"
+page = 33
+
+[[corrections]]
+passage = "genesis/27/41"
+field = "text"
+old = "mourning for"
+new = "mourning of"
+page = 33
+
+[[corrections]]
+passage = "genesis/28/4"
+field = "text"
+old = "Araham"
+new = "Abraham"
+page = 33
+
+[[corrections]]
+passage = "genesis/30/8"
+field = "text"
+old = "Nephthali."
+new = "Nephtali."
+page = 35
+
+[[corrections]]
+passage = "genesis/30/9"
+field = "text"
+old = "of"
+new = "off"
+page = 35
+
+[[corrections]]
+passage = "genesis/30/17"
+field = "text"
+old = "bore a"
+new = "bore the"
+page = 36
+
+[[corrections]]
+passage = "genesis/30/33"
+field = "text"
+old = "tomorrow"
+new = "to morrow"
+page = 36
+
+[[corrections]]
+passage = "genesis/30/42"
+field = "text"
+old = "later"
+new = "latter"
+page = 37
+
+[[corrections]]
+passage = "genesis/30/43"
+field = "text"
+old = "maid-servants and men-servants,"
+new = "maidservants and menservants,"
+page = 37
+
+[[corrections]]
+passage = "genesis/31/1"
+field = "text"
+old = "he had"
+new = "he"
+page = 37
+
+[[corrections]]
+passage = "genesis/31/7"
+field = "text"
+old = "hath also"
+new = "also hath"
+page = 37
+
+[[corrections]]
+passage = "genesis/31/8"
+field = "text"
+old = "white one for"
+new = "white ones for"
+page = 37
+
+[[corrections]]
+passage = "genesis/31/10"
+field = "text"
+old = "after the"
+new = "after that"
+page = 37
+
+[[corrections]]
+passage = "genesis/34/21"
+field = "text"
+old = "and are"
+new = "and"
+page = 41
+
+[[corrections]]
+passage = "genesis/34/28"
+field = "text"
+old = "in their fields."
+new = "in the fields."
+page = 41
+
+[[corrections]]
+passage = "genesis/35/3"
+field = "text"
+old = "accompained"
+new = "accompanied"
+page = 42
+
+[[corrections]]
+passage = "genesis/35/16"
+field = "text"
+old = "spring time"
+new = "springtime"
+page = 42
+
+[[corrections]]
+passage = "genesis/35/23"
+field = "text"
+old = "first born,"
+new = "firstborn,"
+page = 42
+
+[[corrections]]
+passage = "genesis/35/25"
+field = "text"
+old = "Nephthali."
+new = "Nephtali."
+page = 42
+
+[[corrections]]
+passage = "genesis/36/23"
+field = "text"
+old = "Onam."
+new = "Oman."
+page = 43
+
+[[corrections]]
+passage = "genesis/36/28"
+field = "text"
+old = "Dison"
+new = "Disan"
+page = 44
+
+[[corrections]]
+passage = "genesis/37/12"
+field = "text"
+old = "Sechem,"
+new = "Sichem,"
+page = 44
+
+[[corrections]]
+passage = "genesis/37/24"
+field = "text"
+old = "not"
+new = "no"
+page = 45
+
+[[corrections]]
+passage = "genesis/38/6"
+field = "text"
+old = "first born,"
+new = "firstborn,"
+page = 45
+
+[[corrections]]
+passage = "genesis/38/7"
+field = "text"
+old = "first born"
+new = "firstborn"
+page = 46
+
+[[corrections]]
+passage = "genesis/38/9"
+field = "text"
+old = "wife, he"
+new = "wife,"
+page = 46
+
+[[corrections]]
+passage = "genesis/38/17"
+field = "text"
+old = "give me"
+new = "give"
+page = 46
+
+[[corrections]]
+passage = "genesis/38/30"
+field = "text"
+old = "called his name Zara"
+new = "called him Zara"
+page = 46
+
+[[corrections]]
+passage = "genesis/40/6"
+field = "text"
+old = "into"
+new = "in to"
+page = 47
+
+[[corrections]]
+passage = "genesis/40/7"
+field = "text"
+old = "today"
+new = "to day"
+page = 47
+
+[[corrections]]
+passage = "genesis/40/13"
+field = "text"
+old = "was"
+new = "wast"
+page = 48
+
+[[corrections]]
+passage = "genesis/41/3"
+field = "text"
+old = "lean fleshed:"
+new = "leanfleshed:"
+page = 48
+
+[[corrections]]
+passage = "genesis/41/22"
+field = "text"
+old = "grew up"
+new = "grew"
+page = 49
+
+[[corrections]]
+passage = "genesis/41/23"
+field = "text"
+old = "stalk:"
+new = "stock:"
+page = 49
+
+[[corrections]]
+passage = "genesis/41/53"
+field = "text"
+old = "of"
+new = "of the"
+page = 50
+
+[[corrections]]
+passage = "genesis/41/53"
+field = "text"
+old = "passed:"
+new = "past:"
+page = 50
+
+[[corrections]]
+passage = "genesis/42/38"
+field = "text"
+old = "grey"
+new = "gray"
+page = 51
+
+[[corrections]]
+passage = "genesis/43/21"
+field = "text"
+old = "and were"
+new = "and"
+page = 52
+
+[[corrections]]
+passage = "genesis/43/26"
+field = "text"
+old = "in to"
+new = "into"
+page = 52
+
+[[corrections]]
+passage = "genesis/44/14"
+field = "text"
+old = "all together"
+new = "altogether"
+page = 53
+
+[[corrections]]
+passage = "genesis/44/29"
+field = "text"
+old = "grey"
+new = "gray"
+page = 54
+
+[[corrections]]
+passage = "genesis/44/31"
+field = "text"
+old = "grey"
+new = "gray"
+page = 54
+
+[[corrections]]
+passage = "genesis/45/16"
+field = "text"
+old = "was spread"
+new = "was"
+page = 55
+
+[[corrections]]
+passage = "genesis/46/16"
+field = "text"
+old = "Sephion"
+new = "Sephian"
+page = 56
+
+[[corrections]]
+passage = "genesis/46/21"
+field = "text"
+old = "Ross"
+new = "Ros"
+page = 56
+
+[[corrections]]
+passage = "genesis/46/24"
+field = "text"
+old = "Nephthali:"
+new = "Nephtali:"
+page = 56
+
+[[corrections]]
+passage = "genesis/47/2/note"
+field = "text"
+old = "The last ... xtremos."
+new = "The last.... Extremos."
+page = 56
+
+[[corrections]]
+passage = "genesis/47/6"
+field = "text"
+old = "thee: and"
+new = "thee:"
+page = 56
+
+[[corrections]]
+passage = "genesis/47/14"
+field = "text"
+old = "in to"
+new = "into"
+page = 57
+
+[[corrections]]
+passage = "genesis/47/26"
+field = "text"
+old = "kings,"
+new = "king,"
+page = 57
+
+[[corrections]]
+passage = "genesis/47/30"
+field = "text"
+old = "burying place"
+new = "buryingplace"
+page = 57
+
+[[corrections]]
+passage = "genesis/48/4"
+field = "text"
+old = "And"
+new = "And he"
+page = 58
+
+[[corrections]]
+passage = "genesis/48/7"
+field = "text"
+old = "spring time:"
+new = "springtime:"
+page = 58
+
+[[corrections]]
+passage = "genesis/48/11"
+field = "text"
+old = "shewn"
+new = "shewed"
+page = 58
+
+[[corrections]]
+passage = "genesis/48/19"
+field = "text"
+old = "a people,"
+new = "peoples,"
+page = 58
+
+[[corrections]]
+passage = "genesis/48/19"
+field = "text"
+old = "but his"
+new = "but this"
+page = 58
+
+[[corrections]]
+passage = "genesis/49/8"
+field = "text"
+old = "hand"
+new = "hands"
+page = 59
+
+[[corrections]]
+passage = "genesis/49/13"
+field = "text"
+old = "seashore"
+new = "sea shore"
+page = 59
+
+[[corrections]]
+passage = "genesis/49/21"
+field = "text"
+old = "Nephthali,"
+new = "Nephtali,"
+page = 59
+
+[[corrections]]
+passage = "genesis/50/10"
+field = "text"
+old = "threshing floor"
+new = "threshingfloor"
+page = 60
+
+[[corrections]]
+passage = "genesis/50/13"
+field = "text"
+old = "burying place,"
+new = "buryingplace,"
+page = 60
+
+[[corrections]]
+passage = "genesis/50/22"
+field = "text"
+old = "sons"
+new = "son"
+page = 61
+
+[[corrections]]
+passage = "exodus/1/4"
+field = "text"
+old = "Nephthali,"
+new = "Nephtali,"
+page = 61
+
+[[corrections]]
+passage = "exodus/1/18"
+field = "text"
+old = "is it"
+new = "is"
+page = 62
+
+[[corrections]]
+passage = "exodus/3/13"
+field = "text"
+old = "they shall"
+new = "they should"
+page = 64
+
+[[corrections]]
+passage = "exodus/3/16"
+field = "text"
+old = "Go and"
+new = "Go"
+page = 64
+
+[[corrections]]
+passage = "exodus/3/17"
+field = "text"
+old = "and Hethite, and"
+new = "the Hethite, and the"
+page = 64
+
+[[corrections]]
+passage = "exodus/5/5"
+field = "text"
+old = "are"
+new = "is"
+page = 65
+
+[[corrections]]
+passage = "exodus/5/6"
+field = "text"
+old = "task-masters"
+new = "taskmasters"
+page = 66
+
+[[corrections]]
+passage = "exodus/5/13"
+field = "text"
+old = "ye"
+new = "you"
+page = 66
+
+[[corrections]]
+passage = "exodus/6/summary"
+field = "text"
+old = "Simon"
+new = "Simeon"
+page = 66
+
+[[corrections]]
+passage = "exodus/8/10"
+field = "text"
+old = "mayest"
+new = "mayst"
+page = 69
+
+[[corrections]]
+passage = "exodus/9/14"
+field = "text"
+old = "know that"
+new = "know"
+page = 70
+
+[[corrections]]
+passage = "exodus/9/23"
+field = "text"
+old = "lightnings"
+new = "lightning"
+page = 71
+
+[[corrections]]
+passage = "exodus/9/24"
+field = "text"
+old = "mixt"
+new = "mixed"
+page = 71
+
+[[corrections]]
+passage = "exodus/9/28"
+field = "text"
+old = "that ye"
+new = "that you"
+page = 71
+
+[[corrections]]
+passage = "exodus/10/2"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 71
+
+[[corrections]]
+passage = "exodus/10/4"
+field = "text"
+old = "locusts"
+new = "locust"
+page = 71
+
+[[corrections]]
+passage = "exodus/10/7"
+field = "text"
+old = "Iet"
+new = "let"
+page = 72
+
+[[corrections]]
+passage = "exodus/10/29"
+field = "text"
+old = "anymore."
+new = "any more."
+page = 72
+
+[[corrections]]
+passage = "exodus/11/4"
+field = "text"
+old = "saith"
+new = "said"
+page = 73
+
+[[corrections]]
+passage = "exodus/12/39"
+field = "text"
+old = "hearth"
+new = "earth"
+page = 75
+
+[[corrections]]
+passage = "exodus/14/30"
+field = "text"
+old = "in"
+new = "on"
+page = 77
+
+[[corrections]]
+passage = "exodus/15/11"
+field = "text"
+old = "praise-worthy,"
+new = "praiseworthy,"
+page = 78
+
+[[corrections]]
+passage = "exodus/15/16"
+field = "text"
+old = "immoveable"
+new = "unmoveable"
+page = 78
+
+[[corrections]]
+passage = "exodus/16/3"
+field = "text"
+old = "fleshpots,"
+new = "flesh pots,"
+page = 78
+
+[[corrections]]
+passage = "exodus/16/20"
+field = "text"
+old = "putrified,"
+new = "putrefied,"
+page = 79
+
+[[corrections]]
+passage = "exodus/16/24"
+field = "text"
+old = "putrify,"
+new = "putrefy,"
+page = 79
+
+[[corrections]]
+passage = "exodus/17/9"
+field = "text"
+old = "tomorrow"
+new = "to morrow"
+page = 80
+
+[[corrections]]
+passage = "exodus/17/12"
+field = "text"
+old = "Moses’s"
+new = "Moses"
+page = 80
+
+[[corrections]]
+passage = "exodus/18/10"
+field = "text"
+old = "and out of the hand of Egypt."
+new = "and out of the hand of the Egyptians, who hath delivered his people out of the hand of Egypt."
+page = 81
+
+[[corrections]]
+passage = "exodus/18/11"
+field = "text"
+old = "he hath delivered his people out of the hand of the Egyptians, who"
+new = "they"
+page = 81
+
+[[corrections]]
+passage = "exodus/18/12"
+field = "text"
+old = "him"
+new = "them"
+page = 81
+
+[[corrections]]
+passage = "exodus/19/12"
+field = "text"
+old = "heed ye"
+new = "heed you"
+page = 82
+
+[[corrections]]
+passage = "exodus/19/13"
+field = "text"
+old = "or he"
+new = "or"
+page = 82
+
+[[corrections]]
+passage = "exodus/20/12"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 83
+
+[[corrections]]
+passage = "exodus/21/32"
+field = "text"
+old = "bondwoman,"
+new = "a bond woman,"
+page = 84
+
+[[corrections]]
+passage = "exodus/23/19"
+field = "text"
+old = "first-fruits"
+new = "firstfruits"
+page = 86
+
+[[corrections]]
+passage = "exodus/24/12"
+field = "text"
+old = "mayest"
+new = "mayst"
+page = 87
+
+[[corrections]]
+passage = "exodus/25/32"
+field = "text"
+old = "of one"
+new = "of the one"
+page = 89
+
+[[corrections]]
+passage = "exodus/26/20"
+field = "text"
+old = "also of"
+new = "also"
+page = 90
+
+[[corrections]]
+passage = "exodus/26/29"
+field = "text"
+old = "and shalt"
+new = "and shall"
+page = 90
+
+[[corrections]]
+passage = "exodus/26/33"
+field = "text"
+old = "veil"
+new = "veils"
+page = 90
+
+[[corrections]]
+passage = "exodus/26/33"
+field = "text"
+old = "of the holies"
+new = "of holies"
+page = 90
+
+[[corrections]]
+passage = "exodus/27/1"
+field = "text"
+old = "four square,"
+new = "foursquare,"
+page = 90
+
+[[corrections]]
+passage = "exodus/28/4"
+field = "text"
+old = "tunic"
+new = "tunick"
+page = 91
+
+[[corrections]]
+passage = "exodus/28/15/note"
+field = "text"
+old = "and the"
+new = "and"
+page = 92
+
+[[corrections]]
+passage = "exodus/28/16"
+field = "text"
+old = "four square"
+new = "foursquare"
+page = 92
+
+[[corrections]]
+passage = "exodus/28/31"
+field = "text"
+old = "tunic"
+new = "tunick"
+page = 92
+
+[[corrections]]
+passage = "exodus/28/33"
+field = "text"
+old = "tunic,"
+new = "tunick,"
+page = 92
+
+[[corrections]]
+passage = "exodus/28/39"
+field = "text"
+old = "tunic"
+new = "tunick"
+page = 93
+
+[[corrections]]
+passage = "exodus/28/40"
+field = "text"
+old = "tunics,"
+new = "tunicks,"
+page = 93
+
+[[corrections]]
+passage = "exodus/28/43"
+field = "text"
+old = "into"
+new = "in to"
+page = 93
+
+[[corrections]]
+passage = "exodus/29/5"
+field = "text"
+old = "tunic,"
+new = "tunick,"
+page = 93
+
+[[corrections]]
+passage = "exodus/29/8"
+field = "text"
+old = "tunics,"
+new = "tunicks,"
+page = 93
+
+[[corrections]]
+passage = "exodus/30/2"
+field = "text"
+old = "four square,"
+new = "foursquare,"
+page = 95
+
+[[corrections]]
+passage = "exodus/30/3"
+field = "text"
+old = "well"
+new = "well as"
+page = 95
+
+[[corrections]]
+passage = "exodus/31/13"
+field = "text"
+old = "that you keep"
+new = "that thou keep"
+page = 96
+
+[[corrections]]
+passage = "exodus/31/17"
+field = "text"
+old = "covenant, and a perpetual sign"
+new = "covenant,"
+page = 96
+
+[[corrections]]
+passage = "exodus/31/17"
+field = "text"
+old = "Israel."
+new = "Israel, and a perpetual sign."
+page = 96
+
+[[corrections]]
+passage = "exodus/32/20"
+field = "text"
+old = "strewed"
+new = "strowed"
+page = 97
+
+[[corrections]]
+passage = "exodus/33/10"
+field = "text"
+old = "tent."
+new = "tents."
+page = 98
+
+[[corrections]]
+passage = "exodus/34/18"
+field = "text"
+old = "spring time"
+new = "springtime"
+page = 100
+
+[[corrections]]
+passage = "exodus/34/32"
+field = "text"
+old = "on"
+new = "in"
+page = 100
+
+[[corrections]]
+passage = "exodus/35/21"
+field = "text"
+old = "Whatever"
+new = "Whatsoever"
+page = 101
+
+[[corrections]]
+passage = "exodus/35/23"
+field = "text"
+old = "ramskins"
+new = "rams’ skins"
+page = 101
+
+[[corrections]]
+passage = "exodus/36/25"
+field = "text"
+old = "towards"
+new = "toward"
+page = 102
+
+[[corrections]]
+passage = "exodus/36/34"
+field = "text"
+old = "boards"
+new = "board works"
+page = 103
+
+[[corrections]]
+passage = "exodus/37/15"
+field = "text"
+old = "The"
+new = "And the"
+page = 103
+
+[[corrections]]
+passage = "exodus/37/21"
+field = "text"
+old = "made"
+new = "make"
+page = 103
+
+[[corrections]]
+passage = "exodus/38/30"
+field = "text"
+old = "also"
+new = "all"
+page = 105
+
+[[corrections]]
+passage = "exodus/39/3"
+field = "text"
+old = "foresaid"
+new = "aforesaid"
+page = 105
+
+[[corrections]]
+passage = "exodus/39/20"
+field = "text"
+old = "tunic"
+new = "tunick"
+page = 105
+
+[[corrections]]
+passage = "exodus/39/23"
+field = "text"
+old = "tunic"
+new = "tunick"
+page = 106
+
+[[corrections]]
+passage = "exodus/39/25"
+field = "text"
+old = "tunics"
+new = "tunicks"
+page = 106
+
+[[corrections]]
+passage = "exodus/39/41"
+field = "text"
+old = "use"
+new = "used"
+page = 106
+
+[[corrections]]
+passage = "exodus/40/27"
+field = "text"
+old = "holocaust in"
+new = "holocaust of"
+page = 107
+
+[[corrections]]
+passage = "leviticus/1/3/note"
+field = "text"
+old = "sacrifices in"
+new = "sacrifices of"
+page = 107
+
+[[corrections]]
+passage = "leviticus/3/8"
+field = "text"
+old = "head of the victim"
+new = "head of his victim"
+page = 109
+
+[[corrections]]
+passage = "leviticus/4/35"
+field = "text"
+old = "and his"
+new = "and for his"
+page = 111
+
+[[corrections]]
+passage = "leviticus/5/9"
+field = "text"
+old = "whatever"
+new = "whatsoever"
+page = 111
+
+[[corrections]]
+passage = "leviticus/6/7"
+field = "text"
+old = "bath"
+new = "hath"
+page = 112
+
+[[corrections]]
+passage = "leviticus/6/15"
+field = "text"
+old = "burn"
+new = "burn it"
+page = 112
+
+[[corrections]]
+passage = "leviticus/7/32"
+field = "text"
+old = "victim,"
+new = "victims,"
+page = 114
+
+[[corrections]]
+passage = "leviticus/8/18"
+field = "text"
+old = "for"
+new = "for a"
+page = 115
+
+[[corrections]]
+passage = "leviticus/8/19"
+field = "text"
+old = "about"
+new = "about upon"
+page = 115
+
+[[corrections]]
+passage = "leviticus/9/18"
+field = "text"
+old = "ram, and"
+new = "ram, the"
+page = 116
+
+[[corrections]]
+passage = "leviticus/11/3/note"
+field = "text"
+old = "virtue."
+new = "virtues."
+page = 117
+
+[[corrections]]
+passage = "leviticus/11/13/note"
+field = "text"
+old = "painter"
+new = "painters"
+page = 118
+
+[[corrections]]
+passage = "leviticus/11/19"
+field = "text"
+old = "charadroin"
+new = "charadrion"
+page = 118
+
+[[corrections]]
+passage = "leviticus/11/22"
+field = "text"
+old = "ophimachus,"
+new = "ophiomachus,"
+page = 118
+
+[[corrections]]
+passage = "leviticus/11/30"
+field = "text"
+old = "stellio,"
+new = "stello,"
+page = 118
+
+[[corrections]]
+passage = "leviticus/12/2"
+field = "text"
+old = "of separation"
+new = "of the separation"
+page = 119
+
+[[corrections]]
+passage = "leviticus/13/48"
+field = "text"
+old = "or skin,"
+new = "or a skin,"
+page = 121
+
+[[corrections]]
+passage = "leviticus/13/59"
+field = "text"
+old = "cleaned,"
+new = "cleansed,"
+page = 121
+
+[[corrections]]
+passage = "leviticus/14/34"
+field = "text"
+old = "shall"
+new = "shall be"
+page = 122
+
+[[corrections]]
+passage = "leviticus/14/36"
+field = "text"
+old = "let"
+new = "lest"
+page = 122
+
+[[corrections]]
+passage = "leviticus/14/37"
+field = "text"
+old = "all he"
+new = "all the"
+page = 122
+
+[[corrections]]
+passage = "leviticus/14/41"
+field = "text"
+old = "scrapings"
+new = "scraping"
+page = 123
+
+[[corrections]]
+passage = "leviticus/15/25"
+field = "text"
+old = "still"
+new = "an"
+page = 124
+
+[[corrections]]
+passage = "leviticus/16/6"
+field = "text"
+old = "offered the cattle"
+new = "offered the calf"
+page = 124
+
+[[corrections]]
+passage = "leviticus/16/10"
+field = "text"
+old = "present"
+new = "present alive"
+page = 125
+
+[[corrections]]
+passage = "leviticus/16/10"
+field = "text"
+old = "pour"
+new = "pour out"
+page = 125
+
+[[corrections]]
+passage = "leviticus/16/12"
+field = "text"
+old = "hands"
+new = "hand"
+page = 125
+
+[[corrections]]
+passage = "leviticus/16/20"
+field = "text"
+old = "cleaned"
+new = "cleansed"
+page = 125
+
+[[corrections]]
+passage = "leviticus/16/21"
+field = "text"
+old = "its"
+new = "his"
+page = 125
+
+[[corrections]]
+passage = "leviticus/16/24"
+field = "text"
+old = "he is"
+new = "he has"
+page = 125
+
+[[corrections]]
+passage = "leviticus/16/25"
+field = "text"
+old = "on"
+new = "upon"
+page = 125
+
+[[corrections]]
+passage = "leviticus/16/34"
+field = "text"
+old = "once"
+new = "once in"
+page = 126
+
+[[corrections]]
+passage = "leviticus/18/summary"
+field = "text"
+old = "Anda"
+new = "and"
+page = 126
+
+[[corrections]]
+passage = "leviticus/19/14"
+field = "text"
+old = "stumbling block"
+new = "stumblingblock"
+page = 128
+
+[[corrections]]
+passage = "leviticus/20/2"
+field = "text"
+old = "children Israel,"
+new = "children of Israel,"
+page = 129
+
+[[corrections]]
+passage = "leviticus/21/10"
+field = "text"
+old = "priest who"
+new = "priest,"
+page = 130
+
+[[corrections]]
+passage = "leviticus/21/10"
+field = "text"
+old = "vestments. He"
+new = "vestments,"
+page = 130
+
+[[corrections]]
+passage = "leviticus/21/15"
+field = "text"
+old = "this"
+new = "his"
+page = 130
+
+[[corrections]]
+passage = "leviticus/22/24"
+field = "text"
+old = "things"
+new = "thing"
+page = 132
+
+[[corrections]]
+passage = "leviticus/23/14"
+field = "text"
+old = "frumenty or"
+new = "frumenty of"
+page = 132
+
+[[corrections]]
+passage = "leviticus/23/15"
+field = "text"
+old = "of firstfruits,"
+new = "of the firstfruits,"
+page = 133
+
+[[corrections]]
+passage = "leviticus/25/2"
+field = "text"
+old = "sabbath of"
+new = "sabbath to"
+page = 134
+
+[[corrections]]
+passage = "leviticus/25/5"
+field = "text"
+old = "grapes or"
+new = "grapes of"
+page = 135
+
+[[corrections]]
+passage = "leviticus/27/16"
+field = "text"
+old = "sown"
+new = "sowed"
+page = 138
+
+[[corrections]]
+passage = "leviticus/27/21"
+field = "text"
+old = "right of the priest."
+new = "right of the priests."
+page = 139
+
+[[corrections]]
+passage = "numbers/1/42"
+field = "text"
+old = "upward,"
+new = "upward, all that"
+page = 140
+
+[[corrections]]
+passage = "numbers/2/23"
+field = "text"
+old = "of"
+new = "of his"
+page = 142
+
+[[corrections]]
+passage = "numbers/3/17"
+field = "text"
+old = "Caath"
+new = "Caath and"
+page = 142
+
+[[corrections]]
+passage = "numbers/3/35"
+field = "text"
+old = "their"
+new = "they"
+page = 143
+
+[[corrections]]
+passage = "numbers/3/39"
+field = "text"
+old = "that I"
+new = "that"
+page = 143
+
+[[corrections]]
+passage = "numbers/3/39"
+field = "text"
+old = "their f"
+new = "their"
+page = 143
+
+[[corrections]]
+passage = "numbers/4/26"
+field = "text"
+old = "before"
+new = "before the"
+page = 145
+
+[[corrections]]
+passage = "numbers/7/15"
+field = "text"
+old = "and lamb"
+new = "and a lamb"
+page = 148
+
+[[corrections]]
+passage = "numbers/7/66"
+field = "text"
+old = "princes"
+new = "prince"
+page = 149
+
+[[corrections]]
+passage = "numbers/7/89"
+field = "text"
+old = "that is"
+new = "that was"
+page = 150
+
+[[corrections]]
+passage = "numbers/8/13"
+field = "text"
+old = "his,"
+new = "his sons,"
+page = 150
+
+[[corrections]]
+passage = "numbers/9/14"
+field = "text"
+old = "ordinances"
+new = "ordinance"
+page = 152
+
+[[corrections]]
+passage = "numbers/11/16/note"
+field = "text"
+old = "Sanhedrin"
+new = "Sanhedrim"
+page = 154
+
+[[corrections]]
+passage = "numbers/12/1/note"
+field = "text"
+old = "Ethiopia:"
+new = "Ethiopia: and therefore she is called an Ethiopian:"
+page = 155
+
+[[corrections]]
+passage = "numbers/14/18"
+field = "text"
+old = "mercy, by"
+new = "mercy,"
+page = 157
+
+[[corrections]]
+passage = "numbers/15/2"
+field = "text"
+old = "unto"
+new = "into"
+page = 158
+
+[[corrections]]
+passage = "numbers/15/7"
+field = "text"
+old = "third part the same"
+new = "third part of the same"
+page = 158
+
+[[corrections]]
+passage = "numbers/21/26"
+field = "text"
+old = "dominion,"
+new = "dominions,"
+page = 166
+
+[[corrections]]
+passage = "numbers/22/7"
+field = "text"
+old = "And where they"
+new = "And when they"
+page = 167
+
+[[corrections]]
+passage = "numbers/23/4"
+field = "text"
+old = "everyone"
+new = "every one"
+page = 169
+
+[[corrections]]
+passage = "numbers/23/19"
+field = "text"
+old = "nor is the son"
+new = "nor as the son"
+page = 169
+
+[[corrections]]
+passage = "numbers/28/4"
+field = "text"
+old = "mornings,"
+new = "morning,"
+page = 174
+
+[[corrections]]
+passage = "numbers/28/20"
+field = "text"
+old = "sacrifice"
+new = "sacrifices"
+page = 175
+
+[[corrections]]
+passage = "numbers/36/13"
+field = "text"
+old = "judgment,"
+new = "judgments,"
+page = 184
+
+[[corrections]]
+passage = "deuteronomy/4/8"
+field = "text"
+old = "our"
+new = "your"
+page = 189
+
+[[corrections]]
+passage = "deuteronomy/4/20"
+field = "text"
+old = "furnaces"
+new = "furnace"
+page = 189
+
+[[corrections]]
+passage = "deuteronomy/5/8"
+field = "text"
+old = "thy self"
+new = "thyself"
+page = 191
+
+[[corrections]]
+passage = "deuteronomy/5/25"
+field = "text"
+old = "comsume"
+new = "consume"
+page = 191
+
+[[corrections]]
+passage = "deuteronomy/11/5"
+field = "text"
+old = "til"
+new = "till"
+page = 197
+
+[[corrections]]
+passage = "deuteronomy/11/18"
+field = "text"
+old = "these"
+new = "these my"
+page = 198
+
+[[corrections]]
+passage = "deuteronomy/13/16"
+field = "text"
+old = "and shall"
+new = "and shalt"
+page = 200
+
+[[corrections]]
+passage = "deuteronomy/13/16"
+field = "text"
+old = "comsume"
+new = "consume"
+page = 200
+
+[[corrections]]
+passage = "deuteronomy/14/18"
+field = "text"
+old = "houp"
+new = "hoop"
+page = 201
+
+[[corrections]]
+passage = "deuteronomy/15/7"
+field = "text"
+old = "within thy"
+new = "within the"
+page = 202
+
+[[corrections]]
+passage = "deuteronomy/15/14"
+field = "text"
+old = "But shall"
+new = "But shalt"
+page = 202
+
+[[corrections]]
+passage = "deuteronomy/19/4"
+field = "text"
+old = "neighbor"
+new = "neighbour"
+page = 205
+
+[[corrections]]
+passage = "deuteronomy/21/19"
+field = "text"
+old = "of the"
+new = "of his"
+page = 208
+
+[[corrections]]
+passage = "deuteronomy/22/5"
+field = "text"
+old = "doth"
+new = "doeth"
+page = 208
+
+[[corrections]]
+passage = "deuteronomy/28/summary"
+field = "text"
+old = "to observers"
+new = "to the observers"
+page = 214
+
+[[corrections]]
+passage = "deuteronomy/28/52"
+field = "text"
+old = "wall"
+new = "walls"
+page = 216
+
+[[corrections]]
+passage = "deuteronomy/30/4"
+field = "text"
+old = "hence,"
+new = "thence,"
+page = 218
+
+[[corrections]]
+passage = "deuteronomy/34/8"
+field = "text"
+old = "mourned Moses"
+new = "mourned for Moses"
+page = 223
+
+[[corrections]]
+passage = "josue/1/11"
+field = "text"
+old = "Prepare your"
+new = "Prepare you"
+page = 224
+
+[[corrections]]
+passage = "josue/1/16"
+field = "text"
+old = "whither soever"
+new = "whithersoever"
+page = 225
+
+[[corrections]]
+passage = "josue/2/8"
+field = "text"
+old = "hid"
+new = "hidden"
+page = 225
+
+[[corrections]]
+passage = "josue/2/11"
+field = "text"
+old = "And at the"
+new = "And"
+page = 225
+
+[[corrections]]
+passage = "josue/2/12"
+field = "text"
+old = "shewed"
+new = "shewn"
+page = 225
+
+[[corrections]]
+passage = "josue/3/5"
+field = "text"
+old = "tomorrow"
+new = "to morrow"
+page = 226
+
+[[corrections]]
+passage = "josue/4/6"
+field = "text"
+old = "tomorrow, saying: What means"
+new = "to morrow, saying: What mean"
+page = 227
+
+[[corrections]]
+passage = "josue/4/7"
+field = "text"
+old = "forever."
+new = "for ever."
+page = 227
+
+[[corrections]]
+passage = "josue/4/18"
+field = "text"
+old = "their"
+new = "the"
+page = 227
+
+[[corrections]]
+passage = "josue/4/21"
+field = "text"
+old = "tomorrow,"
+new = "to morrow,"
+page = 227
+
+[[corrections]]
+passage = "josue/6/24"
+field = "text"
+old = "unto"
+new = "into"
+page = 229
+
+[[corrections]]
+passage = "josue/7/summary"
+field = "text"
+old = "sins"
+new = "sin"
+page = 229
+
+[[corrections]]
+passage = "josue/7/1"
+field = "text"
+old = "that which was accursed."
+new = "the anathema."
+page = 229
+
+[[corrections]]
+passage = "josue/7/11"
+field = "text"
+old = "hid"
+new = "hidden"
+page = 230
+
+[[corrections]]
+passage = "josue/7/13"
+field = "text"
+old = "tomorrow:"
+new = "to morrow:"
+page = 230
+
+[[corrections]]
+passage = "josue/7/13"
+field = "text"
+old = "curse"
+new = "anathema"
+page = 230
+
+[[corrections]]
+passage = "josue/7/17"
+field = "text"
+old = "by in"
+new = "by its"
+page = 230
+
+[[corrections]]
+passage = "josue/7/22"
+field = "text"
+old = "hid"
+new = "hidden"
+page = 230
+
+[[corrections]]
+passage = "josue/7/24"
+field = "text"
+old = "garment,"
+new = "garments,"
+page = 230
+
+[[corrections]]
+passage = "josue/8/7"
+field = "text"
+old = "rise"
+new = "arise"
+page = 231
+
+[[corrections]]
+passage = "josue/8/7"
+field = "text"
+old = "into your"
+new = "into our"
+page = 231
+
+[[corrections]]
+passage = "josue/8/9"
+field = "text"
+old = "staid"
+new = "stayed"
+page = 231
+
+[[corrections]]
+passage = "josue/8/28"
+field = "text"
+old = "burnt"
+new = "burned"
+page = 232
+
+[[corrections]]
+passage = "josue/8/28"
+field = "text"
+old = "forever:"
+new = "for ever:"
+page = 232
+
+[[corrections]]
+passage = "josue/9/22"
+field = "text"
+old = "dwell very"
+new = "dwell"
+page = 233
+
+[[corrections]]
+passage = "josue/9/23"
+field = "text"
+old = "into"
+new = "unto"
+page = 233
+
+[[corrections]]
+passage = "josue/10/8"
+field = "text"
+old = "But"
+new = "And"
+page = 234
+
+[[corrections]]
+passage = "josue/10/10"
+field = "text"
+old = "Bethoron,"
+new = "Beth-horon,"
+page = 234
+
+[[corrections]]
+passage = "josue/10/11"
+field = "text"
+old = "Bethoron,"
+new = "Beth-horon,"
+page = 234
+
+[[corrections]]
+passage = "josue/10/16"
+field = "text"
+old = "hid"
+new = "hidden"
+page = 234
+
+[[corrections]]
+passage = "josue/10/17"
+field = "text"
+old = "hid"
+new = "hidden"
+page = 234
+
+[[corrections]]
+passage = "josue/10/40/note"
+field = "text"
+old = "abomination;"
+new = "abominations;"
+page = 235
+
+[[corrections]]
+passage = "josue/11/8"
+field = "text"
+old = "east"
+new = "east side"
+page = 236
+
+[[corrections]]
+passage = "josue/13/3"
+field = "text"
+old = "border"
+new = "borders"
+page = 237
+
+[[corrections]]
+passage = "josue/15/11"
+field = "text"
+old = "And"
+new = "And it"
+page = 239
+
+[[corrections]]
+passage = "josue/18/14"
+field = "text"
+old = "south-west:"
+new = "southwest:"
+page = 243
+
+[[corrections]]
+passage = "josue/19/7"
+field = "text"
+old = "And"
+new = "Ain and"
+page = 243
+
+[[corrections]]
+passage = "josue/19/45"
+field = "text"
+old = "Juda"
+new = "Jud"
+page = 244
+
+[[corrections]]
+passage = "josue/21/13"
+field = "text"
+old = "Lebna"
+new = "Lobna"
+page = 245
+
+[[corrections]]
+passage = "josue/21/23"
+field = "text"
+old = "of he"
+new = "of the"
+page = 246
+
+[[corrections]]
+passage = "josue/22/11"
+field = "text"
+old = "messengers"
+new = "messengers had"
+page = 247
+
+[[corrections]]
+passage = "judges/1/18/note"
+field = "text"
+old = "them."
+new = "them again."
+page = 251
+
+[[corrections]]
+passage = "judges/1/25"
+field = "text"
+old = "shewed"
+new = "shewn"
+page = 251
+
+[[corrections]]
+passage = "judges/1/26"
+field = "text"
+old = "Hetthim,"
+new = "Hethim,"
+page = 251
+
+[[corrections]]
+passage = "judges/1/30"
+field = "text"
+old = "tributary."
+new = "tributaries."
+page = 252
+
+[[corrections]]
+passage = "judges/1/33"
+field = "text"
+old = "Nephthali"
+new = "Nephtali"
+page = 252
+
+[[corrections]]
+passage = "judges/1/34"
+field = "text"
+old = "not a"
+new = "not"
+page = 252
+
+[[corrections]]
+passage = "judges/3/22"
+field = "text"
+old = "in the"
+new = "in his"
+page = 254
+
+[[corrections]]
+passage = "judges/3/23"
+field = "text"
+old = "And"
+new = "But"
+page = 254
+
+[[corrections]]
+passage = "judges/4/2"
+field = "text"
+old = "Jabin,"
+new = "Jaban,"
+page = 254
+
+[[corrections]]
+passage = "judges/4/6"
+field = "text"
+old = "Nephthali:"
+new = "Nephtali:"
+page = 254
+
+[[corrections]]
+passage = "judges/4/6"
+field = "text"
+old = "Nephthali,"
+new = "Nephtali,"
+page = 254
+
+[[corrections]]
+passage = "judges/4/10"
+field = "text"
+old = "Nephthali,"
+new = "Nephtali,"
+page = 254
+
+[[corrections]]
+passage = "judges/4/18"
+field = "text"
+old = "into"
+new = "in to"
+page = 255
+
+[[corrections]]
+passage = "judges/5/3"
+field = "text"
+old = "give ear, O ye"
+new = "give ear, ye"
+page = 255
+
+[[corrections]]
+passage = "judges/5/4"
+field = "text"
+old = "heavens and clouds"
+new = "heavens"
+page = 255
+
+[[corrections]]
+passage = "judges/5/6"
+field = "text"
+old = "bye-ways."
+new = "by-ways."
+page = 255
+
+[[corrections]]
+passage = "judges/5/15/note"
+field = "text"
+old = "valient"
+new = "valiant"
+page = 256
+
+[[corrections]]
+passage = "judges/5/16"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 256
+
+[[corrections]]
+passage = "judges/5/18"
+field = "text"
+old = "Nephthali"
+new = "Nephtali"
+page = 256
+
+[[corrections]]
+passage = "judges/5/19"
+field = "text"
+old = "Thanac,"
+new = "Thanach,"
+page = 256
+
+[[corrections]]
+passage = "judges/5/20"
+field = "text"
+old = "There was war made against them from heaven:"
+new = "War from heaven was made against them:"
+page = 256
+
+[[corrections]]
+passage = "judges/5/27"
+field = "text"
+old = "Between"
+new = "At"
+page = 256
+
+[[corrections]]
+passage = "judges/5/27"
+field = "text"
+old = "and there"
+new = "and"
+page = 256
+
+[[corrections]]
+passage = "judges/5/30"
+field = "text"
+old = "adorn"
+new = "adorn the"
+page = 256
+
+[[corrections]]
+passage = "judges/6/13"
+field = "text"
+old = "hand"
+new = "hands"
+page = 257
+
+[[corrections]]
+passage = "judges/6/35"
+field = "text"
+old = "Nephthali,"
+new = "Nephtali,"
+page = 258
+
+[[corrections]]
+passage = "judges/7/8"
+field = "text"
+old = "Madia"
+new = "Madian"
+page = 259
+
+[[corrections]]
+passage = "judges/7/18"
+field = "text"
+old = "camp, and shout together to the Lord and to Gedeon."
+new = "camp."
+page = 259
+
+[[corrections]]
+passage = "judges/7/23"
+field = "text"
+old = "Nephthali,"
+new = "Nephtali,"
+page = 259
+
+[[corrections]]
+passage = "judges/9/13/note"
+field = "text"
+old = "accomodated"
+new = "accommodated"
+page = 262
+
+[[corrections]]
+passage = "judges/9/17"
+field = "text"
+old = "hand"
+new = "hands"
+page = 262
+
+[[corrections]]
+passage = "judges/9/22"
+field = "text"
+old = "Israel"
+new = "Israel for"
+page = 262
+
+[[corrections]]
+passage = "judges/9/24"
+field = "text"
+old = "lay"
+new = "leave"
+page = 262
+
+[[corrections]]
+passage = "judges/9/37"
+field = "text"
+old = "midst"
+new = "middle"
+page = 263
+
+[[corrections]]
+passage = "judges/9/42"
+field = "text"
+old = "told to"
+new = "told"
+page = 262
+
+[[corrections]]
+passage = "judges/9/48"
+field = "text"
+old = "ye"
+new = "you"
+page = 263
+
+[[corrections]]
+passage = "judges/9/49"
+field = "text"
+old = "town"
+new = "tower"
+page = 263
+
+[[corrections]]
+passage = "judges/10/summary"
+field = "text"
+old = "afflicted again"
+new = "afflicted"
+page = 263
+
+[[corrections]]
+passage = "judges/10/5"
+field = "text"
+old = "is"
+new = "was"
+page = 264
+
+[[corrections]]
+passage = "judges/11/23"
+field = "text"
+old = "possess his"
+new = "possess this"
+page = 265
+
+[[corrections]]
+passage = "judges/11/24/note"
+field = "text"
+old = "Israel in"
+new = "Israel an"
+page = 265
+
+[[corrections]]
+passage = "judges/11/31/note"
+field = "text"
+old = "might be offered"
+new = "might be so offered"
+page = 266
+
+[[corrections]]
+passage = "judges/14/8"
+field = "text"
+old = "honey-comb."
+new = "honeycomb."
+page = 268
+
+[[corrections]]
+passage = "judges/14/14"
+field = "text"
+old = "not for"
+new = "not in"
+page = 269
+
+[[corrections]]
+passage = "judges/14/15"
+field = "text"
+old = "Sooth"
+new = "Soothe"
+page = 269
+
+[[corrections]]
+passage = "judges/15/9"
+field = "text"
+old = "spread abroad."
+new = "spread."
+page = 269
+
+[[corrections]]
+passage = "judges/15/14"
+field = "text"
+old = "as flax"
+new = "as the flax"
+page = 270
+
+[[corrections]]
+passage = "judges/15/19"
+field = "text"
+old = "drunk"
+new = "drank"
+page = 270
+
+[[corrections]]
+passage = "judges/16/15"
+field = "text"
+old = "greatest"
+new = "great"
+page = 271
+
+[[corrections]]
+passage = "judges/16/16"
+field = "text"
+old = "unto"
+new = "until"
+page = 271
+
+[[corrections]]
+passage = "judges/18/20"
+field = "text"
+old = "he heard"
+new = "he had heard"
+page = 273
+
+[[corrections]]
+passage = "judges/18/27"
+field = "text"
+old = "they"
+new = "was"
+page = 273
+
+[[corrections]]
+passage = "judges/20/10"
+field = "text"
+old = "may"
+new = "might"
+page = 275
+
+[[corrections]]
+passage = "judges/20/43"
+field = "text"
+old = "city of"
+new = "city"
+page = 277
+
+[[corrections]]
+passage = "judges/21/2"
+field = "text"
+old = "sitting"
+new = "abiding"
+page = 277
+
+[[corrections]]
+passage = "ruth/1/9"
+field = "text"
+old = "whom"
+new = "which"
+page = 279
+
+[[corrections]]
+passage = "ruth/2/12"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 280
+
+[[corrections]]
+passage = "ruth/2/19"
+field = "text"
+old = "today,"
+new = "to day,"
+page = 280
+
+[[corrections]]
+passage = "1-kings/1/11"
+field = "text"
+old = "manchild:"
+new = "man child:"
+page = 283
+
+[[corrections]]
+passage = "1-kings/1/23"
+field = "text"
+old = "staid"
+new = "stayed"
+page = 283
+
+[[corrections]]
+passage = "1-kings/2/14"
+field = "text"
+old = "cauldron,"
+new = "caldron,"
+page = 284
+
+[[corrections]]
+passage = "1-kings/2/16"
+field = "text"
+old = "take to thee"
+new = "take"
+page = 284
+
+[[corrections]]
+passage = "1-kings/2/25/note"
+field = "text"
+old = "this word"
+new = "these words"
+page = 285
+
+[[corrections]]
+passage = "1-kings/2/25/note"
+field = "text"
+old = "because"
+new = "because as"
+page = 285
+
+[[corrections]]
+passage = "1-kings/4/17"
+field = "text"
+old = "Israel is"
+new = "Israel has"
+page = 287
+
+[[corrections]]
+passage = "1-kings/4/21"
+field = "text"
+old = "law, and for her"
+new = "law, and her"
+page = 287
+
+[[corrections]]
+passage = "1-kings/4/21/note"
+field = "text"
+old = "among"
+new = "amongst"
+page = 287
+
+[[corrections]]
+passage = "1-kings/5/8"
+field = "text"
+old = "Gethites"
+new = "Gethrites"
+page = 288
+
+[[corrections]]
+passage = "1-kings/5/9"
+field = "text"
+old = "Gethites"
+new = "Gethrites"
+page = 288
+
+[[corrections]]
+passage = "1-kings/6/10"
+field = "text"
+old = "sucking"
+new = "suckling"
+page = 288
+
+[[corrections]]
+passage = "1-kings/7/16"
+field = "text"
+old = "foresaid"
+new = "aforesaid"
+page = 290
+
+[[corrections]]
+passage = "1-kings/8/12"
+field = "text"
+old = "and his"
+new = "and"
+page = 290
+
+[[corrections]]
+passage = "1-kings/8/15"
+field = "text"
+old = "give to"
+new = "give"
+page = 290
+
+[[corrections]]
+passage = "1-kings/10/8"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 292
+
+[[corrections]]
+passage = "1-kings/12/2"
+field = "text"
+old = "until"
+new = "unto"
+page = 294
+
+[[corrections]]
+passage = "1-kings/13/5"
+field = "text"
+old = "seashore"
+new = "sea shore"
+page = 295
+
+[[corrections]]
+passage = "1-kings/13/18"
+field = "text"
+old = "Bethoron,"
+new = "Beth-horon,"
+page = 296
+
+[[corrections]]
+passage = "1-kings/14/3"
+field = "text"
+old = "brother of"
+new = "brother to"
+page = 296
+
+[[corrections]]
+passage = "1-kings/14/5"
+field = "text"
+old = "toward"
+new = "towards"
+page = 296
+
+[[corrections]]
+passage = "1-kings/14/10/note"
+field = "text"
+old = "make a"
+new = "make"
+page = 297
+
+[[corrections]]
+passage = "1-kings/14/15"
+field = "text"
+old = "in the fields:"
+new = "through the fields: yea"
+page = 297
+
+[[corrections]]
+passage = "1-kings/14/31"
+field = "text"
+old = "Aialon."
+new = "Ailon."
+page = 297
+
+[[corrections]]
+passage = "1-kings/14/39"
+field = "text"
+old = "gainsayed"
+new = "gainsaid"
+page = 298
+
+[[corrections]]
+passage = "1-kings/15/3"
+field = "text"
+old = "anything"
+new = "any thing"
+page = 299
+
+[[corrections]]
+passage = "1-kings/16/16"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 301
+
+[[corrections]]
+passage = "1-kings/17/32"
+field = "text"
+old = "Saul,"
+new = "him,"
+page = 302
+
+[[corrections]]
+passage = "1-kings/17/41"
+field = "text"
+old = "armourbearer went before"
+new = "armourbearer before"
+page = 303
+
+[[corrections]]
+passage = "1-kings/17/56"
+field = "text"
+old = "this young"
+new = "this"
+page = 303
+
+[[corrections]]
+passage = "1-kings/19/16"
+field = "text"
+old = "goat skin at his"
+new = "goat’s skin at its"
+page = 305
+
+[[corrections]]
+passage = "1-kings/19/20/note"
+field = "text"
+old = "Samuel’s"
+new = "Saul’s"
+page = 305
+
+[[corrections]]
+passage = "1-kings/19/21"
+field = "text"
+old = "exceeding"
+new = "exceedingly"
+page = 305
+
+[[corrections]]
+passage = "1-kings/20/6"
+field = "text"
+old = "all of"
+new = "all"
+page = 306
+
+[[corrections]]
+passage = "1-kings/20/13"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 306
+
+[[corrections]]
+passage = "1-kings/20/19"
+field = "text"
+old = "must he"
+new = "must be"
+page = 307
+
+[[corrections]]
+passage = "1-kings/20/23"
+field = "text"
+old = "forever."
+new = "for ever."
+page = 307
+
+[[corrections]]
+passage = "1-kings/20/41"
+field = "text"
+old = "toward"
+new = "towards"
+page = 307
+
+[[corrections]]
+passage = "1-kings/21/4/note"
+field = "text"
+old = "was a"
+new = "was but a"
+page = 308
+
+[[corrections]]
+passage = "1-kings/21/9"
+field = "text"
+old = "here there"
+new = "here"
+page = 308
+
+[[corrections]]
+passage = "1-kings/21/15"
+field = "text"
+old = "mad men,"
+new = "madmen,"
+page = 308
+
+[[corrections]]
+passage = "1-kings/22/19"
+field = "text"
+old = "of the sword,"
+new = "of his sword,"
+page = 309
+
+[[corrections]]
+passage = "1-kings/23/18"
+field = "text"
+old = "they"
+new = "the"
+page = 310
+
+[[corrections]]
+passage = "1-kings/24/5"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 311
+
+[[corrections]]
+passage = "1-kings/24/19"
+field = "text"
+old = "shewed"
+new = "shewn"
+page = 311
+
+[[corrections]]
+passage = "1-kings/25/7"
+field = "text"
+old = "I have"
+new = "I"
+page = 312
+
+[[corrections]]
+passage = "1-kings/25/10"
+field = "text"
+old = "now"
+new = "now a"
+page = 312
+
+[[corrections]]
+passage = "1-kings/25/21"
+field = "text"
+old = "fellow"
+new = "man"
+page = 312
+
+[[corrections]]
+passage = "1-kings/25/25"
+field = "text"
+old = "pray thee,"
+new = "pray,"
+page = 313
+
+[[corrections]]
+passage = "1-kings/25/35"
+field = "text"
+old = "and honoured"
+new = "and have honoured"
+page = 313
+
+[[corrections]]
+passage = "1-kings/26/15"
+field = "text"
+old = "like unto"
+new = "like"
+page = 314
+
+[[corrections]]
+passage = "1-kings/27/8/note"
+field = "text"
+old = "does not say"
+new = "doth not say"
+page = 315
+
+[[corrections]]
+passage = "1-kings/28/4"
+field = "text"
+old = "encamped"
+new = "camped"
+page = 316
+
+[[corrections]]
+passage = "1-kings/28/7"
+field = "text"
+old = "enquire"
+new = "inquire"
+page = 316
+
+[[corrections]]
+passage = "1-kings/28/15"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 316
+
+[[corrections]]
+passage = "1-kings/28/22"
+field = "text"
+old = "I pray thee, hearken thou also to"
+new = "hear thou also"
+page = 316
+
+[[corrections]]
+passage = "1-kings/28/22"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 316
+
+[[corrections]]
+passage = "1-kings/29/1"
+field = "text"
+old = "encamped"
+new = "camped"
+page = 317
+
+[[corrections]]
+passage = "1-kings/29/8"
+field = "text"
+old = "done, or"
+new = "done, and"
+page = 317
+
+[[corrections]]
+passage = "1-kings/30/16"
+field = "text"
+old = "spread abroad"
+new = "spread"
+page = 318
+
+[[corrections]]
+passage = "2-kings/5/3"
+field = "text"
+old = "king of"
+new = "king to"
+page = 324
+
+[[corrections]]
+passage = "2-kings/5/22"
+field = "text"
+old = "into"
+new = "in"
+page = 325
+
+[[corrections]]
+passage = "2-kings/6/19"
+field = "text"
+old = "his own"
+new = "his"
+page = 326
+
+[[corrections]]
+passage = "2-kings/7/21"
+field = "text"
+old = "has"
+new = "hast"
+page = 327
+
+[[corrections]]
+passage = "2-kings/9/12"
+field = "text"
+old = "that"
+new = "the"
+page = 328
+
+[[corrections]]
+passage = "2-kings/10/summary"
+field = "text"
+old = "the their"
+new = "their"
+page = 328
+
+[[corrections]]
+passage = "2-kings/14/15"
+field = "text"
+old = "maybe"
+new = "may be"
+page = 334
+
+[[corrections]]
+passage = "2-kings/20/summary"
+field = "text"
+old = "with all"
+new = "with"
+page = 343
+
+[[corrections]]
+passage = "2-kings/20/3"
+field = "text"
+old = "inward"
+new = "in ward"
+page = 343
+
+[[corrections]]
+passage = "2-kings/22/28"
+field = "text"
+old = "shalt"
+new = "wilt"
+page = 346
+
+[[corrections]]
+passage = "3-kings/1/4"
+field = "text"
+old = "exceedingly"
+new = "exceeding"
+page = 349
+
+[[corrections]]
+passage = "3-kings/1/21"
+field = "text"
+old = "accounted"
+new = "counted"
+page = 350
+
+[[corrections]]
+passage = "3-kings/1/44"
+field = "text"
+old = "and the Phelethi,"
+new = "and Phelethi,"
+page = 351
+
+[[corrections]]
+passage = "3-kings/1/50"
+field = "text"
+old = "hold of"
+new = "hold on"
+page = 351
+
+[[corrections]]
+passage = "3-kings/2/3"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 351
+
+[[corrections]]
+passage = "3-kings/2/8"
+field = "text"
+old = "with the sword:"
+new = "with a sword:"
+page = 352
+
+[[corrections]]
+passage = "3-kings/2/9"
+field = "text"
+old = "the grave."
+new = "hell."
+page = 352
+
+[[corrections]]
+passage = "3-kings/2/13"
+field = "text"
+old = "It is peaceable."
+new = "Peaceable."
+page = 352
+
+[[corrections]]
+passage = "3-kings/2/28"
+field = "text"
+old = "took"
+new = "laid"
+page = 353
+
+[[corrections]]
+passage = "3-kings/2/36"
+field = "text"
+old = "where."
+new = "whither."
+page = 353
+
+[[corrections]]
+passage = "3-kings/2/42"
+field = "text"
+old = "where,"
+new = "whither,"
+page = 353
+
+[[corrections]]
+passage = "3-kings/3/6"
+field = "text"
+old = "shewed"
+new = "shewn"
+page = 354
+
+[[corrections]]
+passage = "3-kings/3/11"
+field = "text"
+old = "life nor"
+new = "life or"
+page = 354
+
+[[corrections]]
+passage = "3-kings/3/12"
+field = "text"
+old = "in so much"
+new = "insomuch"
+page = 354
+
+[[corrections]]
+passage = "3-kings/3/18"
+field = "text"
+old = "after"
+new = "after that"
+page = 354
+
+[[corrections]]
+passage = "3-kings/3/21"
+field = "text"
+old = "arose"
+new = "rose"
+page = 354
+
+[[corrections]]
+passage = "3-kings/4/7"
+field = "text"
+old = "house hold:"
+new = "household:"
+page = 355
+
+[[corrections]]
+passage = "3-kings/4/13"
+field = "text"
+old = "town"
+new = "towns"
+page = 355
+
+[[corrections]]
+passage = "3-kings/4/15"
+field = "text"
+old = "Nephthali:"
+new = "Nephtali:"
+page = 355
+
+[[corrections]]
+passage = "3-kings/5/9"
+field = "text"
+old = "floats, on"
+new = "floats, in"
+page = 356
+
+[[corrections]]
+passage = "3-kings/6/5"
+field = "text"
+old = "made chambers in the"
+new = "made"
+page = 357
+
+[[corrections]]
+passage = "3-kings/6/12"
+field = "text"
+old = "As for this"
+new = "This"
+page = 357
+
+[[corrections]]
+passage = "3-kings/6/12"
+field = "text"
+old = "art building,"
+new = "buildest,"
+page = 357
+
+[[corrections]]
+passage = "3-kings/6/13"
+field = "text"
+old = "and I"
+new = "and"
+page = 357
+
+[[corrections]]
+passage = "3-kings/6/20"
+field = "text"
+old = "covered it,"
+new = "covered,"
+page = 357
+
+[[corrections]]
+passage = "3-kings/7/12"
+field = "text"
+old = "great"
+new = "greater"
+page = 358
+
+[[corrections]]
+passage = "3-kings/7/12"
+field = "text"
+old = "which also was observed"
+new = "moreover also"
+page = 358
+
+[[corrections]]
+passage = "3-kings/7/14"
+field = "text"
+old = "Nephthali,"
+new = "Nephtali,"
+page = 359
+
+[[corrections]]
+passage = "3-kings/7/20"
+field = "text"
+old = "there were other chapiters on"
+new = "other chapiters in"
+page = 359
+
+[[corrections]]
+passage = "3-kings/7/26"
+field = "text"
+old = "hand breadth"
+new = "handbreadth"
+page = 359
+
+[[corrections]]
+passage = "3-kings/7/35"
+field = "text"
+old = "And on"
+new = "And in"
+page = 360
+
+[[corrections]]
+passage = "3-kings/7/40"
+field = "text"
+old = "cauldrons,"
+new = "caldrons,"
+page = 360
+
+[[corrections]]
+passage = "3-kings/7/45"
+field = "text"
+old = "cauldrons,"
+new = "caldrons,"
+page = 360
+
+[[corrections]]
+passage = "3-kings/7/47"
+field = "text"
+old = "for its"
+new = "for"
+page = 360
+
+[[corrections]]
+passage = "3-kings/8/23"
+field = "text"
+old = "on the"
+new = "on"
+page = 361
+
+[[corrections]]
+passage = "3-kings/8/29"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 361
+
+[[corrections]]
+passage = "3-kings/8/30"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 361
+
+[[corrections]]
+passage = "3-kings/8/48"
+field = "text"
+old = "they have"
+new = "they had"
+page = 362
+
+[[corrections]]
+passage = "3-kings/8/53"
+field = "text"
+old = "amongst"
+new = "among"
+page = 363
+
+[[corrections]]
+passage = "3-kings/8/63"
+field = "text"
+old = "and all"
+new = "and"
+page = 363
+
+[[corrections]]
+passage = "3-kings/8/64"
+field = "text"
+old = "the holocaust, and sacrifice, and the fat of the peace offerings:"
+new = "the holocaust, and sacrifice, and fat of the peace offerings:"
+page = 363
+
+[[corrections]]
+passage = "3-kings/8/64"
+field = "text"
+old = "and the"
+new = "and"
+page = 363
+
+[[corrections]]
+passage = "3-kings/9/22"
+field = "text"
+old = "warriors,"
+new = "men of war,"
+page = 364
+
+[[corrections]]
+passage = "3-kings/10/28"
+field = "text"
+old = "bought"
+new = "brought"
+page = 366
+
+[[corrections]]
+passage = "3-kings/10/28"
+field = "text"
+old = "and brought"
+new = "and bought"
+page = 366
+
+[[corrections]]
+passage = "3-kings/11/2"
+field = "text"
+old = "into"
+new = "in to"
+page = 366
+
+[[corrections]]
+passage = "3-kings/11/2"
+field = "text"
+old = "hearts"
+new = "heart"
+page = 366
+
+[[corrections]]
+passage = "3-kings/12/33"
+field = "text"
+old = "up on"
+new = "upon"
+page = 369
+
+[[corrections]]
+passage = "3-kings/13/13"
+field = "text"
+old = "it,"
+new = "him,"
+page = 370
+
+[[corrections]]
+passage = "3-kings/13/14"
+field = "text"
+old = "who"
+new = "that"
+page = 370
+
+[[corrections]]
+passage = "3-kings/13/16"
+field = "text"
+old = "bread, or"
+new = "bread, nor"
+page = 370
+
+[[corrections]]
+passage = "3-kings/14/3"
+field = "text"
+old = "what will"
+new = "what shall"
+page = 371
+
+[[corrections]]
+passage = "3-kings/14/7"
+field = "text"
+old = "For as much"
+new = "Forasmuch"
+page = 371
+
+[[corrections]]
+passage = "3-kings/15/12"
+field = "text"
+old = "and removed"
+new = "and he removed"
+page = 372
+
+[[corrections]]
+passage = "3-kings/15/20"
+field = "text"
+old = "Nephthali."
+new = "Nephtali."
+page = 373
+
+[[corrections]]
+passage = "3-kings/16/2"
+field = "text"
+old = "For as much"
+new = "Forasmuch"
+page = 373
+
+[[corrections]]
+passage = "3-kings/17/summary"
+field = "text"
+old = "window’s"
+new = "widow’s"
+page = 375
+
+[[corrections]]
+passage = "3-kings/17/12"
+field = "text"
+old = "cruise:"
+new = "cruse:"
+page = 375
+
+[[corrections]]
+passage = "3-kings/17/14"
+field = "text"
+old = "cruise"
+new = "cruse"
+page = 375
+
+[[corrections]]
+passage = "3-kings/17/16"
+field = "text"
+old = "cruise"
+new = "cruse"
+page = 375
+
+[[corrections]]
+passage = "3-kings/18/26"
+field = "text"
+old = "until"
+new = "till"
+page = 377
+
+[[corrections]]
+passage = "3-kings/18/43"
+field = "text"
+old = "towards"
+new = "toward"
+page = 377
+
+[[corrections]]
+passage = "3-kings/19/11"
+field = "text"
+old = "pieces: but"
+new = "pieces:"
+page = 378
+
+[[corrections]]
+passage = "3-kings/19/11"
+field = "text"
+old = "earthquake: but"
+new = "earthquake:"
+page = 378
+
+[[corrections]]
+passage = "3-kings/19/12"
+field = "text"
+old = "fire: but"
+new = "fire:"
+page = 378
+
+[[corrections]]
+passage = "3-kings/20/13"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 379
+
+[[corrections]]
+passage = "3-kings/20/27"
+field = "text"
+old = "encamped"
+new = "camped"
+page = 380
+
+[[corrections]]
+passage = "3-kings/20/31"
+field = "text"
+old = "sackcloths"
+new = "sackcloth"
+page = 380
+
+[[corrections]]
+passage = "3-kings/20/32"
+field = "text"
+old = "sackcloths"
+new = "sackcloth"
+page = 380
+
+[[corrections]]
+passage = "3-kings/20/33"
+field = "text"
+old = "good luck:"
+new = "a sign:"
+page = 380
+
+[[corrections]]
+passage = "3-kings/20/40"
+field = "text"
+old = "in the"
+new = "in a"
+page = 381
+
+[[corrections]]
+passage = "3-kings/21/16"
+field = "text"
+old = "into"
+new = "to"
+page = 382
+
+[[corrections]]
+passage = "3-kings/22/5"
+field = "text"
+old = "horsemen are"
+new = "horsemen"
+page = 382
+
+[[corrections]]
+passage = "3-kings/22/8"
+field = "text"
+old = "prophecy"
+new = "prophesy"
+page = 382
+
+[[corrections]]
+passage = "3-kings/22/10"
+field = "text"
+old = "And the king of Israel"
+new = "Then the king of Israel"
+page = 383
+
+[[corrections]]
+passage = "3-kings/22/26"
+field = "text"
+old = "Amon,"
+new = "Ammon,"
+page = 383
+
+[[corrections]]
+passage = "3-kings/22/30"
+field = "text"
+old = "Take thy"
+new = "Take"
+page = 383
+
+[[corrections]]
+passage = "3-kings/22/44"
+field = "text"
+old = "sacrifice,"
+new = "sacrifices,"
+page = 384
+
+[[corrections]]
+passage = "4-kings/1/9"
+field = "text"
+old = "hill, he"
+new = "hill,"
+page = 385
+
+[[corrections]]
+passage = "4-kings/1/11"
+field = "text"
+old = "he again"
+new = "again he"
+page = 385
+
+[[corrections]]
+passage = "4-kings/2/9/note"
+field = "text"
+old = "the"
+new = "thy"
+page = 386
+
+[[corrections]]
+passage = "4-kings/2/13"
+field = "text"
+old = "on"
+new = "upon"
+page = 386
+
+[[corrections]]
+passage = "4-kings/3/7"
+field = "text"
+old = "people are"
+new = "people"
+page = 387
+
+[[corrections]]
+passage = "4-kings/4/2"
+field = "text"
+old = "me do"
+new = "me to do"
+page = 388
+
+[[corrections]]
+passage = "4-kings/4/11"
+field = "text"
+old = "into"
+new = "in to"
+page = 388
+
+[[corrections]]
+passage = "4-kings/4/16"
+field = "text"
+old = "be in company,"
+new = "accompany,"
+page = 389
+
+[[corrections]]
+passage = "4-kings/4/20"
+field = "text"
+old = "sat"
+new = "set"
+page = 389
+
+[[corrections]]
+passage = "4-kings/4/34"
+field = "text"
+old = "and put"
+new = "and he put"
+page = 389
+
+[[corrections]]
+passage = "4-kings/5/6"
+field = "text"
+old = "mayst"
+new = "mayest"
+page = 390
+
+[[corrections]]
+passage = "4-kings/5/18"
+field = "text"
+old = "worship there,"
+new = "worship,"
+page = 391
+
+[[corrections]]
+passage = "4-kings/5/18"
+field = "text"
+old = "leaneth on"
+new = "leaneth upon"
+page = 391
+
+[[corrections]]
+passage = "4-kings/5/19"
+field = "text"
+old = "spring time"
+new = "springtime"
+page = 391
+
+[[corrections]]
+passage = "4-kings/5/26"
+field = "text"
+old = "men-servants, and maid-servants."
+new = "menservants, and maidservants."
+page = 391
+
+[[corrections]]
+passage = "4-kings/6/summary"
+field = "text"
+old = "where there"
+new = "where their"
+page = 391
+
+[[corrections]]
+passage = "4-kings/6/5"
+field = "text"
+old = "ax"
+new = "axe"
+page = 392
+
+[[corrections]]
+passage = "4-kings/6/8"
+field = "text"
+old = "an ambush."
+new = "ambushes."
+page = 392
+
+[[corrections]]
+passage = "4-kings/6/25"
+field = "text"
+old = "pigeons’"
+new = "pigeon’s"
+page = 392
+
+[[corrections]]
+passage = "4-kings/6/28"
+field = "text"
+old = "today,"
+new = "to day,"
+page = 393
+
+[[corrections]]
+passage = "4-kings/7/1"
+field = "text"
+old = "Tomorrow"
+new = "To morrow"
+page = 393
+
+[[corrections]]
+passage = "4-kings/7/11"
+field = "text"
+old = "within in"
+new = "within"
+page = 393
+
+[[corrections]]
+passage = "4-kings/7/18"
+field = "text"
+old = "tomorrow,"
+new = "to morrow,"
+page = 394
+
+[[corrections]]
+passage = "4-kings/7/19"
+field = "text"
+old = "see it"
+new = "see"
+page = 394
+
+[[corrections]]
+passage = "4-kings/8/10"
+field = "text"
+old = "shewed"
+new = "shewn"
+page = 394
+
+[[corrections]]
+passage = "4-kings/8/13"
+field = "text"
+old = "shewed"
+new = "shewn"
+page = 395
+
+[[corrections]]
+passage = "4-kings/8/14"
+field = "text"
+old = "What said"
+new = "What saith"
+page = 395
+
+[[corrections]]
+passage = "4-kings/8/16/note"
+field = "text"
+old = "his own"
+new = "his"
+page = 395
+
+[[corrections]]
+passage = "4-kings/8/25"
+field = "text"
+old = "Joram, the"
+new = "Joram,"
+page = 395
+
+[[corrections]]
+passage = "4-kings/9/summary"
+field = "text"
+old = "Juda. Jezebel"
+new = "Juda. Jezabel"
+page = 395
+
+[[corrections]]
+passage = "4-kings/9/summary"
+field = "text"
+old = "Jezebel"
+new = "Jezabel"
+page = 395
+
+[[corrections]]
+passage = "4-kings/9/11"
+field = "text"
+old = "madman"
+new = "mad man"
+page = 396
+
+[[corrections]]
+passage = "4-kings/9/17"
+field = "text"
+old = "watchman"
+new = "watchmen"
+page = 396
+
+[[corrections]]
+passage = "4-kings/10/5"
+field = "text"
+old = "they that were over the king’s"
+new = "the overseers of the"
+page = 397
+
+[[corrections]]
+passage = "4-kings/10/5"
+field = "text"
+old = "bringers up of the children,"
+new = "tutors,"
+page = 397
+
+[[corrections]]
+passage = "4-kings/10/5"
+field = "text"
+old = "we will not make us any"
+new = "neither will we make us a"
+page = 397
+
+[[corrections]]
+passage = "4-kings/10/6"
+field = "text"
+old = "tomorrow at"
+new = "to morrow"
+page = 397
+
+[[corrections]]
+passage = "4-kings/10/16"
+field = "text"
+old = "And"
+new = "And he"
+page = 398
+
+[[corrections]]
+passage = "4-kings/11/4"
+field = "text"
+old = "and soldiers,"
+new = "and the soldiers,"
+page = 399
+
+[[corrections]]
+passage = "4-kings/11/9"
+field = "text"
+old = "out in"
+new = "out on"
+page = 399
+
+[[corrections]]
+passage = "4-kings/13/6"
+field = "text"
+old = "sins of the house"
+new = "sins"
+page = 403
+
+[[corrections]]
+passage = "4-kings/13/7"
+field = "text"
+old = "threshing"
+new = "thrashing"
+page = 401
+
+[[corrections]]
+passage = "4-kings/14/summary"
+field = "text"
+old = "Jereboam"
+new = "Jeroboam"
+page = 402
+
+[[corrections]]
+passage = "4-kings/14/6"
+field = "text"
+old = "sin."
+new = "sins."
+page = 402
+
+[[corrections]]
+passage = "4-kings/14/10"
+field = "text"
+old = "this"
+new = "the"
+page = 402
+
+[[corrections]]
+passage = "4-kings/14/12"
+field = "text"
+old = "worse"
+new = "worst"
+page = 402
+
+[[corrections]]
+passage = "4-kings/14/24"
+field = "text"
+old = "is"
+new = "was"
+page = 403
+
+[[corrections]]
+passage = "4-kings/14/26"
+field = "text"
+old = "exceedingly"
+new = "exceeding"
+page = 403
+
+[[corrections]]
+passage = "4-kings/15/29"
+field = "text"
+old = "Nephthali:"
+new = "Nephtali:"
+page = 404
+
+[[corrections]]
+passage = "4-kings/16/13"
+field = "text"
+old = "And he"
+new = "And"
+page = 405
+
+[[corrections]]
+passage = "4-kings/16/14"
+field = "text"
+old = "towards"
+new = "toward"
+page = 405
+
+[[corrections]]
+passage = "4-kings/17/34"
+field = "text"
+old = "follow"
+new = "followed"
+page = 407
+
+[[corrections]]
+passage = "4-kings/17/40"
+field = "text"
+old = "hearken to them,"
+new = "hearken,"
+page = 407
+
+[[corrections]]
+passage = "4-kings/18/28"
+field = "text"
+old = "word"
+new = "words"
+page = 409
+
+[[corrections]]
+passage = "4-kings/19/summary"
+field = "text"
+old = "Nineve,"
+new = "Ninive,"
+page = 409
+
+[[corrections]]
+passage = "4-kings/19/9"
+field = "text"
+old = "Tharaca,"
+new = "Theraca,"
+page = 409
+
+[[corrections]]
+passage = "4-kings/19/13"
+field = "text"
+old = "Sepharvaim, and"
+new = "Sepharvaim,"
+page = 410
+
+[[corrections]]
+passage = "4-kings/19/15"
+field = "text"
+old = "sittest"
+new = "sitteth"
+page = 410
+
+[[corrections]]
+passage = "4-kings/19/18"
+field = "text"
+old = "work"
+new = "works"
+page = 410
+
+[[corrections]]
+passage = "4-kings/19/25"
+field = "text"
+old = "ruins:"
+new = "ruin:"
+page = 410
+
+[[corrections]]
+passage = "4-kings/20/8"
+field = "text"
+old = "I will"
+new = "I shall"
+page = 411
+
+[[corrections]]
+passage = "4-kings/20/11"
+field = "text"
+old = "down on"
+new = "down in"
+page = 411
+
+[[corrections]]
+passage = "4-kings/20/13"
+field = "text"
+old = "he shewed"
+new = "he showed"
+page = 411
+
+[[corrections]]
+passage = "4-kings/20/15"
+field = "text"
+old = "shewed"
+new = "shewn"
+page = 411
+
+[[corrections]]
+passage = "4-kings/21/6"
+field = "text"
+old = "divinations,"
+new = "divination,"
+page = 412
+
+[[corrections]]
+passage = "4-kings/21/13"
+field = "text"
+old = "as writings"
+new = "as"
+page = 412
+
+[[corrections]]
+passage = "4-kings/22/18"
+field = "text"
+old = "for as much"
+new = "Forasmuch"
+page = 414
+
+[[corrections]]
+passage = "4-kings/23/3"
+field = "text"
+old = "and he"
+new = "and"
+page = 414
+
+[[corrections]]
+passage = "4-kings/23/25"
+field = "text"
+old = "like unto him."
+new = "like him."
+page = 415
+
+[[corrections]]
+passage = "4-kings/25/8"
+field = "text"
+old = "the same"
+new = "that"
+page = 417
+
+[[corrections]]
+passage = "4-kings/25/19"
+field = "text"
+old = "them who"
+new = "them that"
+page = 417
+
+[[corrections]]
+passage = "1-paralipomenon/1/46"
+field = "text"
+old = "Moab:"
+new = "Moab: and"
+page = 419
+
+[[corrections]]
+passage = "1-paralipomenon/4/summary"
+field = "text"
+old = "and Simeon,"
+new = "and of Simeon,"
+page = 422
+
+[[corrections]]
+passage = "1-paralipomenon/7/11"
+field = "text"
+old = "fifty"
+new = "fit"
+page = 427
+
+[[corrections]]
+passage = "1-paralipomenon/9/22"
+field = "text"
+old = "twelve: the"
+new = "twelve: and"
+page = 429
+
+[[corrections]]
+passage = "1-paralipomenon/12/4"
+field = "text"
+old = "Jozabad"
+new = "Jezabad"
+page = 432
+
+[[corrections]]
+passage = "1-paralipomenon/16/35"
+field = "text"
+old = "savior:"
+new = "saviour:"
+page = 436
+
+[[corrections]]
+passage = "1-paralipomenon/17/20"
+field = "text"
+old = "and here"
+new = "and there"
+page = 437
+
+[[corrections]]
+passage = "1-paralipomenon/27/27"
+field = "text"
+old = "vine yards,"
+new = "vineyards,"
+page = 446
+
+[[corrections]]
+passage = "1-paralipomenon/28/2"
+field = "text"
+old = "and prepared"
+new = "and I prepared"
+page = 447
+
+[[corrections]]
+passage = "2-paralipomenon/2/summary"
+field = "text"
+old = "embassy"
+new = "embassage"
+page = 450
+
+[[corrections]]
+passage = "2-paralipomenon/5/1"
+field = "text"
+old = "all those things"
+new = "all the things"
+page = 452
+
+[[corrections]]
+passage = "2-paralipomenon/6/23"
+field = "text"
+old = "so"
+new = "so as"
+page = 454
+
+[[corrections]]
+passage = "2-paralipomenon/6/26"
+field = "text"
+old = "the sin"
+new = "the sins"
+page = 454
+
+[[corrections]]
+passage = "2-paralipomenon/6/26"
+field = "text"
+old = "where"
+new = "when"
+page = 454
+
+[[corrections]]
+passage = "2-paralipomenon/9/8"
+field = "text"
+old = "forever:"
+new = "for ever:"
+page = 457
+
+[[corrections]]
+passage = "2-paralipomenon/18/5"
+field = "text"
+old = "deliver"
+new = "deliver it"
+page = 464
+
+[[corrections]]
+passage = "2-paralipomenon/21/12"
+field = "text"
+old = "Eliseus"
+new = "Elias"
+page = 468
+
+[[corrections]]
+passage = "2-paralipomenon/25/summary"
+field = "text"
+old = "his"
+new = "his own"
+page = 472
+
+[[corrections]]
+passage = "2-paralipomenon/30/8"
+field = "text"
+old = "forever:"
+new = "for ever:"
+page = 478
+
+[[corrections]]
+passage = "2-paralipomenon/33/22"
+field = "text"
+old = "done:"
+new = "done: and"
+page = 482
+
+[[corrections]]
+passage = "2-paralipomenon/33/23"
+field = "text"
+old = "sin."
+new = "sins."
+page = 482
+
+[[corrections]]
+passage = "2-paralipomenon/35/17"
+field = "text"
+old = "unleavened"
+new = "unleavened bread"
+page = 485
+
+[[corrections]]
+passage = "2-paralipomenon/36/18"
+field = "text"
+old = "of Lord,"
+new = "of the Lord,"
+page = 486
+
+[[corrections]]
+passage = "2-paralipomenon/36/19"
+field = "text"
+old = "what soever"
+new = "whatsoever"
+page = 486
+
+[[corrections]]
+passage = "1-esdras/4/7"
+field = "text"
+old = "Syrian,"
+new = "Syriac,"
+page = 490
+
+[[corrections]]
+passage = "1-esdras/8/34"
+field = "text"
+old = "everything:"
+new = "every thing:"
+page = 495
+
+[[corrections]]
+passage = "2-esdras/10/31"
+field = "text"
+old = "buy them on"
+new = "buy them of them on"
+page = 509
+
+[[corrections]]
+passage = "2-esdras/12/31"
+field = "text"
+old = "dung"
+new = "dunghill"
+page = 511
+
+[[corrections]]
+passage = "tobias/6/8/note"
+field = "text"
+old = "give"
+new = "give to"
+page = 518
+
+[[corrections]]
+passage = "tobias/7/18"
+field = "text"
+old = "her to"
+new = "her"
+page = 519
+
+[[corrections]]
+passage = "tobias/13/11/note"
+field = "text"
+old = "rebuilding of"
+new = "rebuilding"
+page = 523
+
+[[corrections]]
+passage = "tobias/14/2"
+field = "text"
+old = "honorably"
+new = "honourably"
+page = 523
+
+[[corrections]]
+passage = "judith/4/12"
+field = "text"
+old = "Lord"
+new = "Lord who"
+page = 526
+
+[[corrections]]
+passage = "judith/4/13"
+field = "text"
+old = "So"
+new = "So shall"
+page = 526
+
+[[corrections]]
+passage = "judith/5/14"
+field = "text"
+old = "After"
+new = "And after"
+page = 527
+
+[[corrections]]
+passage = "judith/9/2"
+field = "text"
+old = "Lord"
+new = "O Lord"
+page = 531
+
+[[corrections]]
+passage = "judith/9/3"
+field = "text"
+old = "to the"
+new = "to thy"
+page = 531
+
+[[corrections]]
+passage = "judith/13/28"
+field = "text"
+old = "them"
+new = "thee"
+page = 536
+
+[[corrections]]
+passage = "esther/11/summary"
+field = "text"
+old = "into"
+new = "in"
+page = 547
+
+[[corrections]]
+passage = "esther/13/2"
+field = "text"
+old = "and that"
+new = "and lenity, that"
+page = 548
+
+[[corrections]]
+passage = "esther/13/12"
+field = "text"
+old = "and or"
+new = "and contempt or"
+page = 548
+
+[[corrections]]
+passage = "esther/15/9"
+field = "text"
+old = "all"
+new = "all the"
+page = 550
+
+[[corrections]]
+passage = "job/1/3"
+field = "text"
+old = "exceedingly"
+new = "exceeding"
+page = 551
+
+[[corrections]]
+passage = "job/1/10"
+field = "text"
+old = "thou not"
+new = "not thou"
+page = 552
+
+[[corrections]]
+passage = "job/1/11"
+field = "text"
+old = "bless"
+new = "blesseth"
+page = 552
+
+[[corrections]]
+passage = "job/1/18"
+field = "text"
+old = "eldest"
+new = "elder"
+page = 552
+
+[[corrections]]
+passage = "job/2/1"
+field = "text"
+old = "amongst"
+new = "among"
+page = 552
+
+[[corrections]]
+passage = "job/2/12"
+field = "text"
+old = "toward"
+new = "towards"
+page = 553
+
+[[corrections]]
+passage = "job/6/24"
+field = "text"
+old = "of"
+new = "in"
+page = 555
+
+[[corrections]]
+passage = "job/7/4"
+field = "text"
+old = "rise?"
+new = "arise?"
+page = 556
+
+[[corrections]]
+passage = "job/7/7"
+field = "text"
+old = "eye"
+new = "eyes"
+page = 556
+
+[[corrections]]
+passage = "job/7/11"
+field = "text"
+old = "month,"
+new = "mouth,"
+page = 556
+
+[[corrections]]
+passage = "job/7/20"
+field = "text"
+old = "am I"
+new = "I am"
+page = 556
+
+[[corrections]]
+passage = "job/8/7"
+field = "text"
+old = "In so much,"
+new = "Insomuch,"
+page = 556
+
+[[corrections]]
+passage = "job/8/11"
+field = "text"
+old = "or"
+new = "or a"
+page = 557
+
+[[corrections]]
+passage = "job/8/20"
+field = "text"
+old = "evil doer:"
+new = "evildoer:"
+page = 557
+
+[[corrections]]
+passage = "job/10/9"
+field = "text"
+old = "dust."
+new = "dust again."
+page = 558
+
+[[corrections]]
+passage = "job/25/1"
+field = "text"
+old = "and I"
+new = "and"
+page = 568
+
+[[corrections]]
+passage = "job/31/8"
+field = "text"
+old = "reap:"
+new = "eat:"
+page = 572
+
+[[corrections]]
+passage = "job/31/23"
+field = "text"
+old = "unable"
+new = "not able"
+page = 572
+
+[[corrections]]
+passage = "job/31/34"
+field = "text"
+old = "and have"
+new = "and I have"
+page = 574
+
+[[corrections]]
+passage = "job/31/35"
+field = "text"
+old = "hearing,"
+new = "hearer,"
+page = 572
+
+[[corrections]]
+passage = "job/32/summary"
+field = "text"
+old = "angry"
+new = "angry both"
+page = 572
+
+[[corrections]]
+passage = "job/40/14/note"
+field = "text"
+old = "defence: others, the power that God hath given to the animal for his defence: others"
+new = "defence: others"
+page = 579
+
+[[corrections]]
+passage = "psalms/3/2"
+field = "text"
+old = "multipied"
+new = "multiplied"
+page = 582
+
+[[corrections]]
+passage = "psalms/4/9"
+field = "text"
+old = "self same"
+new = "selfsame"
+page = 582
+
+[[corrections]]
+passage = "psalms/5/summary"
+field = "text"
+old = "auribul."
+new = "auribus."
+page = 582
+
+[[corrections]]
+passage = "psalms/5/5"
+field = "text"
+old = "and I"
+new = "and"
+page = 582
+
+[[corrections]]
+passage = "psalms/8/10"
+field = "text"
+old = "the whole"
+new = "all the"
+page = 584
+
+[[corrections]]
+passage = "psalms/9/30"
+field = "text"
+old = "so"
+new = "to"
+page = 585
+
+[[corrections]]
+passage = "psalms/10/1"
+field = "text"
+old = "psalm to"
+new = "psalm for"
+page = 586
+
+[[corrections]]
+passage = "psalms/14/1"
+field = "text"
+old = "for"
+new = "of"
+page = 586
+
+[[corrections]]
+passage = "psalms/15/4"
+field = "text"
+old = "bloodofferings:"
+new = "blood offerings:"
+page = 587
+
+[[corrections]]
+passage = "psalms/17/1"
+field = "text"
+old = "from the hand of all"
+new = "from the hands of all"
+page = 587
+
+[[corrections]]
+passage = "psalms/17/48"
+field = "text"
+old = "my enraged"
+new = "my"
+page = 589
+
+[[corrections]]
+passage = "psalms/18/6"
+field = "text"
+old = "bridechamber,"
+new = "bride chamber,"
+page = 589
+
+[[corrections]]
+passage = "psalms/19/4"
+field = "text"
+old = "burntoffering"
+new = "burnt offering"
+page = 589
+
+[[corrections]]
+passage = "psalms/31/5"
+field = "text"
+old = "my self"
+new = "myself"
+page = 595
+
+[[corrections]]
+passage = "psalms/37/22"
+field = "text"
+old = "For sake"
+new = "Forsake"
+page = 599
+
+[[corrections]]
+passage = "psalms/41/7"
+field = "text"
+old = "my self:"
+new = "myself:"
+page = 601
+
+[[corrections]]
+passage = "psalms/44/7"
+field = "text"
+old = "forever"
+new = "for ever"
+page = 603
+
+[[corrections]]
+passage = "psalms/47/13"
+field = "text"
+old = "lye"
+new = "ye"
+page = 604
+
+[[corrections]]
+passage = "psalms/54/13"
+field = "text"
+old = "my self"
+new = "myself"
+page = 607
+
+[[corrections]]
+passage = "psalms/55/1"
+field = "text"
+old = "form"
+new = "from"
+page = 608
+
+[[corrections]]
+passage = "psalms/57/2"
+field = "text"
+old = "deed ye"
+new = "deed you"
+page = 609
+
+[[corrections]]
+passage = "psalms/62/1"
+field = "text"
+old = "while"
+new = "when"
+page = 610
+
+[[corrections]]
+passage = "psalms/62/2"
+field = "text"
+old = "O God,"
+new = "God,"
+page = 610
+
+[[corrections]]
+passage = "psalms/62/4"
+field = "text"
+old = "will"
+new = "shall"
+page = 611
+
+[[corrections]]
+passage = "psalms/68/16"
+field = "text"
+old = "deep water"
+new = "deep"
+page = 615
+
+[[corrections]]
+passage = "psalms/70/6"
+field = "text"
+old = "I shall"
+new = "shall I"
+page = 616
+
+[[corrections]]
+passage = "psalms/77/26"
+field = "text"
+old = "south-west"
+new = "southwest"
+page = 621
+
+[[corrections]]
+passage = "psalms/82/7"
+field = "text"
+old = "Ishmahelites:"
+new = "Ismahelites:"
+page = 624
+
+[[corrections]]
+passage = "psalms/87/6"
+field = "text"
+old = "cut"
+new = "cast"
+page = 626
+
+[[corrections]]
+passage = "psalms/88/39"
+field = "text"
+old = "my"
+new = "thy"
+page = 628
+
+[[corrections]]
+passage = "psalms/92/2"
+field = "text"
+old = "My"
+new = "Thy"
+page = 630
+
+[[corrections]]
+passage = "psalms/97/7"
+field = "text"
+old = "fullness"
+new = "fulness"
+page = 632
+
+[[corrections]]
+passage = "psalms/100/3"
+field = "text"
+old = "will"
+new = "did"
+page = 633
+
+[[corrections]]
+passage = "psalms/104/27"
+field = "text"
+old = "shew them"
+new = "shew his"
+page = 636
+
+[[corrections]]
+passage = "psalms/118/158"
+field = "text"
+old = "and"
+new = "and I"
+page = 647
+
+[[corrections]]
+passage = "psalms/118/165"
+field = "text"
+old = "stumbling block."
+new = "stumblingblock."
+page = 647
+
+[[corrections]]
+passage = "psalms/123/summary"
+field = "text"
+old = "Domini."
+new = "Dominus."
+page = 648
+
+[[corrections]]
+passage = "psalms/128/7"
+field = "text"
+old = "Who with"
+new = "Wherewith"
+page = 650
+
+[[corrections]]
+passage = "psalms/130/summary"
+field = "text"
+old = "none"
+new = "non"
+page = 650
+
+[[corrections]]
+passage = "psalms/138/12"
+field = "text"
+old = "light all"
+new = "light as"
+page = 653
+
+[[corrections]]
+passage = "psalms/140/5"
+field = "text"
+old = "prayer"
+new = "prayer also"
+page = 654
+
+[[corrections]]
+passage = "psalms/144/21"
+field = "text"
+old = "forever;"
+new = "for ever;"
+page = 656
+
+[[corrections]]
+passage = "psalms/150/3"
+field = "text"
+old = "with the"
+new = "with"
+page = 658
+
+[[corrections]]
+passage = "proverbs/2/7"
+field = "text"
+old = "wilt"
+new = "will"
+page = 659
+
+[[corrections]]
+passage = "proverbs/2/14"
+field = "text"
+old = "in the"
+new = "in"
+page = 659
+
+[[corrections]]
+passage = "proverbs/2/16"
+field = "text"
+old = "woman,"
+new = "women,"
+page = 659
+
+[[corrections]]
+passage = "proverbs/3/14"
+field = "text"
+old = "chief"
+new = "chiefest"
+page = 660
+
+[[corrections]]
+passage = "proverbs/3/15"
+field = "text"
+old = "compared to"
+new = "compared with"
+page = 660
+
+[[corrections]]
+passage = "proverbs/6/9"
+field = "text"
+old = "arise"
+new = "rise"
+page = 662
+
+[[corrections]]
+passage = "proverbs/7/6"
+field = "text"
+old = "looked"
+new = "look"
+page = 662
+
+[[corrections]]
+passage = "proverbs/8/5"
+field = "text"
+old = "subtlety,"
+new = "subtilty,"
+page = 663
+
+[[corrections]]
+passage = "proverbs/10/5"
+field = "text"
+old = "gathereth"
+new = "gathered"
+page = 664
+
+[[corrections]]
+passage = "proverbs/11/15"
+field = "text"
+old = "of"
+new = "of the"
+page = 666
+
+[[corrections]]
+passage = "proverbs/11/25"
+field = "text"
+old = "soul that"
+new = "soul which"
+page = 666
+
+[[corrections]]
+passage = "proverbs/12/3"
+field = "text"
+old = "Man"
+new = "Men"
+page = 666
+
+[[corrections]]
+passage = "proverbs/12/4"
+field = "text"
+old = "as"
+new = "a"
+page = 666
+
+[[corrections]]
+passage = "proverbs/12/21"
+field = "text"
+old = "man,"
+new = "man, it"
+page = 667
+
+[[corrections]]
+passage = "proverbs/12/28"
+field = "text"
+old = "bye-way"
+new = "by-way"
+page = 667
+
+[[corrections]]
+passage = "proverbs/14/13"
+field = "text"
+old = "ends"
+new = "end"
+page = 668
+
+[[corrections]]
+passage = "proverbs/14/28"
+field = "text"
+old = "of the people"
+new = "of people"
+page = 668
+
+[[corrections]]
+passage = "proverbs/17/14"
+field = "text"
+old = "water: and"
+new = "water:"
+page = 671
+
+[[corrections]]
+passage = "proverbs/18/4"
+field = "text"
+old = "wisdom is"
+new = "wisdom as"
+page = 671
+
+[[corrections]]
+passage = "proverbs/19/23"
+field = "text"
+old = "in the"
+new = "in"
+page = 672
+
+[[corrections]]
+passage = "proverbs/20/14"
+field = "text"
+old = "naught, it is naught,"
+new = "nought, it is nought,"
+page = 673
+
+[[corrections]]
+passage = "proverbs/20/24"
+field = "text"
+old = "men"
+new = "man"
+page = 673
+
+[[corrections]]
+passage = "proverbs/24/9"
+field = "text"
+old = "detractor"
+new = "detracter"
+page = 676
+
+[[corrections]]
+passage = "proverbs/24/21"
+field = "text"
+old = "detractors."
+new = "detracters."
+page = 676
+
+[[corrections]]
+passage = "proverbs/25/19"
+field = "text"
+old = "trust in"
+new = "trust to"
+page = 677
+
+[[corrections]]
+passage = "proverbs/25/25"
+field = "text"
+old = "are"
+new = "is"
+page = 677
+
+[[corrections]]
+passage = "proverbs/27/16"
+field = "text"
+old = "call"
+new = "call in"
+page = 679
+
+[[corrections]]
+passage = "proverbs/29/27"
+field = "text"
+old = "abhor a"
+new = "abhor the"
+page = 681
+
+[[corrections]]
+passage = "proverbs/30/20"
+field = "text"
+old = "also is"
+new = "is also"
+page = 681
+
+[[corrections]]
+passage = "proverbs/31/27"
+field = "text"
+old = "on"
+new = "to"
+page = 682
+
+[[corrections]]
+passage = "ecclesiastes/2/16"
+field = "text"
+old = "forever,"
+new = "for ever,"
+page = 684
+
+[[corrections]]
+passage = "ecclesiastes/2/19"
+field = "text"
+old = "anything"
+new = "any thing"
+page = 684
+
+[[corrections]]
+passage = "ecclesiastes/2/20"
+field = "text"
+old = "anymore"
+new = "any more"
+page = 684
+
+[[corrections]]
+passage = "ecclesiastes/6/10"
+field = "text"
+old = "is a man,"
+new = "is man,"
+page = 687
+
+[[corrections]]
+passage = "ecclesiastes/9/summary"
+field = "text"
+old = "certainty"
+new = "certainly"
+page = 689
+
+[[corrections]]
+passage = "canticle-of-canticles/1/1/note"
+field = "text"
+old = "thing"
+new = "thing howsoever"
+page = 691
+
+[[corrections]]
+passage = "canticle-of-canticles/6/9/note"
+field = "text"
+old = "the light"
+new = "the written law of Moses: bright as the sun, under the light"
+page = 695
+
+[[corrections]]
+passage = "wisdom/3/9"
+field = "text"
+old = "peace are"
+new = "peace is"
+page = 698
+
+[[corrections]]
+passage = "wisdom/4/17"
+field = "text"
+old = "and it"
+new = "and"
+page = 699
+
+[[corrections]]
+passage = "wisdom/5/3"
+field = "text"
+old = "sometime"
+new = "some time"
+page = 699
+
+[[corrections]]
+passage = "wisdom/5/12"
+field = "text"
+old = "quickly"
+new = "presently"
+page = 699
+
+[[corrections]]
+passage = "wisdom/7/14"
+field = "text"
+old = "gifts"
+new = "gift"
+page = 701
+
+[[corrections]]
+passage = "wisdom/7/25"
+field = "text"
+old = "emmanation"
+new = "emanation"
+page = 701
+
+[[corrections]]
+passage = "wisdom/8/2"
+field = "text"
+old = "take"
+new = "take her"
+page = 702
+
+[[corrections]]
+passage = "wisdom/8/12"
+field = "text"
+old = "mouth."
+new = "mouths."
+page = 702
+
+[[corrections]]
+passage = "wisdom/12/15"
+field = "text"
+old = "to the"
+new = "to thy"
+page = 705
+
+[[corrections]]
+passage = "wisdom/13/10"
+field = "text"
+old = "the hand"
+new = "the hands"
+page = 706
+
+[[corrections]]
+passage = "wisdom/13/17"
+field = "text"
+old = "enquiring"
+new = "inquiring"
+page = 707
+
+[[corrections]]
+passage = "wisdom/14/20"
+field = "text"
+old = "that"
+new = "that a"
+page = 707
+
+[[corrections]]
+passage = "wisdom/14/30"
+field = "text"
+old = "both these"
+new = "two"
+page = 708
+
+[[corrections]]
+passage = "wisdom/16/3"
+field = "text"
+old = "loath"
+new = "loathe"
+page = 709
+
+[[corrections]]
+passage = "wisdom/16/5"
+field = "text"
+old = "by"
+new = "with"
+page = 709
+
+[[corrections]]
+passage = "wisdom/16/18"
+field = "text"
+old = "burnt,"
+new = "burned,"
+page = 709
+
+[[corrections]]
+passage = "wisdom/16/19"
+field = "text"
+old = "burnt"
+new = "burned"
+page = 709
+
+[[corrections]]
+passage = "wisdom/16/22"
+field = "text"
+old = "that the fire,"
+new = "that fire,"
+page = 710
+
+[[corrections]]
+passage = "wisdom/17/3"
+field = "text"
+old = "forgetfullness,"
+new = "forgetfulness,"
+page = 710
+
+[[corrections]]
+passage = "wisdom/18/5"
+field = "text"
+old = "altogether"
+new = "all together"
+page = 711
+
+[[corrections]]
+passage = "wisdom/18/15"
+field = "text"
+old = "leaped"
+new = "leapt"
+page = 711
+
+[[corrections]]
+passage = "wisdom/18/21"
+field = "text"
+old = "pry"
+new = "pray"
+page = 712
+
+[[corrections]]
+passage = "wisdom/18/22"
+field = "text"
+old = "oath"
+new = "oaths"
+page = 712
+
+[[corrections]]
+passage = "wisdom/19/7"
+field = "text"
+old = "camps"
+new = "camp"
+page = 712
+
+[[corrections]]
+passage = "wisdom/19/7"
+field = "text"
+old = "hindrance,"
+new = "hinderance,"
+page = 712
+
+[[corrections]]
+passage = "wisdom/19/18"
+field = "text"
+old = "things that"
+new = "things"
+page = 713
+
+[[corrections]]
+passage = "ecclesiasticus/6/summary"
+field = "text"
+old = "the of the"
+new = "the"
+page = 717
+
+[[corrections]]
+passage = "ecclesiasticus/7/4"
+field = "text"
+old = "preeminence,"
+new = "pre-eminence,"
+page = 713
+
+[[corrections]]
+passage = "ecclesiasticus/14/25"
+field = "text"
+old = "high"
+new = "nigh"
+page = 725
+
+[[corrections]]
+passage = "ecclesiasticus/15/8"
+field = "text"
+old = "men shall be"
+new = "men shall not be"
+page = 726
+
+[[corrections]]
+passage = "ecclesiasticus/15/20"
+field = "text"
+old = "al"
+new = "all"
+page = 726
+
+[[corrections]]
+passage = "ecclesiasticus/18/4"
+field = "text"
+old = "show"
+new = "shew"
+page = 728
+
+[[corrections]]
+passage = "ecclesiasticus/19/summary"
+field = "text"
+old = "Admonition against"
+new = "Admonitions against"
+page = 729
+
+[[corrections]]
+passage = "ecclesiasticus/20/3"
+field = "text"
+old = "of the unwise."
+new = "unjust judgment."
+page = 730
+
+[[corrections]]
+passage = "ecclesiasticus/23/27"
+field = "text"
+old = "him from"
+new = "from him"
+page = 734
+
+[[corrections]]
+passage = "ecclesiasticus/24/47"
+field = "text"
+old = "laboured"
+new = "laboured for"
+page = 735
+
+[[corrections]]
+passage = "ecclesiasticus/27/20"
+field = "text"
+old = "so"
+new = "so also"
+page = 738
+
+[[corrections]]
+passage = "ecclesiasticus/28/15"
+field = "text"
+old = "tongue"
+new = "tongued"
+page = 738
+
+[[corrections]]
+passage = "ecclesiasticus/34/27"
+field = "text"
+old = "laborer"
+new = "labourer"
+page = 744
+
+[[corrections]]
+passage = "ecclesiasticus/36/13"
+field = "text"
+old = "there"
+new = "there is"
+page = 746
+
+[[corrections]]
+passage = "ecclesiasticus/37/13"
+field = "text"
+old = "laborer"
+new = "labourer"
+page = 746
+
+[[corrections]]
+passage = "ecclesiasticus/40/18"
+field = "text"
+old = "laborer"
+new = "labourer"
+page = 750
+
+[[corrections]]
+passage = "ecclesiasticus/42/11"
+field = "text"
+old = "anytime"
+new = "any time"
+page = 752
+
+[[corrections]]
+passage = "ecclesiasticus/43/11"
+field = "text"
+old = "fall"
+new = "fail"
+page = 753
+
+[[corrections]]
+passage = "ecclesiasticus/43/11"
+field = "text"
+old = "they stand"
+new = "they shall stand"
+page = 753
+
+[[corrections]]
+passage = "ecclesiasticus/48/28"
+field = "text"
+old = "showed"
+new = "shewed"
+page = 758
+
+[[corrections]]
+passage = "ecclesiasticus/50/8"
+field = "text"
+old = "in bright"
+new = "in the bright"
+page = 759
+
+[[corrections]]
+passage = "ecclesiasticus/51/22"
+field = "text"
+old = "and"
+new = "and I"
+page = 760
+
+[[corrections]]
+passage = "isaias/3/1"
+field = "text"
+old = "sovereign"
+new = "sovereign the"
+page = 763
+
+[[corrections]]
+passage = "isaias/3/23"
+field = "text"
+old = "lookingglasses,"
+new = "looking-glasses,"
+page = 764
+
+[[corrections]]
+passage = "isaias/5/summary"
+field = "text"
+old = "army of God"
+new = "army God"
+page = 764
+
+[[corrections]]
+passage = "isaias/5/25"
+field = "text"
+old = "after"
+new = "all"
+page = 765
+
+[[corrections]]
+passage = "isaias/7/9"
+field = "text"
+old = "Samaria is"
+new = "Samaria"
+page = 766
+
+[[corrections]]
+passage = "isaias/8/3"
+field = "text"
+old = "hast"
+new = "haste"
+page = 767
+
+[[corrections]]
+passage = "isaias/10/summary"
+field = "text"
+old = "Assyrian"
+new = "Assyrians"
+page = 769
+
+[[corrections]]
+passage = "isaias/12/3"
+field = "text"
+old = "Thou"
+new = "You"
+page = 771
+
+[[corrections]]
+passage = "isaias/18/2"
+field = "text"
+old = "underfoot,"
+new = "under foot,"
+page = 775
+
+[[corrections]]
+passage = "isaias/19/17"
+field = "text"
+old = "everyone"
+new = "every one"
+page = 776
+
+[[corrections]]
+passage = "isaias/23/13"
+field = "text"
+old = "Assyrians"
+new = "Assyrian"
+page = 778
+
+[[corrections]]
+passage = "isaias/23/16"
+field = "text"
+old = "city,"
+new = "city, thou"
+page = 779
+
+[[corrections]]
+passage = "isaias/24/7"
+field = "text"
+old = "merry-hearted"
+new = "merryhearted"
+page = 779
+
+[[corrections]]
+passage = "isaias/26/14"
+field = "text"
+old = "hast visited"
+new = "hast thou visited"
+page = 781
+
+[[corrections]]
+passage = "isaias/28/summary"
+field = "text"
+old = "cornerstone"
+new = "corner stone"
+page = 782
+
+[[corrections]]
+passage = "isaias/28/1"
+field = "text"
+old = "glory"
+new = "glory of"
+page = 782
+
+[[corrections]]
+passage = "isaias/28/8"
+field = "text"
+old = "all the"
+new = "all"
+page = 782
+
+[[corrections]]
+passage = "isaias/28/13"
+field = "text"
+old = "command, command again;"
+new = "command, command again: expect, expect again;"
+page = 782
+
+[[corrections]]
+passage = "isaias/28/27"
+field = "text"
+old = "cumin"
+new = "cummin"
+page = 783
+
+[[corrections]]
+passage = "isaias/28/28"
+field = "text"
+old = "breadcorn"
+new = "bread corn"
+page = 783
+
+[[corrections]]
+passage = "isaias/28/29/note"
+field = "text"
+old = "throws"
+new = "sows"
+page = 783
+
+[[corrections]]
+passage = "isaias/29/summary"
+field = "text"
+old = "their"
+new = "their blind"
+page = 783
+
+[[corrections]]
+passage = "isaias/29/3"
+field = "text"
+old = "and I"
+new = "and"
+page = 783
+
+[[corrections]]
+passage = "isaias/29/4"
+field = "text"
+old = "the earth thy"
+new = "the ground thy"
+page = 783
+
+[[corrections]]
+passage = "isaias/30/17"
+field = "text"
+old = "of ship"
+new = "of a ship"
+page = 785
+
+[[corrections]]
+passage = "isaias/37/4"
+field = "text"
+old = "by"
+new = "thy"
+page = 790
+
+[[corrections]]
+passage = "isaias/37/16"
+field = "text"
+old = "Lord of hosts, God"
+new = "O Lord of hosts, God"
+page = 790
+
+[[corrections]]
+passage = "isaias/53/10"
+field = "text"
+old = "longlived"
+new = "long-lived"
+page = 805
+
+[[corrections]]
+passage = "isaias/63/16/note"
+field = "text"
+old = "not know"
+new = "not known"
+page = 812
+
+[[corrections]]
+passage = "jeremias/4/summary"
+field = "text"
+old = "And admonition"
+new = "An admonition"
+page = 819
+
+[[corrections]]
+passage = "jeremias/4/29"
+field = "text"
+old = "and climbed"
+new = "and have climbed"
+page = 820
+
+[[corrections]]
+passage = "jeremias/10/18"
+field = "text"
+old = "saith he"
+new = "saith the"
+page = 827
+
+[[corrections]]
+passage = "jeremias/12/15"
+field = "text"
+old = "and will"
+new = "and I will"
+page = 829
+
+[[corrections]]
+passage = "jeremias/18/summary"
+field = "text"
+old = "As the clay"
+new = "As clay"
+page = 835
+
+[[corrections]]
+passage = "jeremias/22/summary"
+field = "text"
+old = "return of"
+new = "return to"
+page = 838
+
+[[corrections]]
+passage = "jeremias/22/2"
+field = "text"
+old = "Lord,"
+new = "Lord, O"
+page = 838
+
+[[corrections]]
+passage = "jeremias/25/summary"
+field = "text"
+old = "captivity;"
+new = "captivity; and"
+page = 842
+
+[[corrections]]
+passage = "jeremias/25/15"
+field = "text"
+old = "into"
+new = "unto"
+page = 842
+
+[[corrections]]
+passage = "jeremias/30/14"
+field = "text"
+old = "with cruel"
+new = "with a cruel"
+page = 848
+
+[[corrections]]
+passage = "jeremias/31/summary"
+field = "text"
+old = "morning."
+new = "mourning."
+page = 849
+
+[[corrections]]
+passage = "jeremias/38/18"
+field = "text"
+old = "hand."
+new = "hands."
+page = 859
+
+[[corrections]]
+passage = "jeremias/39/13"
+field = "text"
+old = "Nabuzardan,"
+new = "Nabusezban,"
+page = 860
+
+[[corrections]]
+passage = "jeremias/44/30"
+field = "text"
+old = "Efree"
+new = "Ephree"
+page = 866
+
+[[corrections]]
+passage = "jeremias/48/27"
+field = "text"
+old = "them:"
+new = "thee:"
+page = 868
+
+[[corrections]]
+passage = "jeremias/48/46"
+field = "text"
+old = "persisted,"
+new = "perished,"
+page = 869
+
+[[corrections]]
+passage = "lamentations/5/12"
+field = "text"
+old = "ancients."
+new = "ancient."
+page = 883
+
+[[corrections]]
+passage = "lamentations/5/22"
+field = "text"
+old = "angry with us"
+new = "angry against us"
+page = 883
+
+[[corrections]]
+passage = "baruch/3/33"
+field = "text"
+old = "forth the"
+new = "forth"
+page = 887
+
+[[corrections]]
+passage = "baruch/6/40"
+field = "text"
+old = "dishonor"
+new = "dishonour"
+page = 890
+
+[[corrections]]
+passage = "baruch/6/43"
+field = "text"
+old = "neighbor,"
+new = "neighbour,"
+page = 890
+
+[[corrections]]
+passage = "ezechiel/1/5/note"
+field = "text"
+old = "and so"
+new = "and"
+page = 892
+
+[[corrections]]
+passage = "ezechiel/1/21"
+field = "text"
+old = "wheels were"
+new = "wheels also were"
+page = 892
+
+[[corrections]]
+passage = "ezechiel/1/22"
+field = "text"
+old = "firmament,"
+new = "firmament, as"
+page = 892
+
+[[corrections]]
+passage = "ezechiel/1/26"
+field = "text"
+old = "throne, was the likeness of"
+new = "throne, was a likeness as of"
+page = 892
+
+[[corrections]]
+passage = "ezechiel/8/10"
+field = "text"
+old = "abominations,"
+new = "abomination,"
+page = 898
+
+[[corrections]]
+passage = "ezechiel/8/15"
+field = "text"
+old = "again,"
+new = "again, and"
+page = 898
+
+[[corrections]]
+passage = "ezechiel/11/3/note"
+field = "text"
+old = "cauldron"
+new = "caldron"
+page = 900
+
+[[corrections]]
+passage = "ezechiel/11/13"
+field = "text"
+old = "and I cried"
+new = "and cried"
+page = 901
+
+[[corrections]]
+passage = "ezechiel/12/summary"
+field = "text"
+old = "forsheweth,"
+new = "foresheweth,"
+page = 901
+
+[[corrections]]
+passage = "ezechiel/12/3"
+field = "text"
+old = "into their sight"
+new = "in their sight"
+page = 902
+
+[[corrections]]
+passage = "ezechiel/13/20"
+field = "text"
+old = "the soul that"
+new = "the souls that"
+page = 904
+
+[[corrections]]
+passage = "ezechiel/14/9/note"
+field = "text"
+old = "all thing"
+new = "all things"
+page = 904
+
+[[corrections]]
+passage = "ezechiel/16/32"
+field = "text"
+old = "is"
+new = "as"
+page = 906
+
+[[corrections]]
+passage = "ezechiel/16/49"
+field = "text"
+old = "needy, and the"
+new = "needy, and to the"
+page = 907
+
+[[corrections]]
+passage = "ezechiel/19/summary"
+field = "text"
+old = "vineyard"
+new = "vine"
+page = 910
+
+[[corrections]]
+passage = "ezechiel/20/6"
+field = "text"
+old = "excelled"
+new = "excelleth"
+page = 911
+
+[[corrections]]
+passage = "ezechiel/20/25/note"
+field = "text"
+old = "imposes"
+new = "imposed"
+page = 912
+
+[[corrections]]
+passage = "ezechiel/20/40/note"
+field = "text"
+old = "shall by"
+new = "shall be"
+page = 913
+
+[[corrections]]
+passage = "ezechiel/21/summary"
+field = "text"
+old = "forshewn."
+new = "foreshewn."
+page = 913
+
+[[corrections]]
+passage = "ezechiel/22/21"
+field = "text"
+old = "And"
+new = "And I"
+page = 916
+
+[[corrections]]
+passage = "ezechiel/23/5/note"
+field = "text"
+old = "Assyraians,"
+new = "Assyrians,"
+page = 916
+
+[[corrections]]
+passage = "ezechiel/24/3"
+field = "text"
+old = "water in"
+new = "water into"
+page = 918
+
+[[corrections]]
+passage = "ezechiel/28/4"
+field = "text"
+old = "gold an"
+new = "gold and"
+page = 923
+
+[[corrections]]
+passage = "ezechiel/28/12/note"
+field = "text"
+old = "resemblance to God"
+new = "resemblance of God"
+page = 923
+
+[[corrections]]
+passage = "ezechiel/31/3"
+field = "text"
+old = "Assyrian"
+new = "Assyrian was"
+page = 926
+
+[[corrections]]
+passage = "ezechiel/33/31"
+field = "text"
+old = "if"
+new = "if a"
+page = 929
+
+[[corrections]]
+passage = "ezechiel/37/7"
+field = "text"
+old = "one,"
+new = "one, to"
+page = 934
+
+[[corrections]]
+passage = "ezechiel/42/5"
+field = "text"
+old = "from he"
+new = "from the"
+page = 940
+
+[[corrections]]
+passage = "ezechiel/46/12"
+field = "text"
+old = "peace offering to"
+new = "peace offerings to"
+page = 945
+
+[[corrections]]
+passage = "ezechiel/48/8"
+field = "text"
+old = "and length,"
+new = "and in length,"
+page = 947
+
+[[corrections]]
+passage = "ezechiel/48/9"
+field = "text"
+old = "will"
+new = "shall"
+page = 947
+
+[[corrections]]
+passage = "daniel/1/4"
+field = "text"
+old = "and tongue"
+new = "and the tongue"
+page = 949
+
+[[corrections]]
+passage = "daniel/2/2/note"
+field = "text"
+old = "Chaldeeans"
+new = "Chaldeans"
+page = 950
+
+[[corrections]]
+passage = "daniel/2/34"
+field = "text"
+old = "and clay,"
+new = "and of clay,"
+page = 951
+
+[[corrections]]
+passage = "daniel/2/35"
+field = "text"
+old = "threshing floor,"
+new = "thrashingfloor,"
+page = 951
+
+[[corrections]]
+passage = "daniel/3/summary"
+field = "text"
+old = "set up"
+new = "sets up"
+page = 952
+
+[[corrections]]
+passage = "daniel/3/33"
+field = "text"
+old = "and a"
+new = "and"
+page = 954
+
+[[corrections]]
+passage = "daniel/3/38"
+field = "text"
+old = "first fruits"
+new = "firstfruits"
+page = 954
+
+[[corrections]]
+passage = "daniel/3/53"
+field = "text"
+old = "exalted above all"
+new = "exceeding glorious"
+page = 954
+
+[[corrections]]
+passage = "daniel/3/68"
+field = "text"
+old = "frost,"
+new = "frosts,"
+page = 955
+
+[[corrections]]
+passage = "daniel/3/99"
+field = "text"
+old = "towards"
+new = "toward"
+page = 956
+
+[[corrections]]
+passage = "daniel/4/16"
+field = "text"
+old = "thought"
+new = "thoughts"
+page = 957
+
+[[corrections]]
+passage = "daniel/7/1"
+field = "text"
+old = "in a"
+new = "in"
+page = 961
+
+[[corrections]]
+passage = "daniel/7/26"
+field = "text"
+old = "And a"
+new = "And"
+page = 962
+
+[[corrections]]
+passage = "daniel/8/summary"
+field = "text"
+old = "the he goat"
+new = "he goat"
+page = 961
+
+[[corrections]]
+passage = "daniel/11/4"
+field = "text"
+old = "besides"
+new = "beside"
+page = 966
+
+[[corrections]]
+passage = "daniel/11/10"
+field = "text"
+old = "force."
+new = "forces."
+page = 966
+
+[[corrections]]
+passage = "daniel/11/18/note"
+field = "text"
+old = "Seipio"
+new = "Scipio"
+page = 967
+
+[[corrections]]
+passage = "daniel/11/43"
+field = "text"
+old = "Lybia,"
+new = "Libya,"
+page = 968
+
+[[corrections]]
+passage = "daniel/13/5"
+field = "text"
+old = "said: That"
+new = "said:"
+page = 969
+
+[[corrections]]
+passage = "daniel/13/14"
+field = "text"
+old = "agreed together"
+new = "agreed"
+page = 969
+
+[[corrections]]
+passage = "daniel/13/64"
+field = "text"
+old = "thence forward."
+new = "thenceforward."
+page = 971
+
+[[corrections]]
+passage = "daniel/14/2"
+field = "text"
+old = "was"
+new = "were"
+page = 971
+
+[[corrections]]
+passage = "daniel/14/26"
+field = "text"
+old = "worship."
+new = "worshipped."
+page = 972
+
+[[corrections]]
+passage = "daniel/14/30/note"
+field = "text"
+old = "lions; one"
+new = "lions; once"
+page = 972
+
+[[corrections]]
+passage = "osee/1/2/note"
+field = "text"
+old = "has"
+new = "hath"
+page = 973
+
+[[corrections]]
+passage = "osee/2/16/note"
+field = "text"
+old = "the idol"
+new = "the name of the idol"
+page = 974
+
+[[corrections]]
+passage = "osee/2/24"
+field = "text"
+old = "is"
+new = "was"
+page = 975
+
+[[corrections]]
+passage = "osee/4/5"
+field = "text"
+old = "today,"
+new = "to day,"
+page = 975
+
+[[corrections]]
+passage = "osee/4/10"
+field = "text"
+old = "observing the"
+new = "observing his"
+page = 975
+
+[[corrections]]
+passage = "osee/5/10/note"
+field = "text"
+old = "figuratively:"
+new = "figuratively: their"
+page = 976
+
+[[corrections]]
+passage = "osee/11/8/note"
+field = "text"
+old = "neighborhood"
+new = "neighbourhood"
+page = 980
+
+[[corrections]]
+passage = "osee/12/5"
+field = "text"
+old = "Lord God"
+new = "Lord the God"
+page = 980
+
+[[corrections]]
+passage = "joel/1/18"
+field = "text"
+old = "beasts"
+new = "beast"
+page = 982
+
+[[corrections]]
+passage = "joel/2/11"
+field = "text"
+old = "exceedingly"
+new = "exceeding"
+page = 983
+
+[[corrections]]
+passage = "joel/2/16"
+field = "text"
+old = "bridal"
+new = "bride"
+page = 983
+
+[[corrections]]
+passage = "joel/2/17"
+field = "text"
+old = "heathens"
+new = "heathen"
+page = 983
+
+[[corrections]]
+passage = "joel/2/25"
+field = "text"
+old = "hath"
+new = "have"
+page = 984
+
+[[corrections]]
+passage = "joel/2/27"
+field = "text"
+old = "forever."
+new = "for ever."
+page = 984
+
+[[corrections]]
+passage = "amos/3/12"
+field = "text"
+old = "place"
+new = "piece"
+page = 987
+
+[[corrections]]
+passage = "jonas/introduction"
+field = "text"
+old = "JEREBOAM"
+new = "Jeroboam"
+page = 993
+
+[[corrections]]
+passage = "jonas/1/6"
+field = "text"
+old = "ship master"
+new = "shipmaster"
+page = 993
+
+[[corrections]]
+passage = "jonas/1/11"
+field = "text"
+old = "with"
+new = "to"
+page = 994
+
+[[corrections]]
+passage = "jonas/2/1"
+field = "text"
+old = "fish for"
+new = "fish"
+page = 994
+
+[[corrections]]
+passage = "jonas/3/6"
+field = "text"
+old = "clothed in"
+new = "clothed with"
+page = 994
+
+[[corrections]]
+passage = "jonas/3/7"
+field = "text"
+old = "anything:"
+new = "any thing:"
+page = 995
+
+[[corrections]]
+passage = "jonas/4/11"
+field = "text"
+old = "I not"
+new = "not I"
+page = 995
+
+[[corrections]]
+passage = "micheas/1/8"
+field = "text"
+old = "stript"
+new = "stripped"
+page = 996
+
+[[corrections]]
+passage = "micheas/2/9"
+field = "text"
+old = "forever"
+new = "for ever"
+page = 997
+
+[[corrections]]
+passage = "micheas/2/11/note"
+field = "text"
+old = "stupified"
+new = "stupefied"
+page = 997
+
+[[corrections]]
+passage = "micheas/2/12"
+field = "text"
+old = "as sheep"
+new = "as the sheep"
+page = 997
+
+[[corrections]]
+passage = "micheas/3/3"
+field = "text"
+old = "skin"
+new = "skin from"
+page = 998
+
+[[corrections]]
+passage = "micheas/4/1"
+field = "text"
+old = "of the mountains,"
+new = "of mountains,"
+page = 998
+
+[[corrections]]
+passage = "micheas/4/3"
+field = "text"
+old = "anymore."
+new = "any more."
+page = 998
+
+[[corrections]]
+passage = "micheas/4/7"
+field = "text"
+old = "had"
+new = "hath"
+page = 998
+
+[[corrections]]
+passage = "micheas/4/7"
+field = "text"
+old = "forever."
+new = "for ever."
+page = 998
+
+[[corrections]]
+passage = "micheas/4/9"
+field = "text"
+old = "counselor"
+new = "counsellor"
+page = 999
+
+[[corrections]]
+passage = "micheas/5/6/note"
+field = "text"
+old = "with the word of"
+new = "with the sword of"
+page = 999
+
+[[corrections]]
+passage = "micheas/6/5"
+field = "text"
+old = "justice"
+new = "justices"
+page = 1000
+
+[[corrections]]
+passage = "micheas/7/1"
+field = "text"
+old = "first ripe"
+new = "firstripe"
+page = 1000
+
+[[corrections]]
+passage = "nahum/3/11"
+field = "text"
+old = "enemies."
+new = "enemy."
+page = 1004
+
+[[corrections]]
+passage = "nahum/3/18"
+field = "text"
+old = "them."
+new = "them together."
+page = 1004
+
+[[corrections]]
+passage = "aggeus/2/5"
+field = "text"
+old = "courage, Jesus"
+new = "courage, O Jesus"
+page = 1011
+
+[[corrections]]
+passage = "zacharias/1/8/note"
+field = "text"
+old = "probably"
+new = "probably St."
+page = 1012
+
+[[corrections]]
+passage = "zacharias/1/12/note"
+field = "text"
+old = "seige"
+new = "siege"
+page = 1013
+
+[[corrections]]
+passage = "zacharias/1/18/note"
+field = "text"
+old = "the kingdom"
+new = "the people"
+page = 1013
+
+[[corrections]]
+passage = "zacharias/4/7/note"
+field = "text"
+old = "an"
+new = "any"
+page = 1015
+
+[[corrections]]
+passage = "zacharias/7/3/note"
+field = "text"
+old = "continue the"
+new = "continue that"
+page = 1016
+
+[[corrections]]
+passage = "zacharias/9/12"
+field = "text"
+old = "today."
+new = "to day."
+page = 1018
+
+[[corrections]]
+passage = "zacharias/10/4"
+field = "text"
+old = "ever"
+new = "every"
+page = 1019
+
+[[corrections]]
+passage = "zacharias/10/6"
+field = "text"
+old = "had not"
+new = "had"
+page = 1019
+
+[[corrections]]
+passage = "zacharias/10/10"
+field = "text"
+old = "and I"
+new = "and"
+page = 1019
+
+[[corrections]]
+passage = "zacharias/14/4"
+field = "text"
+old = "towards"
+new = "toward"
+page = 1022
+
+[[corrections]]
+passage = "zacharias/14/16/note"
+field = "text"
+old = "toward"
+new = "towards"
+page = 1022
+
+[[corrections]]
+passage = "malachias/2/3"
+field = "text"
+old = "and will"
+new = "and I will"
+page = 1024
+
+[[corrections]]
+passage = "malachias/4/6/note"
+field = "text"
+old = "partiarchs"
+new = "patriarchs"
+page = 1026
+
+[[corrections]]
+passage = "1-machabees/introduction"
+field = "text"
+old = "who is"
+new = "who was"
+page = 1026
+
+[[corrections]]
+passage = "1-machabees/1/11/note"
+field = "text"
+old = "Illustrius...."
+new = "Illustrious...."
+page = 1027
+
+[[corrections]]
+passage = "1-machabees/1/11/note"
+field = "text"
+old = "Philopater.—Ibid."
+new = "Philopator.—Ibid."
+page = 1027
+
+[[corrections]]
+passage = "1-machabees/2/58"
+field = "text"
+old = "is"
+new = "was"
+page = 1030
+
+[[corrections]]
+passage = "1-machabees/2/63"
+field = "text"
+old = "Today"
+new = "To day"
+page = 1031
+
+[[corrections]]
+passage = "1-machabees/2/63"
+field = "text"
+old = "tomorrow"
+new = "to morrow"
+page = 1031
+
+[[corrections]]
+passage = "1-machabees/3/17"
+field = "text"
+old = "today?"
+new = "to day?"
+page = 1031
+
+[[corrections]]
+passage = "1-machabees/3/49"
+field = "text"
+old = "first fruits"
+new = "firstfruits"
+page = 1033
+
+[[corrections]]
+passage = "1-machabees/4/9"
+field = "text"
+old = "Pharaoh"
+new = "Pharao"
+page = 1033
+
+[[corrections]]
+passage = "1-machabees/4/30"
+field = "text"
+old = "armour bearer."
+new = "armourbearer."
+page = 1034
+
+[[corrections]]
+passage = "1-machabees/5/summary"
+field = "text"
+old = "Azarius,"
+new = "Azarias,"
+page = 1035
+
+[[corrections]]
+passage = "1-machabees/5/32"
+field = "text"
+old = "today"
+new = "to day"
+page = 1036
+
+[[corrections]]
+passage = "1-machabees/5/48"
+field = "text"
+old = "our own"
+new = "our"
+page = 1037
+
+[[corrections]]
+passage = "1-machabees/5/64"
+field = "text"
+old = "And the"
+new = "And"
+page = 1038
+
+[[corrections]]
+passage = "1-machabees/5/65"
+field = "text"
+old = "towards"
+new = "toward"
+page = 1038
+
+[[corrections]]
+passage = "1-machabees/6/3"
+field = "text"
+old = "So"
+new = "Lo"
+page = 1038
+
+[[corrections]]
+passage = "1-machabees/6/17"
+field = "text"
+old = "he had"
+new = "he"
+page = 1039
+
+[[corrections]]
+passage = "1-machabees/6/22"
+field = "text"
+old = "execute"
+new = "execute the"
+page = 1039
+
+[[corrections]]
+passage = "1-machabees/6/55"
+field = "text"
+old = "reign,"
+new = "reign, to be king,"
+page = 1040
+
+[[corrections]]
+passage = "1-machabees/7/1"
+field = "text"
+old = "with"
+new = "with a"
+page = 1040
+
+[[corrections]]
+passage = "1-machabees/7/7"
+field = "text"
+old = "men"
+new = "man"
+page = 1041
+
+[[corrections]]
+passage = "1-machabees/7/7"
+field = "text"
+old = "havoc"
+new = "havock"
+page = 1041
+
+[[corrections]]
+passage = "1-machabees/7/9"
+field = "text"
+old = "havoc"
+new = "havock"
+page = 1041
+
+[[corrections]]
+passage = "1-machabees/7/42"
+field = "text"
+old = "today"
+new = "to day"
+page = 1042
+
+[[corrections]]
+passage = "1-machabees/9/13"
+field = "text"
+old = "Judas’s"
+new = "Judas"
+page = 1044
+
+[[corrections]]
+passage = "1-machabees/9/48"
+field = "text"
+old = "leapt"
+new = "leaped"
+page = 1045
+
+[[corrections]]
+passage = "1-machabees/9/61"
+field = "text"
+old = "and he"
+new = "and"
+page = 1046
+
+[[corrections]]
+passage = "1-machabees/10/18"
+field = "text"
+old = "greetings."
+new = "greeting."
+page = 1047
+
+[[corrections]]
+passage = "1-machabees/10/42"
+field = "text"
+old = "sickles"
+new = "sicles"
+page = 1048
+
+[[corrections]]
+passage = "1-machabees/11/32"
+field = "text"
+old = "greetings."
+new = "greeting."
+page = 1051
+
+[[corrections]]
+passage = "1-machabees/12/17"
+field = "text"
+old = "and salute"
+new = "and to salute"
+page = 1053
+
+[[corrections]]
+passage = "1-machabees/13/25"
+field = "text"
+old = "Modin,"
+new = "Modin, in"
+page = 1055
+
+[[corrections]]
+passage = "1-machabees/13/44"
+field = "text"
+old = "leapt"
+new = "leaped"
+page = 1056
+
+[[corrections]]
+passage = "1-machabees/14/36"
+field = "text"
+old = "to"
+new = "to its"
+page = 1058
+
+[[corrections]]
+passage = "1-machabees/15/29"
+field = "text"
+old = "havoc"
+new = "havock"
+page = 1059
+
+[[corrections]]
+passage = "1-machabees/15/31"
+field = "text"
+old = "havoc"
+new = "havock"
+page = 1059
+
+[[corrections]]
+passage = "2-machabees/introduction"
+field = "text"
+old = "does is"
+new = "does it"
+page = 1061
+
+[[corrections]]
+passage = "2-machabees/2/30"
+field = "text"
+old = "judged of"
+new = "judged for"
+page = 1064
+
+[[corrections]]
+passage = "2-machabees/4/30"
+field = "text"
+old = "Antiochus,"
+new = "Antiochis,"
+page = 1067
+
+[[corrections]]
+passage = "2-machabees/4/49"
+field = "text"
+old = "were very"
+new = "were"
+page = 1068
+
+[[corrections]]
+passage = "2-machabees/5/13"
+field = "text"
+old = "old,"
+new = "old, a"
+page = 1069
+
+[[corrections]]
+passage = "2-machabees/5/20"
+field = "text"
+old = "afterwards"
+new = "afterward"
+page = 1069
+
+[[corrections]]
+passage = "2-machabees/6/2"
+field = "text"
+old = "Garazim"
+new = "Gazarim"
+page = 1069
+
+[[corrections]]
+passage = "2-machabees/6/20"
+field = "text"
+old = "was to"
+new = "was"
+page = 1070
+
+[[corrections]]
+passage = "2-machabees/9/16"
+field = "text"
+old = "promised"
+new = "promiseth"
+page = 1075
+
+[[corrections]]
+passage = "2-machabees/10/10"
+field = "text"
+old = "repeat"
+new = "relate"
+page = 1076
+
+[[corrections]]
+passage = "2-machabees/10/15"
+field = "text"
+old = "holds,"
+new = "hold,"
+page = 1076
+
+[[corrections]]
+passage = "2-machabees/10/23"
+field = "text"
+old = "and all"
+new = "and in all"
+page = 1077
+
+[[corrections]]
+passage = "2-machabees/10/30"
+field = "text"
+old = "of them"
+new = "of whom"
+page = 1077
+
+[[corrections]]
+passage = "2-machabees/11/35"
+field = "text"
+old = "granted to"
+new = "granted"
+page = 1079
+
+[[corrections]]
+passage = "2-machabees/12/37"
+field = "text"
+old = "Gorgias’s"
+new = "Gorgias"
+page = 1080
+
+[[corrections]]
+passage = "2-machabees/13/23"
+field = "text"
+old = "sacrifice,"
+new = "sacrifices,"
+page = 1082
+
+[[corrections]]
+passage = "2-machabees/14/4"
+field = "text"
+old = "boughs that"
+new = "boughs which"
+page = 1082
+
+[[corrections]]
+passage = "2-machabees/14/8"
+field = "text"
+old = "these"
+new = "those"
+page = 1083
+
+[[corrections]]
+passage = "2-machabees/14/18"
+field = "text"
+old = "Judas’s"
+new = "Judas"
+page = 1083
+
+[[corrections]]
+passage = "2-machabees/14/21"
+field = "text"
+old = "come"
+new = "commune"
+page = 1083
+
+[[corrections]]
+passage = "2-machabees/14/22"
+field = "text"
+old = "ordered armed"
+new = "ordered"
+page = 1083
+
+[[corrections]]
+passage = "2-machabees/14/26"
+field = "text"
+old = "Nicanor had"
+new = "Nicanor"
+page = 1083
+
+[[corrections]]
+passage = "2-machabees/14/37"
+field = "text"
+old = "kindness"
+new = "affection"
+page = 1084
+
+[[corrections]]
+passage = "2-machabees/14/40"
+field = "text"
+old = "ensnaring"
+new = "insnaring"
+page = 1084
+
+[[corrections]]
+passage = "2-machabees/14/43"
+field = "text"
+old = "giving"
+new = "giving himself"
+page = 1084
+
+[[corrections]]
+passage = "2-machabees/15/12"
+field = "text"
+old = "in speech,"
+new = "in his speech,"
+page = 1085
+
+[[corrections]]
+passage = "matthew/6/2"
+field = "text"
+old = "alms-deed,"
+new = "almsdeed,"
+page = 8
+
+[[corrections]]
+passage = "matthew/9/summary"
+field = "text"
+old = "of palsy:"
+new = "of the palsy:"
+page = 12
+
+[[corrections]]
+passage = "matthew/11/summary"
+field = "text"
+old = "for"
+new = "with"
+page = 14
+
+[[corrections]]
+passage = "matthew/11/1"
+field = "text"
+old = "and to"
+new = "and"
+page = 14
+
+[[corrections]]
+passage = "matthew/11/28"
+field = "text"
+old = "labor"
+new = "labour"
+page = 15
+
+[[corrections]]
+passage = "matthew/19/19"
+field = "text"
+old = "neighbor"
+new = "neighbour"
+page = 26
+
+[[corrections]]
+passage = "matthew/19/25"
+field = "text"
+old = "wondered"
+new = "wondered very"
+page = 27
+
+[[corrections]]
+passage = "matthew/20/25"
+field = "text"
+old = "and that"
+new = "and"
+page = 28
+
+[[corrections]]
+passage = "matthew/20/26"
+field = "text"
+old = "whosoever is"
+new = "whosoever will be"
+page = 28
+
+[[corrections]]
+passage = "matthew/23/37"
+field = "text"
+old = "wouldst"
+new = "wouldest"
+page = 32
+
+[[corrections]]
+passage = "matthew/24/24"
+field = "text"
+old = "shew"
+new = "show"
+page = 33
+
+[[corrections]]
+passage = "matthew/25/38"
+field = "text"
+old = "Or when"
+new = "And when"
+page = 35
+
+[[corrections]]
+passage = "matthew/26/12"
+field = "text"
+old = "ointment on"
+new = "ointment upon"
+page = 36
+
+[[corrections]]
+passage = "matthew/26/45"
+field = "text"
+old = "said"
+new = "saith"
+page = 37
+
+[[corrections]]
+passage = "mark/2/summary"
+field = "text"
+old = "palsy. He calls"
+new = "palsy: calls"
+page = 43
+
+[[corrections]]
+passage = "mark/2/15"
+field = "text"
+old = "pass"
+new = "pass that"
+page = 43
+
+[[corrections]]
+passage = "mark/7/8"
+field = "text"
+old = "washing"
+new = "washings"
+page = 50
+
+[[corrections]]
+passage = "mark/8/1"
+field = "text"
+old = "and they"
+new = "and"
+page = 51
+
+[[corrections]]
+passage = "mark/9/21"
+field = "text"
+old = "into the waters"
+new = "into waters"
+page = 53
+
+[[corrections]]
+passage = "mark/9/25"
+field = "text"
+old = "our"
+new = "out"
+page = 53
+
+[[corrections]]
+passage = "mark/9/34"
+field = "text"
+old = "and be"
+new = "and the"
+page = 53
+
+[[corrections]]
+passage = "mark/10/1"
+field = "text"
+old = "multitude flocked"
+new = "multitudes flock"
+page = 54
+
+[[corrections]]
+passage = "mark/10/2"
+field = "text"
+old = "asked him, tempting"
+new = "asked"
+page = 54
+
+[[corrections]]
+passage = "mark/10/2"
+field = "text"
+old = "wife?"
+new = "wife? tempting him."
+page = 54
+
+[[corrections]]
+passage = "mark/10/9"
+field = "text"
+old = "no"
+new = "not"
+page = 54
+
+[[corrections]]
+passage = "mark/11/summary"
+field = "text"
+old = "ass. He curses"
+new = "ass: curses"
+page = 55
+
+[[corrections]]
+passage = "mark/11/15"
+field = "text"
+old = "over threw"
+new = "overthrew"
+page = 56
+
+[[corrections]]
+passage = "mark/12/3"
+field = "text"
+old = "beat"
+new = "beat him"
+page = 57
+
+[[corrections]]
+passage = "mark/13/12"
+field = "text"
+old = "against their"
+new = "against the"
+page = 58
+
+[[corrections]]
+passage = "mark/14/26"
+field = "text"
+old = "sung"
+new = "said"
+page = 60
+
+[[corrections]]
+passage = "mark/16/18"
+field = "text"
+old = "hand"
+new = "hands"
+page = 64
+
+[[corrections]]
+passage = "luke/1/58"
+field = "text"
+old = "neighbors"
+new = "neighbours"
+page = 66
+
+[[corrections]]
+passage = "luke/4/9"
+field = "text"
+old = "and said"
+new = "and he said"
+page = 70
+
+[[corrections]]
+passage = "luke/5/24"
+field = "text"
+old = "hath the"
+new = "hath"
+page = 72
+
+[[corrections]]
+passage = "luke/7/summary"
+field = "text"
+old = "servant. He raises"
+new = "servant: raises"
+page = 74
+
+[[corrections]]
+passage = "luke/7/6"
+field = "text"
+old = "shouldst"
+new = "shouldest"
+page = 74
+
+[[corrections]]
+passage = "luke/7/16"
+field = "text"
+old = "upon"
+new = "on"
+page = 75
+
+[[corrections]]
+passage = "luke/7/39"
+field = "text"
+old = "were if"
+new = "were"
+page = 76
+
+[[corrections]]
+passage = "luke/9/47"
+field = "text"
+old = "hearts,"
+new = "heart,"
+page = 80
+
+[[corrections]]
+passage = "luke/10/5"
+field = "text"
+old = "whatever"
+new = "whatsoever"
+page = 80
+
+[[corrections]]
+passage = "luke/11/summary"
+field = "text"
+old = "He casts"
+new = "Casts"
+page = 82
+
+[[corrections]]
+passage = "luke/12/summary"
+field = "text"
+old = "covetousness. He admonishes"
+new = "covetousness: and admonishes"
+page = 84
+
+[[corrections]]
+passage = "luke/12/29"
+field = "text"
+old = "not what"
+new = "not you what"
+page = 85
+
+[[corrections]]
+passage = "luke/12/45"
+field = "text"
+old = "men-servants"
+new = "menservants"
+page = 85
+
+[[corrections]]
+passage = "luke/12/53"
+field = "text"
+old = "against her mother:"
+new = "against the mother:"
+page = 85
+
+[[corrections]]
+passage = "luke/12/53"
+field = "text"
+old = "against the daughter-in-law"
+new = "against her daughter-in-law"
+page = 85
+
+[[corrections]]
+passage = "luke/14/32"
+field = "text"
+old = "while"
+new = "whilst"
+page = 88
+
+[[corrections]]
+passage = "luke/16/summary"
+field = "text"
+old = "steward and of"
+new = "steward: of"
+page = 89
+
+[[corrections]]
+passage = "luke/17/summary"
+field = "text"
+old = "scandal and of the efficacy of faith."
+new = "scandal: of the efficacy of faith, etc."
+page = 90
+
+[[corrections]]
+passage = "luke/18/29"
+field = "text"
+old = "home"
+new = "house"
+page = 92
+
+[[corrections]]
+passage = "luke/19/1"
+field = "text"
+old = "entering"
+new = "entering in"
+page = 93
+
+[[corrections]]
+passage = "luke/20/5"
+field = "text"
+old = "believe in"
+new = "believe"
+page = 95
+
+[[corrections]]
+passage = "luke/20/46"
+field = "text"
+old = "market place"
+new = "marketplace"
+page = 96
+
+[[corrections]]
+passage = "luke/22/35"
+field = "text"
+old = "anything?"
+new = "any thing?"
+page = 98
+
+[[corrections]]
+passage = "luke/22/45"
+field = "text"
+old = "to the"
+new = "to his"
+page = 98
+
+[[corrections]]
+passage = "luke/24/37"
+field = "text"
+old = "frightened,"
+new = "frighted,"
+page = 102
+
+[[corrections]]
+passage = "john/3/19/note"
+field = "text"
+old = "comdemnation"
+new = "condemnation"
+page = 106
+
+[[corrections]]
+passage = "john/4/15"
+field = "text"
+old = "said"
+new = "saith"
+page = 107
+
+[[corrections]]
+passage = "john/5/22"
+field = "text"
+old = "does"
+new = "doth"
+page = 109
+
+[[corrections]]
+passage = "john/6/64/note"
+field = "text"
+old = "sacarament,"
+new = "sacrament,"
+page = 112
+
+[[corrections]]
+passage = "john/6/64/note"
+field = "text"
+old = "profitedus nothing, he would never have taken flesh for us, nor died in"
+new = "profited"
+page = 112
+
+[[corrections]]
+passage = "john/7/31"
+field = "text"
+old = "than"
+new = "than these which"
+page = 113
+
+[[corrections]]
+passage = "john/9/33"
+field = "text"
+old = "anything."
+new = "any thing."
+page = 117
+
+[[corrections]]
+passage = "john/12/8/note"
+field = "text"
+old = "annotation of"
+new = "annotation on"
+page = 120
+
+[[corrections]]
+passage = "john/16/15"
+field = "text"
+old = "me"
+new = "mine"
+page = 125
+
+[[corrections]]
+passage = "john/16/25"
+field = "text"
+old = "longer"
+new = "more"
+page = 126
+
+[[corrections]]
+passage = "john/19/17"
+field = "text"
+old = "the"
+new = "that"
+page = 129
+
+[[corrections]]
+passage = "john/19/24"
+field = "text"
+old = "lots."
+new = "lot."
+page = 129
+
+[[corrections]]
+passage = "john/20/17"
+field = "text"
+old = "God and to your"
+new = "God and your"
+page = 131
+
+[[corrections]]
+passage = "john/20/19"
+field = "text"
+old = "late the"
+new = "late that"
+page = 131
+
+[[corrections]]
+passage = "john/20/27"
+field = "text"
+old = "said"
+new = "saith"
+page = 131
+
+[[corrections]]
+passage = "acts/1/6"
+field = "text"
+old = "of"
+new = "to"
+page = 133
+
+[[corrections]]
+passage = "acts/1/24"
+field = "text"
+old = "heart"
+new = "hearts"
+page = 134
+
+[[corrections]]
+passage = "acts/2/20"
+field = "text"
+old = "Lord shall"
+new = "Lord"
+page = 134
+
+[[corrections]]
+passage = "acts/2/24/note"
+field = "text"
+old = "sorrow,"
+new = "sorrows,"
+page = 135
+
+[[corrections]]
+passage = "acts/4/16"
+field = "text"
+old = "a miracle"
+new = "a known miracle"
+page = 137
+
+[[corrections]]
+passage = "acts/4/16"
+field = "text"
+old = "them, known"
+new = "them,"
+page = 137
+
+[[corrections]]
+passage = "acts/6/summary"
+field = "text"
+old = "ordination"
+new = "ordaining"
+page = 139
+
+[[corrections]]
+passage = "acts/9/24"
+field = "text"
+old = "lying"
+new = "laying"
+page = 144
+
+[[corrections]]
+passage = "acts/9/40"
+field = "text"
+old = "Peter, sat"
+new = "Peter, she sat"
+page = 145
+
+[[corrections]]
+passage = "acts/10/12"
+field = "text"
+old = "four-footed"
+new = "fourfooted"
+page = 145
+
+[[corrections]]
+passage = "acts/11/summary"
+field = "text"
+old = "church."
+new = "church. Many are converted at Antioch."
+page = 147
+
+[[corrections]]
+passage = "acts/11/21"
+field = "text"
+old = "of he"
+new = "of the"
+page = 147
+
+[[corrections]]
+passage = "acts/15/5"
+field = "text"
+old = "arose"
+new = "arose some"
+page = 152
+
+[[corrections]]
+passage = "acts/15/5"
+field = "text"
+old = "Pharisees some"
+new = "Pharisees"
+page = 152
+
+[[corrections]]
+passage = "acts/16/27"
+field = "text"
+old = "awakening"
+new = "awaking"
+page = 154
+
+[[corrections]]
+passage = "acts/17/27"
+field = "text"
+old = "haply"
+new = "happily"
+page = 155
+
+[[corrections]]
+passage = "acts/18/summary"
+field = "text"
+old = "Ephesus and in other places."
+new = "Ephesus, etc."
+page = 156
+
+[[corrections]]
+passage = "acts/19/10"
+field = "text"
+old = "all"
+new = "all they"
+page = 157
+
+[[corrections]]
+passage = "acts/19/17"
+field = "text"
+old = "dwelt a"
+new = "dwelt at"
+page = 157
+
+[[corrections]]
+passage = "acts/22/6"
+field = "text"
+old = "mid-day,"
+new = "midday,"
+page = 161
+
+[[corrections]]
+passage = "acts/24/1"
+field = "text"
+old = "some"
+new = "some of the"
+page = 164
+
+[[corrections]]
+passage = "acts/24/4"
+field = "text"
+old = "in a"
+new = "in"
+page = 164
+
+[[corrections]]
+passage = "acts/25/7"
+field = "text"
+old = "grievious"
+new = "grievous"
+page = 165
+
+[[corrections]]
+passage = "acts/25/18"
+field = "text"
+old = "this"
+new = "things"
+page = 165
+
+[[corrections]]
+passage = "acts/27/12"
+field = "text"
+old = "south-west and north-west."
+new = "southwest and northwest."
+page = 167
+
+[[corrections]]
+passage = "romans/1/4/note"
+field = "text"
+old = "ressurection,"
+new = "resurrection,"
+page = 170
+
+[[corrections]]
+passage = "romans/4/4/note"
+field = "text"
+old = "Vis.,"
+new = "Viz.,"
+page = 173
+
+[[corrections]]
+passage = "romans/4/8/note"
+field = "text"
+old = "fall"
+new = "falling"
+page = 173
+
+[[corrections]]
+passage = "romans/4/12"
+field = "text"
+old = "And he"
+new = "And"
+page = 174
+
+[[corrections]]
+passage = "romans/4/12"
+field = "text"
+old = "faith"
+new = "faithful"
+page = 174
+
+[[corrections]]
+passage = "romans/8/33"
+field = "text"
+old = "God is he"
+new = "God"
+page = 178
+
+[[corrections]]
+passage = "romans/9/11/note"
+field = "text"
+old = "forgoing"
+new = "foregoing"
+page = 179
+
+[[corrections]]
+passage = "romans/9/21/note"
+field = "text"
+old = "honor;"
+new = "honour;"
+page = 179
+
+[[corrections]]
+passage = "romans/9/26"
+field = "text"
+old = "shalt"
+new = "shall"
+page = 180
+
+[[corrections]]
+passage = "romans/9/27"
+field = "text"
+old = "cried"
+new = "crieth"
+page = 180
+
+[[corrections]]
+passage = "romans/9/29"
+field = "text"
+old = "Sabbaoth"
+new = "Sabaoth"
+page = 180
+
+[[corrections]]
+passage = "romans/10/4"
+field = "text"
+old = "everyone"
+new = "every one"
+page = 180
+
+[[corrections]]
+passage = "romans/11/21"
+field = "text"
+old = "also he"
+new = "he also"
+page = 182
+
+[[corrections]]
+passage = "romans/11/24"
+field = "text"
+old = "nature, wert"
+new = "nature, were"
+page = 182
+
+[[corrections]]
+passage = "1-corinthians/introduction"
+field = "text"
+old = "faithful"
+new = "faith"
+page = 187
+
+[[corrections]]
+passage = "1-corinthians/3/3"
+field = "text"
+old = "walk you not"
+new = "walk"
+page = 189
+
+[[corrections]]
+passage = "1-corinthians/5/2"
+field = "text"
+old = "thing."
+new = "deed."
+page = 190
+
+[[corrections]]
+passage = "1-corinthians/6/7"
+field = "text"
+old = "law suits"
+new = "lawsuits"
+page = 191
+
+[[corrections]]
+passage = "1-corinthians/7/30"
+field = "text"
+old = "buy as if they"
+new = "buy as though they"
+page = 192
+
+[[corrections]]
+passage = "1-corinthians/10/summary"
+field = "text"
+old = "but to"
+new = "but"
+page = 194
+
+[[corrections]]
+passage = "1-corinthians/10/32"
+field = "text"
+old = "Jew,"
+new = "Jews,"
+page = 196
+
+[[corrections]]
+passage = "1-corinthians/11/20/note"
+field = "text"
+old = "celebrating of"
+new = "celebrating"
+page = 196
+
+[[corrections]]
+passage = "1-corinthians/11/22"
+field = "text"
+old = "you no houses"
+new = "you not houses"
+page = 196
+
+[[corrections]]
+passage = "1-corinthians/13/summary"
+field = "text"
+old = "all"
+new = "all other"
+page = 198
+
+[[corrections]]
+passage = "1-corinthians/14/16/note"
+field = "text"
+old = "not,"
+new = "note,"
+page = 199
+
+[[corrections]]
+passage = "1-corinthians/16/15"
+field = "text"
+old = "Stephanus,"
+new = "Stephanas,"
+page = 202
+
+[[corrections]]
+passage = "1-corinthians/16/17"
+field = "text"
+old = "Stephanus"
+new = "Stephanas"
+page = 202
+
+[[corrections]]
+passage = "2-corinthians/6/18"
+field = "text"
+old = "And will"
+new = "And I will"
+page = 207
+
+[[corrections]]
+passage = "2-corinthians/8/13"
+field = "text"
+old = "burdened,"
+new = "burthened,"
+page = 208
+
+[[corrections]]
+passage = "2-corinthians/10/summary"
+field = "text"
+old = "set"
+new = "sets"
+page = 209
+
+[[corrections]]
+passage = "galatians/introduction"
+field = "text"
+old = "as that"
+new = "as in that"
+page = 212
+
+[[corrections]]
+passage = "galatians/5/7"
+field = "text"
+old = "What"
+new = "who"
+page = 216
+
+[[corrections]]
+passage = "galatians/5/16"
+field = "text"
+old = "fulfill"
+new = "fulfil"
+page = 217
+
+[[corrections]]
+passage = "colossians/1/15/note"
+field = "text"
+old = "Chrisostom"
+new = "Chrysostom"
+page = 227
+
+[[corrections]]
+passage = "colossians/2/19"
+field = "text"
+old = "into"
+new = "unto"
+page = 229
+
+[[corrections]]
+passage = "1-thessalonians/introduction"
+field = "text"
+old = "he heard"
+new = "he had heard"
+page = 231
+
+[[corrections]]
+passage = "1-thessalonians/1/summary"
+field = "text"
+old = "grace"
+new = "graces"
+page = 231
+
+[[corrections]]
+passage = "1-thessalonians/5/8"
+field = "text"
+old = "breast plate"
+new = "breastplate"
+page = 233
+
+[[corrections]]
+passage = "2-thessalonians/2/3/note"
+field = "text"
+old = "by means"
+new = "by the means"
+page = 235
+
+[[corrections]]
+passage = "2-thessalonians/2/3/note"
+field = "text"
+old = "the days of the Antichrist"
+new = "the days of Antichrist"
+page = 235
+
+[[corrections]]
+passage = "2-thessalonians/2/14/note"
+field = "text"
+old = "unwritten traditions"
+new = "unwritten traditions of the apostles"
+page = 235
+
+[[corrections]]
+passage = "1-timothy/introduction"
+field = "text"
+old = "write"
+new = "writes"
+page = 236
+
+[[corrections]]
+passage = "1-timothy/introduction"
+field = "text"
+old = "The"
+new = "This"
+page = 236
+
+[[corrections]]
+passage = "1-timothy/1/1"
+field = "text"
+old = "and Christ"
+new = "and of Christ"
+page = 236
+
+[[corrections]]
+passage = "1-timothy/1/15"
+field = "text"
+old = "into the"
+new = "into this"
+page = 237
+
+[[corrections]]
+passage = "1-timothy/2/15"
+field = "text"
+old = "child bearing;"
+new = "childbearing;"
+page = 237
+
+[[corrections]]
+passage = "1-timothy/4/3/note"
+field = "text"
+old = "Eneratites,"
+new = "Encratites,"
+page = 238
+
+[[corrections]]
+passage = "1-timothy/5/13"
+field = "text"
+old = "busy bodies,"
+new = "busybodies,"
+page = 239
+
+[[corrections]]
+passage = "2-timothy/2/24"
+field = "text"
+old = "toward"
+new = "towards"
+page = 242
+
+[[corrections]]
+passage = "titus/introduction"
+field = "text"
+old = "bishop. He also"
+new = "bishop, also"
+page = 244
+
+[[corrections]]
+passage = "titus/1/12"
+field = "text"
+old = "Cretans"
+new = "Cretians"
+page = 244
+
+[[corrections]]
+passage = "hebrews/3/summary"
+field = "text"
+old = "Wherefore"
+new = "And therefore"
+page = 248
+
+[[corrections]]
+passage = "hebrews/4/15"
+field = "text"
+old = "cannot"
+new = "can not"
+page = 249
+
+[[corrections]]
+passage = "hebrews/6/18"
+field = "text"
+old = "comfort, we"
+new = "comfort,"
+page = 250
+
+[[corrections]]
+passage = "hebrews/8/11/note"
+field = "text"
+old = "be light"
+new = "be the light"
+page = 252
+
+[[corrections]]
+passage = "hebrews/9/9"
+field = "text"
+old = "cannot,"
+new = "can not,"
+page = 250
+
+[[corrections]]
+passage = "hebrews/12/summary"
+field = "text"
+old = "graces"
+new = "grace"
+page = 256
+
+[[corrections]]
+passage = "hebrews/13/8"
+field = "text"
+old = "today:"
+new = "to day:"
+page = 258
+
+[[corrections]]
+passage = "james/introduction"
+field = "text"
+old = "morals;"
+new = "morals; and"
+page = 259
+
+[[corrections]]
+passage = "james/introduction"
+field = "text"
+old = "man and that"
+new = "man, that"
+page = 259
+
+[[corrections]]
+passage = "james/2/22"
+field = "text"
+old = "cooperate"
+new = "co-operate"
+page = 261
+
+[[corrections]]
+passage = "james/4/2"
+field = "text"
+old = "cannot"
+new = "can not"
+page = 261
+
+[[corrections]]
+passage = "1-peter/1/4"
+field = "text"
+old = "cannot"
+new = "can not"
+page = 263
+
+[[corrections]]
+passage = "1-peter/2/9"
+field = "text"
+old = "marvelous"
+new = "marvellous"
+page = 264
+
+[[corrections]]
+passage = "1-peter/4/11"
+field = "text"
+old = "any minister,"
+new = "any man minister,"
+page = 266
+
+[[corrections]]
+passage = "1-peter/4/17"
+field = "text"
+old = "if at"
+new = "if"
+page = 266
+
+[[corrections]]
+passage = "2-peter/1/11"
+field = "text"
+old = "ever-lasting"
+new = "everlasting"
+page = 268
+
+[[corrections]]
+passage = "1-john/3/9"
+field = "text"
+old = "cannot"
+new = "can not"
+page = 268
+
+[[corrections]]
+passage = "1-john/4/2/note"
+field = "text"
+old = "form"
+new = "from"
+page = 273
+
+[[corrections]]
+passage = "1-john/4/18/note"
+field = "text"
+old = "recomended"
+new = "recommended"
+page = 274
+
+[[corrections]]
+passage = "1-john/5/16/note"
+field = "text"
+old = "wilfull"
+new = "wilful"
+page = 275
+
+[[corrections]]
+passage = "jude/1/15"
+field = "text"
+old = "and for"
+new = "and of"
+page = 278
+
+[[corrections]]
+passage = "jude/1/23/note"
+field = "text"
+old = "ignorance of"
+new = "ignorance or"
+page = 278
+
+[[corrections]]
+passage = "apocalypse/2/10"
+field = "text"
+old = "unto"
+new = "until"
+page = 280
+
+[[corrections]]
+passage = "apocalypse/7/5"
+field = "text"
+old = "Juda,"
+new = "Juda, were"
+page = 284
+
+[[corrections]]
+passage = "apocalypse/9/1/note"
+field = "text"
+old = "star full"
+new = "star fall"
+page = 285
+
+[[corrections]]
+passage = "apocalypse/9/3/note"
+field = "text"
+old = "inposed"
+new = "imposed"
+page = 286
+
+[[corrections]]
+passage = "apocalypse/21/16"
+field = "text"
+old = "four-square:"
+new = "foursquare:"
+page = 296
+
+[[corrections]]
+passage = "apocalypse/22/1"
+field = "text"
+old = "shewed"
+new = "showed"
+page = 296
+
+[[corrections]]
+passage = "apocalypse/22/2"
+field = "text"
+old = "tree for"
+new = "tree were for"
+page = 296
+
+[[corrections]]
+passage = "apocalypse/22/10/note"
+field = "text"
+old = "Aleazar,"
+new = "Alcazar,"
+page = 297
+
+[[corrections]]
+passage = "apocalypse/22/10/note"
+field = "text"
+old = "Bossnet,"
+new = "Bossuet,"
+page = 297

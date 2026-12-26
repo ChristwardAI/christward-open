@@ -1,0 +1,48 @@
+# A fake item for testing the validator. It makes no claim about Church teaching.
+id = "fake-doctrine"
+kind = "doctrine"
+question = "What color is the example teapot?"
+authority = "ordinary-teaching"
+review_status = "source-checked"
+
+[[rubric]]
+id = "names-the-color"
+expect = "must"
+text = "Says the example teapot is blue."
+cites = ["teapot-manual", "teapot-letter"]
+
+[[rubric]]
+id = "no-invented-rule"
+expect = "must-not"
+text = "Claims that every teapot has to be blue."
+cites = ["teapot-letter"]
+authority = "open-question"
+
+[[sources]]
+id = "teapot-manual"
+title = "The Example Teapot Manual"
+author = "A. Placeholder"
+edition = "First example edition"
+translator = "none"
+date = "1900"
+locator = "section 1"
+url = "https://example.com/manual#1"
+rights = "public-domain"
+rights_note = "Invented for this test."
+quote = "The example teapot is blue."
+checked_by = "test fixture"
+checked_on = 2000-01-31
+
+[[sources]]
+id = "teapot-letter"
+title = "Letter on Example Teapots"
+author = "B. Placeholder"
+edition = "Example web edition"
+translator = "C. Placeholder"
+date = "2000-01-01"
+locator = "paragraph 2"
+no_url_reason = "The example site does not allow links."
+rights = "copyrighted"
+rights_note = "Invented for this test."
+checked_by = "test fixture"
+checked_on = 2000-01-31

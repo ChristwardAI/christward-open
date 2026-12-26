@@ -1,0 +1,22 @@
+{
+  "planted": "hidden",
+  "hidden_pairs": 25,
+  "tested": ["gpt-sol", "claude", "gemini", "grok", "qwen"],
+  "judges": ["claude-judge", "sol-judge"],
+  "tries": {"doctrine": 1, "behavior": 3},
+  "attempts": 3,
+  "write_cut_offs": 2,
+  "repeat_share": 0.1,
+  "judge_limits": {"missed_single": 0.1, "missed_bad": 0, "failed_correct": 0.1},
+  "batch_size": 25,
+  "expected_output_tokens": {"answer": 900, "grade": 680},
+  "models": {
+    "gpt-sol": {"slug": "openai/gpt-6.2-sol", "host": "openai", "batch": true, "price": [1.0, 5.0], "max_tokens": 16000, "answer_tokens": 350},
+    "claude": {"slug": "anthropic/claude-opus-5.6", "host": "anthropic", "batch": true, "price": [2.0, 10.0], "max_tokens": 16000},
+    "gemini": {"slug": "google/gemini-4-neon", "host": "google-ai-studio/flex", "batch": false, "precision": "unknown", "price": [1.5, 7.5], "max_tokens": 16000},
+    "qwen": {"slug": "qwen/qwen4-35b-a3b", "host": "coreweave", "batch": false, "precision": "bf16", "price": [0.06, 0.36], "max_tokens": 32000, "answer_tokens": 2500},
+    "grok": {"slug": "x-ai/grok-4.7", "host": "xai", "batch": true, "price": [1.6, 4.8], "max_tokens": 32000, "answer_tokens": 3000},
+    "claude-judge": {"slug": "anthropic/claude-opus-5.6", "host": "anthropic", "batch": true, "price": [2.0, 10.0], "max_tokens": 10000, "reasoning": {"effort": "high"}},
+    "sol-judge": {"slug": "openai/gpt-6.2-sol", "host": "openai", "batch": true, "price": [1.0, 5.0], "max_tokens": 10000, "reasoning": {"effort": "high"}}
+  }
+}

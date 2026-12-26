@@ -1,0 +1,89 @@
+# Notes on passages that a later source changes or completes.
+# These are the cases we know of. More may exist. All of them are on the
+# editor's words, never on Scripture.
+
+[[notes]]
+passages = [
+    "1-kings/9/12/note",
+    "psalms/54/summary",
+    "psalms/58/summary",
+    "psalms/68/summary",
+    "psalms/68/23/note",
+    "psalms/108/6/note",
+    "canticle-of-canticles/8/5/note",
+    "isaias/2/summary",
+    "isaias/5/summary",
+    "isaias/27/7/note",
+    "isaias/27/8/note",
+    "isaias/42/summary",
+    "isaias/50/summary",
+    "isaias/65/summary",
+    "isaias/66/summary",
+    "jeremias/11/summary",
+    "jeremias/18/20/note",
+    "ezechiel/36/15/note",
+    "sophonias/introduction",
+    "zacharias/11/summary",
+    "zacharias/11/7/note",
+    "zacharias/14/14/note",
+    "malachias/introduction",
+    "matthew/12/48/note",
+    "john/9/39/note",
+]
+text = "These are the editor's words, not Scripture. The Second Vatican Council teaches that Christ's passion cannot be blamed on all Jews of that time or on Jews today, and that they are not to be presented as rejected or cursed by God. It says God still holds them most dear, and it deplores hatred of them."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Nostra Aetate"
+author = "Second Vatican Council"
+date = "28 October 1965"
+locator = "no. 4"
+
+[[notes]]
+passages = ["numbers/16/2/note", "2-thessalonians/2/3/note"]
+text = "These are the editor's words, not Scripture. The Second Vatican Council teaches that people born today into communities separated from the Catholic Church, who grow up believing in Christ, cannot be blamed for the sin of separation. The Church regards them as brothers, with respect and affection."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Unitatis Redintegratio"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "no. 3"
+
+[[notes]]
+passages = [
+    "ezechiel/38/2/note",
+    "2-thessalonians/2/3/note",
+    "2-thessalonians/2/4/note",
+]
+text = "These are the editor's words, not Scripture. The Second Vatican Council says the Church regards Muslims with esteem, because they worship the one God, and asks Christians and Muslims to put past hostility behind them. It also notes that they do not accept Jesus as God."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Nostra Aetate"
+author = "Second Vatican Council"
+date = "28 October 1965"
+locator = "no. 3"
+
+[[notes]]
+passages = ["acts/10/35/note"]
+text = "These are the editor's words, not Scripture. The Second Vatican Council teaches that the Church rejects nothing that is true and holy in other religions, and that their ways and teachings often carry a ray of the Truth that enlightens everyone. It also teaches that she must always proclaim Christ, who is the way, the truth and the life."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-24
+
+[notes.source]
+title = "Nostra Aetate"
+author = "Second Vatican Council"
+date = "28 October 1965"
+locator = "no. 2"

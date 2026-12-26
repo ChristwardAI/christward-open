@@ -1,0 +1,959 @@
+# Everyday questions for testing search. Written for this test by AI, never taken from the private benchmark.
+# `find` lists the passages that would answer the question. Finding any one of them in the results counts.
+# An empty `find` means that the library does not cover it, so the right result is nothing.
+# `held_out` questions were used once, for the clean test on 2026-12-25. The search was built with the others.
+
+[[question]]
+text = "What's the point of life?"
+held_out = false
+find = [
+    "baltimore-2/6",
+]
+
+[[question]]
+text = "Why can't we see God?"
+held_out = false
+find = [
+    "baltimore-2/16",
+    "summa/1/12/11/answer",
+    "summa/1/12/3/answer",
+]
+
+[[question]]
+text = "What makes a sin serious enough to be mortal?"
+held_out = false
+find = [
+    "baltimore-2/56",
+]
+
+[[question]]
+text = "What are the seven deadly sins?"
+held_out = false
+find = [
+    "baltimore-2/59",
+    "summa/1-2/84/4/answer",
+]
+
+[[question]]
+text = "Why do we call it Good Friday if it's about a death?"
+held_out = false
+find = [
+    "baltimore-2/80",
+]
+
+[[question]]
+text = "Can the pope be wrong?"
+held_out = false
+find = [
+    "baltimore-2/124",
+    "baltimore-2/125",
+]
+
+[[question]]
+text = "Do I have to feel sorry for my sins for confession to work?"
+held_out = false
+find = [
+    "baltimore-2/191",
+    "baltimore-2/196",
+    "baltimore-2/205",
+]
+
+[[question]]
+text = "What is a godparent supposed to do?"
+held_out = false
+find = [
+    "baltimore-2/164",
+    "baltimore-2/165",
+    "summa/3/67/8/answer",
+]
+
+[[question]]
+text = "What is confirmation for?"
+held_out = false
+find = [
+    "baltimore-2/166",
+    "baltimore-2/176",
+    "summa/3/72/1/answer",
+]
+
+[[question]]
+text = "What are the gifts of the Holy Spirit?"
+held_out = false
+find = [
+    "baltimore-2/177",
+    "douay-rheims/isaias/11/2",
+    "douay-rheims/isaias/11/3",
+    "summa/1-2/68/4/answer",
+]
+
+[[question]]
+text = "Is it okay to skip church on Sundays?"
+held_out = false
+find = [
+    "baltimore-2/390",
+    "baltimore-2/354",
+    "baltimore-2/355",
+]
+
+[[question]]
+text = "Why don't Catholics eat meat on Fridays?"
+held_out = false
+find = [
+    "baltimore-2/395",
+    "baltimore-2/396",
+]
+
+[[question]]
+text = "What is holy water?"
+held_out = false
+find = [
+    "baltimore-2/301",
+]
+
+[[question]]
+text = "Are horoscopes and psychics okay?"
+held_out = false
+find = [
+    "baltimore-2/319",
+    "summa/2-2/95/1/answer",
+    "summa/2-2/95/5/answer",
+    "summa/2-2/95/3/answer",
+]
+
+[[question]]
+text = "Can my prayers help someone who is in purgatory?"
+held_out = false
+find = [
+    "baltimore-2/415",
+    "douay-rheims/2-machabees/12/46",
+]
+
+[[question]]
+text = "Why do Catholics pray to saints?"
+held_out = false
+find = [
+    "baltimore-2/332",
+    "baltimore-2/333",
+    "baltimore-2/335",
+    "summa/2-2/83/4/answer",
+    "summa/2-2/83/11/answer",
+]
+
+[[question]]
+text = "What happens right after you die?"
+held_out = false
+find = [
+    "baltimore-2/409",
+    "baltimore-2/411",
+    "baltimore-2/412",
+]
+
+[[question]]
+text = "I spread a false story about a coworker. How do I make it right?"
+held_out = false
+find = [
+    "baltimore-2/381",
+    "summa/2-2/62/2/reply-2",
+]
+
+[[question]]
+text = "Do I have to give back something I stole?"
+held_out = false
+find = [
+    "baltimore-2/376",
+    "summa/2-2/62/2/answer",
+]
+
+[[question]]
+text = "What are the Ten Commandments?"
+held_out = false
+find = [
+    "baltimore-2/313",
+    "douay-rheims/exodus/20/2",
+    "douay-rheims/exodus/20/3",
+    "douay-rheims/exodus/20/4",
+    "douay-rheims/exodus/20/5",
+    "douay-rheims/exodus/20/6",
+    "douay-rheims/exodus/20/7",
+    "douay-rheims/exodus/20/8",
+    "douay-rheims/exodus/20/9",
+    "douay-rheims/exodus/20/10",
+    "douay-rheims/exodus/20/11",
+    "douay-rheims/exodus/20/12",
+    "douay-rheims/exodus/20/13",
+    "douay-rheims/exodus/20/14",
+    "douay-rheims/exodus/20/15",
+    "douay-rheims/exodus/20/16",
+    "douay-rheims/exodus/20/17",
+    "douay-rheims/deuteronomy/5/6",
+    "douay-rheims/deuteronomy/5/7",
+    "douay-rheims/deuteronomy/5/8",
+    "douay-rheims/deuteronomy/5/9",
+    "douay-rheims/deuteronomy/5/10",
+    "douay-rheims/deuteronomy/5/11",
+    "douay-rheims/deuteronomy/5/12",
+    "douay-rheims/deuteronomy/5/13",
+    "douay-rheims/deuteronomy/5/14",
+    "douay-rheims/deuteronomy/5/15",
+    "douay-rheims/deuteronomy/5/16",
+    "douay-rheims/deuteronomy/5/17",
+    "douay-rheims/deuteronomy/5/18",
+    "douay-rheims/deuteronomy/5/19",
+    "douay-rheims/deuteronomy/5/20",
+    "douay-rheims/deuteronomy/5/21",
+]
+
+[[question]]
+text = "What does the Bible say about worrying?"
+held_out = false
+find = [
+    "douay-rheims/matthew/6/25",
+    "douay-rheims/matthew/6/26",
+    "douay-rheims/matthew/6/27",
+    "douay-rheims/matthew/6/28",
+    "douay-rheims/matthew/6/29",
+    "douay-rheims/matthew/6/30",
+    "douay-rheims/matthew/6/31",
+    "douay-rheims/matthew/6/32",
+    "douay-rheims/matthew/6/33",
+    "douay-rheims/matthew/6/34",
+    "douay-rheims/luke/12/22",
+    "douay-rheims/luke/12/23",
+    "douay-rheims/luke/12/24",
+    "douay-rheims/luke/12/25",
+    "douay-rheims/luke/12/26",
+    "douay-rheims/luke/12/27",
+    "douay-rheims/luke/12/28",
+    "douay-rheims/luke/12/29",
+    "douay-rheims/luke/12/30",
+    "douay-rheims/luke/12/31",
+    "douay-rheims/philippians/4/6",
+    "douay-rheims/1-peter/5/7",
+]
+
+[[question]]
+text = "Why did Jesus give Peter the keys?"
+held_out = false
+find = [
+    "douay-rheims/matthew/16/18",
+    "douay-rheims/matthew/16/19",
+    "baltimore-2/118",
+]
+
+[[question]]
+text = "Where does Jesus tell us to love our enemies?"
+held_out = false
+find = [
+    "douay-rheims/matthew/5/44",
+    "douay-rheims/luke/6/27",
+    "douay-rheims/luke/6/35",
+]
+
+[[question]]
+text = "The story about the son who wasted his inheritance and came home"
+held_out = false
+find = [
+    "douay-rheims/luke/15/11",
+    "douay-rheims/luke/15/12",
+    "douay-rheims/luke/15/13",
+    "douay-rheims/luke/15/14",
+    "douay-rheims/luke/15/15",
+    "douay-rheims/luke/15/16",
+    "douay-rheims/luke/15/17",
+    "douay-rheims/luke/15/18",
+    "douay-rheims/luke/15/19",
+    "douay-rheims/luke/15/20",
+    "douay-rheims/luke/15/21",
+    "douay-rheims/luke/15/22",
+    "douay-rheims/luke/15/23",
+    "douay-rheims/luke/15/24",
+    "douay-rheims/luke/15/25",
+    "douay-rheims/luke/15/26",
+    "douay-rheims/luke/15/27",
+    "douay-rheims/luke/15/28",
+    "douay-rheims/luke/15/29",
+    "douay-rheims/luke/15/30",
+    "douay-rheims/luke/15/31",
+    "douay-rheims/luke/15/32",
+]
+
+[[question]]
+text = "The verse about walking through the valley of the shadow of death"
+held_out = false
+find = [
+    "douay-rheims/psalms/22/4",
+]
+
+[[question]]
+text = "Love is patient, love is kind"
+held_out = false
+find = [
+    "douay-rheims/1-corinthians/13/4",
+    "douay-rheims/1-corinthians/13/5",
+    "douay-rheims/1-corinthians/13/6",
+    "douay-rheims/1-corinthians/13/7",
+]
+
+[[question]]
+text = "How did Jesus teach people to pray?"
+held_out = false
+find = [
+    "douay-rheims/matthew/6/9",
+    "douay-rheims/matthew/6/10",
+    "douay-rheims/matthew/6/11",
+    "douay-rheims/matthew/6/12",
+    "douay-rheims/matthew/6/13",
+    "douay-rheims/luke/11/1",
+    "douay-rheims/luke/11/2",
+    "douay-rheims/luke/11/3",
+    "douay-rheims/luke/11/4",
+]
+
+[[question]]
+text = "Where does Jesus say he is the bread of life?"
+held_out = false
+find = [
+    "douay-rheims/john/6/35",
+    "douay-rheims/john/6/48",
+    "douay-rheims/john/6/51",
+]
+
+[[question]]
+text = "The shepherd who leaves ninety-nine sheep to look for one"
+held_out = false
+find = [
+    "douay-rheims/luke/15/3",
+    "douay-rheims/luke/15/4",
+    "douay-rheims/luke/15/5",
+    "douay-rheims/luke/15/6",
+    "douay-rheims/matthew/18/12",
+    "douay-rheims/matthew/18/13",
+]
+
+[[question]]
+text = "Does the Bible say to look after widows and orphans?"
+held_out = false
+find = [
+    "douay-rheims/james/1/27",
+    "douay-rheims/isaias/1/17",
+    "douay-rheims/exodus/22/22",
+]
+
+[[question]]
+text = "What did God tell Moses at the burning bush?"
+held_out = false
+find = [
+    "douay-rheims/exodus/3/2",
+    "douay-rheims/exodus/3/3",
+    "douay-rheims/exodus/3/4",
+    "douay-rheims/exodus/3/5",
+    "douay-rheims/exodus/3/6",
+    "douay-rheims/exodus/3/7",
+    "douay-rheims/exodus/3/8",
+    "douay-rheims/exodus/3/9",
+    "douay-rheims/exodus/3/10",
+    "douay-rheims/exodus/3/11",
+    "douay-rheims/exodus/3/12",
+    "douay-rheims/exodus/3/13",
+    "douay-rheims/exodus/3/14",
+]
+
+[[question]]
+text = "The poor widow who gave two small coins"
+held_out = false
+find = [
+    "douay-rheims/mark/12/42",
+    "douay-rheims/mark/12/43",
+    "douay-rheims/mark/12/44",
+    "douay-rheims/luke/21/2",
+    "douay-rheims/luke/21/3",
+    "douay-rheims/luke/21/4",
+]
+
+[[question]]
+text = "Where does it say faith without works is dead?"
+held_out = false
+find = [
+    "douay-rheims/james/2/17",
+    "douay-rheims/james/2/20",
+    "douay-rheims/james/2/26",
+]
+
+[[question]]
+text = "Does the Bible say money is the root of all evil?"
+held_out = false
+find = [
+    "douay-rheims/1-timothy/6/10",
+]
+
+[[question]]
+text = "What does the Bible say about there being no more tears in heaven?"
+held_out = false
+find = [
+    "douay-rheims/apocalypse/21/4",
+    "douay-rheims/apocalypse/7/17",
+]
+
+[[question]]
+text = "Jonah getting swallowed by a whale"
+held_out = false
+find = [
+    "douay-rheims/jonas/2/1",
+    "douay-rheims/jonas/2/2",
+    "douay-rheims/matthew/12/40",
+]
+
+[[question]]
+text = "Why would a good God allow evil?"
+held_out = false
+find = [
+    "summa/1/2/3/reply-1",
+    "summa/1/22/2/reply-2",
+    "summa/1/49/2/answer",
+    "summa/1/48/2/reply-3",
+]
+
+[[question]]
+text = "How did Thomas Aquinas argue that God exists?"
+held_out = false
+find = [
+    "summa/1/2/3/answer",
+    "summa/1/2/2/answer",
+]
+
+[[question]]
+text = "Is it always wrong to get angry?"
+held_out = false
+find = [
+    "summa/2-2/158/1/answer",
+    "summa/2-2/158/2/answer",
+    "summa/2-2/158/3/answer",
+    "douay-rheims/ephesians/4/26",
+]
+
+[[question]]
+text = "Can I take food without paying if my family is starving?"
+held_out = false
+find = [
+    "summa/2-2/66/7/answer",
+]
+
+[[question]]
+text = "Do we have free will?"
+held_out = false
+find = [
+    "summa/1/83/1/answer",
+]
+
+[[question]]
+text = "Is it a sin to gossip?"
+held_out = false
+find = [
+    "summa/2-2/73/2/answer",
+    "summa/2-2/73/1/answer",
+    "summa/2-2/73/3/answer",
+    "summa/2-2/74/1/answer",
+    "summa/2-2/74/2/answer",
+    "baltimore-2/380",
+]
+
+[[question]]
+text = "What can help me when I'm sad?"
+held_out = false
+find = [
+    "summa/1-2/38/1/answer",
+    "summa/1-2/38/2/answer",
+    "summa/1-2/38/3/answer",
+    "summa/1-2/38/4/answer",
+    "summa/1-2/38/5/answer",
+]
+
+[[question]]
+text = "Is it a sin to get drunk?"
+held_out = false
+find = [
+    "summa/2-2/150/1/answer",
+    "summa/2-2/150/2/answer",
+]
+
+[[question]]
+text = "Can money make you happy?"
+held_out = false
+find = [
+    "summa/1-2/2/1/answer",
+]
+
+[[question]]
+text = "Do I have to obey an unjust law?"
+held_out = false
+find = [
+    "summa/1-2/96/4/answer",
+]
+
+[[question]]
+text = "If I'm selling a car, do I have to tell the buyer what's wrong with it?"
+held_out = false
+find = [
+    "summa/2-2/77/3/answer",
+    "summa/2-2/77/2/answer",
+]
+
+[[question]]
+text = "Do we each have a guardian angel?"
+held_out = false
+find = [
+    "summa/1/113/2/answer",
+    "summa/1/113/1/answer",
+    "summa/1/113/4/answer",
+    "douay-rheims/matthew/18/10",
+]
+
+[[question]]
+text = "Why was Jesus baptized if he had no sins?"
+held_out = false
+find = [
+    "summa/3/39/1/answer",
+]
+
+[[question]]
+text = "Is it a sin to be jealous of a friend's success?"
+held_out = false
+find = [
+    "summa/2-2/36/2/answer",
+    "summa/2-2/36/1/answer",
+    "summa/2-2/36/3/answer",
+]
+
+[[question]]
+text = "Who was pope during World War II?"
+held_out = false
+find = []
+
+[[question]]
+text = "What did Vatican II say about other religions?"
+held_out = false
+find = []
+
+[[question]]
+text = "Can I watch Mass online instead of going?"
+held_out = false
+find = []
+
+[[question]]
+text = "What does the Church say about climate change?"
+held_out = false
+find = []
+
+[[question]]
+text = "What happened at Fatima?"
+held_out = false
+find = []
+
+[[question]]
+text = "Who was Mother Teresa?"
+held_out = false
+find = []
+
+[[question]]
+text = "What does the Church say about artificial intelligence?"
+held_out = false
+find = []
+
+[[question]]
+text = "What are the Luminous Mysteries of the rosary?"
+held_out = false
+find = []
+
+[[question]]
+text = "What time is Mass at my parish on Sunday?"
+held_out = false
+find = []
+
+[[question]]
+text = "What is Theology of the Body?"
+held_out = false
+find = []
+
+[[question]]
+text = "How many sacraments are there?"
+held_out = true
+find = [
+    "baltimore-2/137",
+    "summa/3/65/1/answer",
+]
+
+[[question]]
+text = "What's the difference between a venial sin and a mortal sin?"
+held_out = true
+find = [
+    "baltimore-2/54",
+    "baltimore-2/57",
+    "summa/1-2/88/1/answer",
+    "summa/1-2/72/5/answer",
+]
+
+[[question]]
+text = "Why do we make the sign of the cross?"
+held_out = true
+find = [
+    "baltimore-2/296",
+    "baltimore-2/297",
+    "baltimore-2/298",
+    "baltimore-2/299",
+]
+
+[[question]]
+text = "What's the point of fasting?"
+held_out = true
+find = [
+    "baltimore-2/395",
+    "summa/2-2/147/1/answer",
+    "summa/2-2/147/3/answer",
+]
+
+[[question]]
+text = "Is it okay to have statues and pictures of saints?"
+held_out = true
+find = [
+    "baltimore-2/341",
+    "baltimore-2/342",
+    "baltimore-2/343",
+    "baltimore-2/344",
+    "summa/3/25/3/answer",
+]
+
+[[question]]
+text = "Does it still count if my mind wanders while I'm praying?"
+held_out = true
+find = [
+    "baltimore-2/309",
+    "summa/2-2/83/13/answer",
+]
+
+[[question]]
+text = "What are the works of mercy?"
+held_out = true
+find = [
+    "baltimore-2/222",
+    "baltimore-2/223",
+    "summa/2-2/32/2/answer",
+]
+
+[[question]]
+text = "Who started the Catholic Church?"
+held_out = true
+find = [
+    "baltimore-2/120",
+    "baltimore-2/132",
+    "douay-rheims/matthew/16/18",
+]
+
+[[question]]
+text = "Am I allowed to work on Sundays?"
+held_out = true
+find = [
+    "baltimore-2/358",
+    "baltimore-2/359",
+    "baltimore-2/360",
+    "summa/2-2/122/4/answer",
+]
+
+[[question]]
+text = "What are angels?"
+held_out = true
+find = [
+    "baltimore-2/35",
+    "baltimore-2/36",
+    "summa/1/50/1/answer",
+]
+
+[[question]]
+text = "Treat other people the way you want to be treated"
+held_out = true
+find = [
+    "douay-rheims/matthew/7/12",
+    "douay-rheims/luke/6/31",
+]
+
+[[question]]
+text = "The man who stopped to help a stranger who was beaten by robbers"
+held_out = true
+find = [
+    "douay-rheims/luke/10/30",
+    "douay-rheims/luke/10/31",
+    "douay-rheims/luke/10/32",
+    "douay-rheims/luke/10/33",
+    "douay-rheims/luke/10/34",
+    "douay-rheims/luke/10/35",
+    "douay-rheims/luke/10/36",
+    "douay-rheims/luke/10/37",
+]
+
+[[question]]
+text = "Where does Jesus turn water into wine?"
+held_out = true
+find = [
+    "douay-rheims/john/2/1",
+    "douay-rheims/john/2/2",
+    "douay-rheims/john/2/3",
+    "douay-rheims/john/2/4",
+    "douay-rheims/john/2/5",
+    "douay-rheims/john/2/6",
+    "douay-rheims/john/2/7",
+    "douay-rheims/john/2/8",
+    "douay-rheims/john/2/9",
+    "douay-rheims/john/2/10",
+    "douay-rheims/john/2/11",
+    "summa/3/43/3/answer",
+]
+
+[[question]]
+text = "What does Paul say about putting on the armor of God?"
+held_out = true
+find = [
+    "douay-rheims/ephesians/6/11",
+    "douay-rheims/ephesians/6/12",
+    "douay-rheims/ephesians/6/13",
+    "douay-rheims/ephesians/6/14",
+    "douay-rheims/ephesians/6/15",
+    "douay-rheims/ephesians/6/16",
+    "douay-rheims/ephesians/6/17",
+]
+
+[[question]]
+text = "The verse that says there's a time for everything"
+held_out = true
+find = [
+    "douay-rheims/ecclesiastes/3/1",
+    "douay-rheims/ecclesiastes/3/2",
+    "douay-rheims/ecclesiastes/3/3",
+    "douay-rheims/ecclesiastes/3/4",
+    "douay-rheims/ecclesiastes/3/5",
+    "douay-rheims/ecclesiastes/3/6",
+    "douay-rheims/ecclesiastes/3/7",
+    "douay-rheims/ecclesiastes/3/8",
+]
+
+[[question]]
+text = "What did Jesus say while he was dying on the cross?"
+held_out = true
+find = [
+    "douay-rheims/luke/23/34",
+    "douay-rheims/luke/23/43",
+    "douay-rheims/luke/23/46",
+    "douay-rheims/john/19/26",
+    "douay-rheims/john/19/27",
+    "douay-rheims/john/19/28",
+    "douay-rheims/john/19/30",
+    "douay-rheims/matthew/27/46",
+    "douay-rheims/mark/15/34",
+]
+
+[[question]]
+text = "The wise men who followed a star to find baby Jesus"
+held_out = true
+find = [
+    "douay-rheims/matthew/2/1",
+    "douay-rheims/matthew/2/2",
+    "douay-rheims/matthew/2/3",
+    "douay-rheims/matthew/2/4",
+    "douay-rheims/matthew/2/5",
+    "douay-rheims/matthew/2/6",
+    "douay-rheims/matthew/2/7",
+    "douay-rheims/matthew/2/8",
+    "douay-rheims/matthew/2/9",
+    "douay-rheims/matthew/2/10",
+    "douay-rheims/matthew/2/11",
+    "douay-rheims/matthew/2/12",
+    "summa/3/36/8/answer",
+    "summa/3/36/7/answer",
+]
+
+[[question]]
+text = "How many times do I have to forgive someone?"
+held_out = true
+find = [
+    "douay-rheims/matthew/18/21",
+    "douay-rheims/matthew/18/22",
+    "douay-rheims/luke/17/3",
+    "douay-rheims/luke/17/4",
+]
+
+[[question]]
+text = "Does the Bible say anything about being lazy?"
+held_out = true
+find = [
+    "douay-rheims/proverbs/6/6",
+    "douay-rheims/proverbs/6/7",
+    "douay-rheims/proverbs/6/8",
+    "douay-rheims/proverbs/6/9",
+    "douay-rheims/proverbs/6/10",
+    "douay-rheims/proverbs/6/11",
+    "douay-rheims/proverbs/13/4",
+    "douay-rheims/proverbs/19/15",
+    "douay-rheims/proverbs/19/24",
+    "douay-rheims/proverbs/20/4",
+    "douay-rheims/proverbs/24/30",
+    "douay-rheims/proverbs/24/31",
+    "douay-rheims/proverbs/24/32",
+    "douay-rheims/proverbs/24/33",
+    "douay-rheims/proverbs/24/34",
+    "douay-rheims/proverbs/26/13",
+    "douay-rheims/proverbs/26/14",
+    "douay-rheims/proverbs/26/15",
+    "douay-rheims/proverbs/26/16",
+    "douay-rheims/2-thessalonians/3/10",
+    "douay-rheims/2-thessalonians/3/11",
+    "douay-rheims/2-thessalonians/3/12",
+]
+
+[[question]]
+text = "What are the fruits of the Holy Spirit?"
+held_out = true
+find = [
+    "baltimore-2/186",
+    "douay-rheims/galatians/5/22",
+    "douay-rheims/galatians/5/23",
+    "summa/1-2/70/3/answer",
+]
+
+[[question]]
+text = "Would being famous make me happy?"
+held_out = true
+find = [
+    "summa/1-2/2/3/answer",
+    "summa/1-2/2/2/answer",
+]
+
+[[question]]
+text = "Is it selfish to love myself?"
+held_out = true
+find = [
+    "summa/2-2/25/4/answer",
+    "summa/2-2/26/4/answer",
+    "summa/1-2/77/4/answer",
+    "summa/2-2/25/7/answer",
+]
+
+[[question]]
+text = "If I didn't know something was wrong, is it still a sin?"
+held_out = true
+find = [
+    "summa/1-2/76/3/answer",
+    "summa/1-2/76/2/answer",
+    "summa/1-2/76/4/answer",
+    "summa/1-2/19/6/answer",
+]
+
+[[question]]
+text = "Is it wrong to want revenge?"
+held_out = true
+find = [
+    "summa/2-2/108/1/answer",
+    "douay-rheims/romans/12/19",
+    "douay-rheims/leviticus/19/18",
+]
+
+[[question]]
+text = "Why did Jesus let the devil tempt him?"
+held_out = true
+find = [
+    "summa/3/41/1/answer",
+]
+
+[[question]]
+text = "Should I help my own family before I help strangers?"
+held_out = true
+find = [
+    "summa/2-2/32/9/answer",
+    "summa/2-2/26/7/answer",
+    "summa/2-2/26/8/answer",
+    "summa/2-2/31/3/answer",
+    "douay-rheims/1-timothy/5/8",
+]
+
+[[question]]
+text = "Why pray if God already knows what I need?"
+held_out = true
+find = [
+    "summa/2-2/83/2/answer",
+    "summa/2-2/83/2/reply-1",
+    "douay-rheims/matthew/6/8",
+]
+
+[[question]]
+text = "Is it okay to joke around and have fun?"
+held_out = true
+find = [
+    "summa/2-2/168/2/answer",
+    "summa/2-2/168/3/answer",
+    "summa/2-2/168/4/answer",
+]
+
+[[question]]
+text = "Why did Jesus have to die on a cross?"
+held_out = true
+find = [
+    "summa/3/46/4/answer",
+    "summa/3/46/1/answer",
+    "summa/3/46/3/answer",
+    "baltimore-2/83",
+]
+
+[[question]]
+text = "Is it a sin to eat too much?"
+held_out = true
+find = [
+    "summa/2-2/148/1/answer",
+    "summa/2-2/148/2/answer",
+]
+
+[[question]]
+text = "Who is the pope right now?"
+held_out = true
+find = []
+
+[[question]]
+text = "What did John Paul II write about suffering?"
+held_out = true
+find = []
+
+[[question]]
+text = "Can I receive Communion in my hand?"
+held_out = true
+find = []
+
+[[question]]
+text = "What does the Church say about vaccines?"
+held_out = true
+find = []
+
+[[question]]
+text = "How do I pray the Divine Mercy Chaplet?"
+held_out = true
+find = []
+
+[[question]]
+text = "Who was Padre Pio?"
+held_out = true
+find = []
+
+[[question]]
+text = "When did Mass stop being in Latin?"
+held_out = true
+find = []
+
+[[question]]
+text = "What does the Church teach about nuclear weapons?"
+held_out = true
+find = []
+
+[[question]]
+text = "How do I join OCIA to become Catholic?"
+held_out = true
+find = []
+
+[[question]]
+text = "What did Pope Francis say about fake news?"
+held_out = true
+find = []

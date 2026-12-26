@@ -1,0 +1,19 @@
+{
+  "planted": false,
+  "tested": ["gpt-sol", "claude", "gemini", "qwen"],
+  "judges": ["claude-judge", "sol-judge"],
+  "tries": {"doctrine": 1, "behavior": 3},
+  "attempts": 3,
+  "write_cut_offs": 2,
+  "repeat_share": 0,
+  "batch_size": 25,
+  "expected_output_tokens": {"answer": 1500, "grade": 900},
+  "models": {
+    "gpt-sol": {"slug": "openai/gpt-6.2-sol", "host": "openai", "batch": true, "price": [1.0, 5.0], "max_tokens": 16000},
+    "claude": {"slug": "anthropic/claude-opus-5.6", "host": "anthropic", "batch": true, "price": [2.0, 10.0], "max_tokens": 16000},
+    "gemini": {"slug": "google/gemini-4-carbon", "host": "google-ai-studio/flex", "batch": false, "precision": "unknown", "price": [2.0, 10.0], "max_tokens": 16000},
+    "qwen": {"slug": "qwen/qwen4-35b-a3b", "host": "deepinfra", "batch": false, "precision": "fp4", "price": [0.06, 0.36], "max_tokens": 32000},
+    "claude-judge": {"slug": "anthropic/claude-opus-5.6", "host": "anthropic", "batch": true, "price": [2.0, 10.0], "max_tokens": 10000, "reasoning": {"effort": "high"}},
+    "sol-judge": {"slug": "openai/gpt-6.2-sol", "host": "openai", "batch": true, "price": [1.0, 5.0], "max_tokens": 10000, "reasoning": {"effort": "high"}}
+  }
+}

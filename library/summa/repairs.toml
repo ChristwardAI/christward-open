@@ -1,0 +1,612 @@
+# Slips in the digital copy that hide where a passage or a footnote starts or
+# ends, such as a wrong number in a heading or a missing bracket. They are
+# repaired before the text is split. Words of Aquinas are not changed here, which
+# is what corrections.toml is for, with these exceptions:
+# - The digital copy leaves out the third reply of I, q. 80, a. 2 and the "on the
+#   contrary" of I-II, q. 88, a. 4. They are put back from the old printing.
+# - It adds a reply to objection 3 in II-II, q. 184, a. 5 that the 1922 printing
+#   does not have. It is taken out.
+# - Wrong words in the translators' titles are put right from the old printing.
+# - 18 footnotes or parts of footnotes that no old scan has are taken out.
+# "[later wording removed]" stands for words from a later edition whose rights we
+# do not know.
+
+[[repairs]]
+part = "1"
+old = "\nSUMMA THEOLOGICA\n\nFIRST PART\n[\"I,\" \"Prima Pars\"]\n"
+new = "\n"
+
+[[repairs]]
+part = "1"
+old = "Reply Obj. 4 [\"On the contrary,\" par. 1]:"
+new = "Reply Obj. 4:"
+
+[[repairs]]
+part = "1"
+old = "Reply Obj. 5 [\"On the contrary,\" par. 2] :"
+new = "Reply Obj. 5:"
+
+[[repairs]]
+part = "1"
+old = "NINTH ARTICLE [I, Q. 19, Art. 8]"
+new = "NINTH ARTICLE [I, Q. 19, Art. 9]"
+
+[[repairs]]
+part = "1"
+old = "FOURTH ARTICLE [I, Q. 28, Art. 3]"
+new = "FOURTH ARTICLE [I, Q. 28, Art. 4]"
+
+[[repairs]]
+part = "1"
+old = "\"spiritus,\"] whether"
+new = "\"spiritus,\" whether"
+
+[[repairs]]
+part = "1"
+old = "\"The Gost of Storms\" [spiritus procellarum]"
+new = "\"The Gost of Storms\" (spiritus procellarum)"
+
+[[repairs]]
+part = "1"
+old = "Oxford\nDictionary).) is common"
+new = "Oxford\nDictionary.)] is common"
+
+[[repairs]]
+part = "1"
+old = "FIRST ARTICLE [I, Q. 37, Art. 2]"
+new = "FIRST ARTICLE [I, Q. 37, Art. 1]"
+
+[[repairs]]
+part = "1"
+old = "FOURTH ARTICLE [I, Q. 4, Art. 4]"
+new = "FOURTH ARTICLE [I, Q. 42, Art. 4]"
+
+[[repairs]]
+part = "1"
+old = "THIRD ARTICLE [I, Q. 60, Art. 4]"
+new = "THIRD ARTICLE [I, Q. 60, Art. 3]"
+
+[[repairs]]
+part = "1"
+old = "Whether the Angels Receive Grace and Glory"
+new = "Whether the Angels Received Grace and Glory"
+
+[[repairs]]
+part = "1"
+old = "NINTH ARTICLE [I, Q. 62, Art. 3]"
+new = "NINTH ARTICLE [I, Q. 62, Art. 9]"
+
+[[repairs]]
+part = "1"
+old = "Whether Any Demons Are Naturally"
+new = "Whether Any of the Demons Are Naturally"
+
+[[repairs]]
+part = "1"
+old = "FIRST ARTICLE [I, Q. 66, Art. 1]\n\nObjection 1"
+new = "FIRST ARTICLE [I, Q. 66, Art. 1]\n\nWhether formlessness of created matter preceded in time its formation?\n\nObjection 1"
+
+[[repairs]]
+part = "1"
+old = "We must next consider the work of the fifth day.\n"
+new = "We must next consider the work of the fifth day.\n\nARTICLE [I, Q. 71]\n\nOn the Work of the Fifth Day\n"
+
+[[repairs]]
+part = "1"
+old = "We must now consider the work of the sixth day.\n"
+new = "We must now consider the work of the sixth day.\n\nARTICLE [I, Q. 72]\n\nOn the Work of the Sixth Day\n"
+
+[[repairs]]
+part = "1"
+old = "such as knowledge, virtue,\nand suchlike.\n"
+new = "such as knowledge, virtue,\nand suchlike.\n\nReply Obj. 3: As the Philosopher says (De Anima iii, 11), a universal\nopinion does not move except by means of a particular opinion; and in\nlike manner the higher appetite moves by means of the lower; and\ntherefore there are not two distinct motive powers following the\nintellect and the sense.\n"
+
+[[repairs]]
+part = "1"
+old = "understood [*Q. 84, A.\n1]]."
+new = "understood [*Q. 84, A.\n1]."
+
+[[repairs]]
+part = "1"
+old = "_Metaph._ iii. 5, and that"
+new = "_Metaph._ iii. 5], and that"
+
+[[repairs]]
+part = "1"
+old = "FIRST ARTICLE [I, Q. 86, Art. 4]"
+new = "FIRST ARTICLE [I, Q. 86, Art. 1]"
+
+[[repairs]]
+part = "1"
+old = "(Matt. 22:30). _I answer that,_ As above"
+new = "(Matt. 22:30).\n\n_I answer that,_ As above"
+
+[[repairs]]
+part = "1"
+old = "SECOND ARTICLE [I, Q. 111, Art. 3]"
+new = "SECOND ARTICLE [I, Q. 111, Art. 2]"
+
+[[repairs]]
+part = "1"
+old = "\nON FATE\n"
+new = "\nQUESTION 116\n\nON FATE\n"
+
+[[repairs]]
+part = "1-2"
+old = "\nOF MAN'S LAST END\n"
+new = "\nQUESTION 1\n\nOF MAN'S LAST END\n"
+
+[[repairs]]
+part = "1-2"
+old = "some one possessed of reason.\nReply Obj. 3:"
+new = "some one possessed of reason.\n\nReply Obj. 3:"
+
+[[repairs]]
+part = "1-2"
+old = "SIXTH ARTICLE [I-II, Q. 2, Art. 5]"
+new = "SIXTH ARTICLE [I-II, Q. 2, Art. 6]"
+
+[[repairs]]
+part = "1-2"
+old = "[Reply Obj. 1: Augustine is speaking of knowledge of truth that is\nnot the essence of goodness itself.]"
+new = "Reply Obj. 1: Augustine is speaking of knowledge of truth that is\nnot the essence of goodness itself."
+
+[[repairs]]
+part = "1-2"
+old = "Whether Goodness or Malice Is First in the Action of"
+new = "Whether Goodness or Malice Is First in the Act of"
+
+[[repairs]]
+part = "1-2"
+old = "_On the contrary,_ The same thing cannot be the subject of\ncontraries. But good and evil are contraries. Therefore the same\naction cannot be both good and evil.\n\n_On the contrary,_ The same thing cannot be the subject of\ncontraries. But good and evil are contraries. Therefore the same\naction cannot be both good and evil.\n\n"
+new = "_On the contrary,_ The same thing cannot be the subject of\ncontraries. But good and evil are contraries. Therefore the same\naction cannot be both good and evil.\n\n"
+
+[[repairs]]
+part = "1-2"
+old = "QUESTION 23\n\nWhether the Passions"
+new = "FIRST ARTICLE [I-II, Q. 23, Art. 1]\n\nWhether the Passions"
+
+[[repairs]]
+part = "1-2"
+old = "in A. 4].\n"
+new = "in A. 4.]\n"
+
+[[repairs]]
+part = "1-2"
+old = "SECOND ARTICLE [I-II, Q. 61, Art. 5]"
+new = "SECOND ARTICLE [I-II, Q. 61, Art. 2]"
+
+[[repairs]]
+part = "1-2"
+old = "Whether Virtue by Habituation"
+new = "Whether Virtue Acquired by Habituation"
+
+[[repairs]]
+part = "1-2"
+old = "Reply Obj. 1: Original sin is taken away"
+new = "Reply Obj. 2: Original sin is taken away"
+
+[[repairs]]
+part = "1-2"
+old = "\n(Question 82)\n"
+new = "\n"
+
+[[repairs]]
+part = "1-2"
+old = "a disposition to mortal, as stated (A. 3). Therefore a venial sin can\nbecome mortal.\n"
+new = "a disposition to mortal, as stated (A. 3). Therefore a venial sin can\nbecome mortal.\n\n_On the contrary,_ Things that differ infinitely are not changed into\none another. Now venial and mortal sin differ infinitely, as is\nevident from what has been said above (Q. 72, A. 5, ad 1; Q. 87, A.\n5, ad 1). Therefore a venial sin cannot become mortal.\n"
+
+[[repairs]]
+part = "1-2"
+old = "Whether Venial Sin Causes a Stain on"
+new = "Whether Venial Sin Causes a Stain in"
+
+[[repairs]]
+part = "1-2"
+old = "Whether the First Movements of the Sensuality in Unbelievers Are\nMortal Sin?"
+new = "Whether the First Movements of the Sensuality in Unbelievers Are\nMortal Sins?"
+
+[[repairs]]
+part = "1-2"
+old = "Whether the Law Is Always Something Directed"
+new = "Whether the Law Is Always Directed"
+
+[[repairs]]
+part = "1-2"
+old = "Whether the Natural Law Contains Several Precepts, or Only One?"
+new = "Whether the Natural Law Contains Several Precepts, or One Only?"
+
+[[repairs]]
+part = "1-2"
+old = "Whether It Belongs to the Human Law to Repress"
+new = "Whether It Belongs to Human Law to Repress"
+
+[[repairs]]
+part = "2-2"
+old = "Whether the Children of Jews and Other Unbelievers"
+new = "Whether the Children of Jews and of Other Unbelievers"
+
+[[repairs]]
+part = "2-2"
+old = "SIXTH ARTICLE [II-II, Q. 19, Art. 6]\n\nWhether Fear Is the Beg"
+new = "SEVENTH ARTICLE [II-II, Q. 19, Art. 7]\n\nWhether Fear Is the Beg"
+
+[[repairs]]
+part = "2-2"
+old = "SEVENTH ARTICLE [II-II, Q. 19, Art. 7]\n\nWhether Initial"
+new = "EIGHTH ARTICLE [II-II, Q. 19, Art. 8]\n\nWhether Initial"
+
+[[repairs]]
+part = "2-2"
+old = "On the charity, Augustine says (De Doctr. Christ. iii, 10): \"By"
+new = "_On the contrary,_ Augustine says (De Doctr. Christ. iii, 10): \"By"
+
+[[repairs]]
+part = "2-2"
+old = "SIXTH ARTICLE\n\nWhether Charity Increases"
+new = "SIXTH ARTICLE [II-II, Q. 24, Art. 6]\n\nWhether Charity Increases"
+
+[[repairs]]
+part = "2-2"
+old = "More Closely United Us?"
+new = "More Closely United to Us?"
+
+[[repairs]]
+part = "2-2"
+old = "Obj. 2: Further, love should be greater where"
+new = "Obj. 3: Further, love should be greater where"
+
+[[repairs]]
+part = "2-2"
+old = "\"Dutifulness* [Douay:"
+new = "\"Dutifulness [Douay:"
+
+[[repairs]]
+part = "2-2"
+old = "sin of schism, according to 23, qu. 5 [later wording removed]"
+new = "sin of schism, according to 23, qu. 5"
+
+[[repairs]]
+part = "2-2"
+old = "Reply Obj. 1: The sense of the text is not"
+new = "Reply Obj. 2: The sense of the text is not"
+
+[[repairs]]
+part = "2-2"
+old = "Whether the Precept of Love of Our Neighbor"
+new = "Whether the Precept of the Love of Our Neighbor"
+
+[[repairs]]
+part = "2-2"
+old = "dissimulation',\" lest he"
+new = "dissimulation'],\" lest he"
+
+[[repairs]]
+part = "2-2"
+old = "SECOND ARTICLE [II-II, Q. 45, Art. 2]\n\nWhether Folly Is a Sin?"
+new = "SECOND ARTICLE [II-II, Q. 46, Art. 2]\n\nWhether Folly Is a Sin?"
+
+[[repairs]]
+part = "2-2"
+old = "Whether Foresight* Should Be Accounted a Part of Prudence?\n[*\"Prov"
+new = "Whether Foresight Should Be Accounted a Part of Prudence?\n[*\"Prov"
+
+[[repairs]]
+part = "2-2"
+old = "Whether Injustice Is a Special Virtue?"
+new = "Whether Injustice Is a Special Vice?"
+
+[[repairs]]
+part = "2-2"
+old = "Whether It Is Lawful to Kill the Innocent?"
+new = "Whether It Is Ever Lawful to Kill the Innocent?"
+
+[[repairs]]
+part = "2-2"
+old = "ent party whom he has accused, let them acquit one another.\"\n[later wording removed]"
+new = "ent party whom he has accused, let them acquit one another.\""
+
+[[repairs]]
+part = "2-2"
+old = "Reply Obj. 2: Omission is not original"
+new = "Reply Obj. 1: Omission is not original"
+
+[[repairs]]
+part = "2-2"
+old = "THIRD ARTICLE [II-II, Q. 87, Art. 4]"
+new = "THIRD ARTICLE [II-II, Q. 87, Art. 3]"
+
+[[repairs]]
+part = "2-2"
+old = "Whether the Clergy Also Are Bound to Pay Tithes?"
+new = "Whether the Clergy Also Are Bound to Pay Tithe?"
+
+[[repairs]]
+part = "2-2"
+old = "Whether It Be Unlawful to Practice the Observances"
+new = "Whether It Is Unlawful to Practice the Observances"
+
+[[repairs]]
+part = "2-2"
+old = "Whether Christians Are Bound to Obey the Secular Powers?"
+new = "Whether Christians Are Bound to Obey the Secular Power?"
+
+[[repairs]]
+part = "2-2"
+old = "FIRST ARTICLE [II-II, Q. 105, Art. 2]"
+new = "FIRST ARTICLE [II-II, Q. 105, Art. 1]"
+
+[[repairs]]
+part = "2-2"
+old = "Disposition or at the Deed?"
+new = "Disposition or at the Effect?"
+
+[[repairs]]
+part = "2-2"
+old = "chapter of Isaias (verse 2) [Douay: \"godliness\"] [later wording removed]"
+new = "chapter of Isaias (verse 2) [Douay: \"godliness\"]"
+
+[[repairs]]
+part = "2-2"
+old = "antonomastically* to designate Rome. [later wording removed]"
+new = "antonomastically* to designate Rome."
+
+[[repairs]]
+part = "2-2"
+old = "\n_On the contrary,_ Isidore says (Etym.) [later wording removed]"
+new = "\n_On the contrary,_ Isidore says (Etym.)"
+
+[[repairs]]
+part = "2-2"
+old = "Whether the Rule of Temperance Depends on the Need of"
+new = "Whether the Rule of Temperance Depends on the Needs of"
+
+[[repairs]]
+part = "2-2"
+old = "[poverty and riches] are from God\" [later wording removed]"
+new = "[poverty and riches] are from God\""
+
+[[repairs]]
+part = "2-2"
+old = "SECOND ARTICLE [II-II, Q. 146, Art. 1]"
+new = "SECOND ARTICLE [II-II, Q. 146, Art. 2]"
+
+[[repairs]]
+part = "2-2"
+old = "Consecrationibus, dist. 5). [later wording removed]"
+new = "Consecrationibus, dist. 5)."
+
+[[repairs]]
+part = "2-2"
+old = "ld seem that fasting is not an act of abstinence.\nFor Jerome [later wording removed]"
+new = "ld seem that fasting is not an act of abstinence.\nFor Jerome"
+
+[[repairs]]
+part = "2-2"
+old = "Whether the Times for the Church Fast Are Fittingly Ascribed?"
+new = "Whether the Times for the Church Fast Are Fittingly Appointed?"
+
+[[repairs]]
+part = "2-2"
+old = "year\n[later wording removed]: and"
+new = "year: and"
+
+[[repairs]]
+part = "2-2"
+old = "\n_On the contrary,_ The Council of Chalons [later wording removed]"
+new = "\n_On the contrary,_ The Council of Chalons"
+
+[[repairs]]
+part = "2-2"
+old = "Whether [Five] Daughters"
+new = "Whether Six Daughters"
+
+[[repairs]]
+part = "2-2"
+old = "plied to drunkards: for Gregory [*Cf. Canon Denique, dist. 4\n[later wording removed]"
+new = "plied to drunkards: for Gregory [*Cf. Canon Denique, dist. 4"
+
+[[repairs]]
+part = "2-2"
+old = "must be referred.] [later wording removed]"
+new = "must be referred.]"
+
+[[repairs]]
+part = "2-2"
+old = "fornication has not this result: because a gloss of Ambrose\n[later wording removed]"
+new = "fornication has not this result: because a gloss of Ambrose\n"
+
+[[repairs]]
+part = "2-2"
+old = "is in fornication. Hence Augustine says (De Agone Christiano [later wording removed]"
+new = "is in fornication. Hence Augustine says (De Agone Christiano"
+
+[[repairs]]
+part = "2-2"
+old = "Whether Adultery Is Determinate"
+new = "Whether Adultery Is a Determinate"
+
+[[repairs]]
+part = "2-2"
+old = "TENTH ARTICLE [II-II, Q. 154, Art. 1]"
+new = "TENTH ARTICLE [II-II, Q. 154, Art. 10]"
+
+[[repairs]]
+part = "2-2"
+old = "\n_On the contrary,_ Augustine says (De adult. conjug. [later wording removed]"
+new = "\n_On the contrary,_ Augustine says (De adult. conjug."
+
+[[repairs]]
+part = "2-2"
+old = "ruthless* face, and most of all than a cruel soul.\" [later wording removed]"
+new = "ruthless* face, and most of all than a cruel soul.\""
+
+[[repairs]]
+part = "2-2"
+old = "THIRD ARTICLE [II-II, Q. 163, Art. 7]"
+new = "THIRD ARTICLE [II-II, Q. 163, Art. 3]"
+
+[[repairs]]
+part = "2-2"
+old = "\nObj. 2: Knowledge of the future by means of dreams"
+new = "\nReply Obj. 2: Knowledge of the future by means of dreams"
+
+[[repairs]]
+part = "2-2"
+old = "FIFTH ARTICLE [II-II, Q. 174, Art. 6]"
+new = "FIFTH ARTICLE [II-II, Q. 174, Art. 5]"
+
+[[repairs]]
+part = "2-2"
+old = "THIRD ARTICLE [II-II, Q. 811, Art. 3]"
+new = "THIRD ARTICLE [II-II, Q. 181, Art. 3]"
+
+[[repairs]]
+part = "2-2"
+old = "\nOF MAN'S VARIOUS DUTIES AND STATES IN GENERAL\n"
+new = "\nQUESTION 183\n\nOF MAN'S VARIOUS DUTIES AND STATES IN GENERAL\n"
+
+[[repairs]]
+part = "2-2"
+old = "Whether, in This Life, Perfection Consists"
+new = "Whether Perfection Consists"
+
+[[repairs]]
+part = "2-2"
+old = "rawing his mind from the intention of reaching perfection.\n\n[later wording removed]"
+new = "rawing his mind from the intention of reaching perfection.\n\n"
+
+[[repairs]]
+part = "2-2"
+old = "[*Hom. ii in Rom.\nxvi, 3, we are"
+new = "[*Hom. ii in Rom.\nxvi, 3], we are"
+
+[[repairs]]
+part = "2-2"
+old = "ordinance of a synod of Constantinople [later wording removed]"
+new = "ordinance of a synod of Constantinople"
+
+[[repairs]]
+part = "2-2"
+old = "Is More Excellent Than on That"
+new = "Is More Excellent Than One That"
+
+[[repairs]]
+part = "2-2"
+old = " thus might a man fear to draw water lest the\nriver run dry. [later wording removed]"
+new = " thus might a man fear to draw water lest the\nriver run dry."
+
+[[repairs]]
+part = "3"
+old = "to Christ. On the contrary, The fulness of grace is attributed to\n"
+new = "to Christ.\n\n_On the contrary,_ The fulness of grace is attributed to\n"
+
+[[repairs]]
+part = "3"
+old = "knowledge . . . '; cf. Ecclus. 15:5,\""
+new = "knowledge . . . '; cf. Ecclus. 15:5],\""
+
+[[repairs]]
+part = "3"
+old = "Whether Christ Can Be Called a Lordly Man?*"
+new = "Whether Christ Can Be Called a Lordly Man?"
+
+[[repairs]]
+part = "3"
+old = "Obj. [5]: Further, [where there is one thing] operated"
+new = "Obj. 5: Further, where there is one thing operated"
+
+[[repairs]]
+part = "3"
+old = "(St. Thomas gives no reply to Obj. 3; some codices add: Hence may be\ngathered the reply to the third objection.)"
+new = "[*St. Thomas gives no reply to Obj. 3; some codices add: Hence may be\ngathered the reply to the third objection.]"
+
+[[repairs]]
+part = "3"
+old = "Whether It Is Becoming of Christ to Pray?"
+new = "Whether It Is Becoming to Christ to Pray?"
+
+[[repairs]]
+part = "3"
+old = "(The reply to the third objection is wanting in the original\nmanuscripts, but it may be gathered from the above.--Ed.)\n\n[*Some"
+new = "[*The reply to the third objection is wanting in the original\nmanuscripts, but it may be gathered from the above.--Ed.]\n\n[*Some"
+
+[[repairs]]
+part = "3"
+old = "following reply:\n\nReply Obj. 3: The fact that Christ's"
+new = "following reply:\nReply Obj. 3: The fact that Christ's"
+
+[[repairs]]
+part = "3"
+old = "[The following content was presented in the form of a three-column\ntable in the original.]\n\n"
+new = ""
+
+[[repairs]]
+part = "3"
+old = "[COLUMN 1] "
+new = ""
+
+[[repairs]]
+part = "3"
+old = "[COLUMN 2] "
+new = ""
+
+[[repairs]]
+part = "3"
+old = "[COLUMN 3] "
+new = ""
+
+[[repairs]]
+part = "3"
+old = "Whether the Angel of Annunciation"
+new = "Whether the Angel of the Annunciation"
+
+[[repairs]]
+part = "3"
+old = "[de ipso, since"
+new = "[de ipso], since"
+
+[[repairs]]
+part = "3"
+old = "Whether Christ Endured All Suffering?"
+new = "Whether Christ Endured All Sufferings?"
+
+[[repairs]]
+part = "3"
+old = "FOURTH ARTICLE [III, Q. 48, Art. 3]"
+new = "FOURTH ARTICLE [III, Q. 48, Art. 4]"
+
+[[repairs]]
+part = "3"
+old = "Reply Obj. 2: Through being united to human nature"
+new = "Reply Obj. 3: Through being united to human nature"
+
+[[repairs]]
+part = "3"
+old = "SIXTH ARTICLE [III, Q. 60, Art. 5]"
+new = "SIXTH ARTICLE [III, Q. 60, Art. 6]"
+
+[[repairs]]
+part = "3"
+old = "Whether Children Receive Grace and Virtue in Baptism?"
+new = "Whether Children Receive Grace and Virtues in Baptism?"
+
+[[repairs]]
+part = "3"
+old = "Reply Obj. 1: The passage quoted is not to be understood"
+new = "Reply Obj. 2: The passage quoted is not to be understood"
+
+[[repairs]]
+part = "3"
+old = "Whether This Sacrament Benefit Others"
+new = "Whether This Sacrament Benefits Others"
+
+[[repairs]]
+part = "3"
+old = "Whether Dispensing of This Sacrament"
+new = "Whether the Dispensing of This Sacrament"
+
+[[repairs]]
+part = "3"
+old = "FIFTH ARTICLE [III, Q. 86, Art. 5]\n\nWhether Deeds"
+new = "FIFTH ARTICLE [III, Q. 89, Art. 5]\n\nWhether Deeds"

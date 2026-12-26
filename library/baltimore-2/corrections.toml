@@ -1,0 +1,242 @@
+# Places where the digital copy differs from the old printing, which wins.
+# "page" is the printed page that shows the new words.
+# "[later wording removed]" marks words from a later reprint. We don't know who
+# holds rights in them, so they are not kept here or in source/.
+
+[[corrections]]
+passage = "3"
+field = "question"
+old = "man"
+new = "Man"
+page = 5
+
+[[corrections]]
+passage = "44"
+field = "answer"
+old = "on account of their sin, lost"
+new = "on account of their sin lost"
+page = 10
+
+[[corrections]]
+passage = "54"
+field = "answer"
+old = "offense"
+new = "offence"
+page = 12
+
+[[corrections]]
+passage = "57"
+field = "answer"
+old = "a slight offense"
+new = "a slight offence"
+page = 12
+
+[[corrections]]
+passage = "57"
+field = "answer"
+old = "an offense"
+new = "an offence"
+page = 12
+
+[[corrections]]
+passage = "75"
+field = "answer"
+old = "over nineteen"
+new = "nearly nineteen"
+page = 15
+
+[[corrections]]
+passage = "85"
+field = "question"
+old = "Where did"
+new = "Whither did"
+page = 16
+
+[[corrections]]
+passage = "92"
+field = "answer"
+old = "right hand"
+new = "right-hand"
+page = 17
+
+[[corrections]]
+passage = "93"
+field = "question"
+old = "Of God"
+new = "of God"
+page = 17
+
+[[corrections]]
+passage = "96"
+field = "answer"
+old = "as They are"
+new = "as they are"
+page = 17
+
+[[corrections]]
+passage = "122"
+field = "answer"
+old = "authority infallibility"
+new = "authority, infallibility"
+page = 21
+
+[[corrections]]
+passage = "127"
+field = "question"
+old = "fullness"
+new = "fulness"
+page = 21
+
+[[corrections]]
+passage = "127"
+field = "answer"
+old = "fullness"
+new = "fulness"
+page = 21
+
+[[corrections]]
+passage = "171"
+field = "answer"
+old = "practice"
+new = "practise"
+page = 27
+
+[[corrections]]
+passage = "177"
+field = "answer"
+old = "Piety and"
+new = "Piety, and"
+page = 28
+
+[[corrections]]
+passage = "201"
+field = "answer"
+old = "offense"
+new = "offence"
+page = 32
+
+[[corrections]]
+passage = "211"
+field = "answer"
+old = "our selves"
+new = "ourselves"
+page = 34
+
+[[corrections]]
+passage = "216"
+field = "question"
+old = "offense"
+new = "offence"
+page = 34
+
+[[corrections]]
+passage = "216"
+field = "answer"
+old = "offense"
+new = "offence"
+page = 34
+
+[[corrections]]
+passage = "224"
+field = "answer"
+old = "me, Father;"
+new = "me, father;"
+page = 36
+
+[[corrections]]
+passage = "224"
+field = "answer"
+old = "you, Father,"
+new = "you, father,"
+page = 36
+
+[[corrections]]
+passage = "254"
+field = "answer"
+old = "[later wording removed]"
+new = "and to be fasting from midnight."
+page = 40
+
+[[corrections]]
+passage = "256"
+field = "answer"
+old = "[later wording removed]"
+new = "lively faith, of firm hope, and ardent love."
+page = 41
+
+[[corrections]]
+passage = "257"
+field = "answer"
+old = "[later wording removed]"
+new = "the abstaining from midnight from everything which is taken as food or drink."
+page = 41
+
+[[corrections]]
+passage = "258"
+field = "answer"
+old = "[later wording removed]"
+new = "fasting."
+page = 41
+
+[[corrections]]
+passage = "267"
+field = "answer"
+old = "3d, To satisfy"
+new = "3d, to satisfy"
+page = 42
+
+[[corrections]]
+passage = "286"
+field = "question"
+old = "matrimony"
+new = "Matrimony"
+page = 45
+
+[[corrections]]
+passage = "313"
+field = "answer"
+old = "these ten."
+new = "these ten:"
+page = 50
+
+[[corrections]]
+passage = "319"
+field = "answer"
+old = "fortunetellers and"
+new = "fortune-tellers, and"
+page = 51
+
+[[corrections]]
+passage = "349"
+field = "answer"
+old = "swear to, be"
+new = "swear to be"
+page = 56
+
+[[corrections]]
+passage = "351"
+field = "question"
+old = "fulfill"
+new = "fulfil"
+page = 56
+
+[[corrections]]
+passage = "351"
+field = "answer"
+old = "fulfill"
+new = "fulfil"
+page = 56
+
+[[corrections]]
+passage = "371"
+field = "answer"
+old = "sixth commandment"
+new = "sixth Commandment"
+page = 58
+
+[[corrections]]
+passage = "402"
+field = "answer"
+old = "the church and"
+new = "the Church and"
+page = 63

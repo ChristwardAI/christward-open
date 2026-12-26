@@ -1,0 +1,57 @@
+id = "summa"
+title = "The \"Summa Theologica\" of St. Thomas Aquinas"
+short_title = "Summa Theologica"
+author = "St. Thomas Aquinas (1265 to 1273)"
+translator = "Fathers of the English Dominican Province"
+language = "en"
+kind = "theologian"
+coverage = "Parts I, I-II, II-II and III: 512 questions and 2,669 articles, with the translators' footnotes kept as separate passages. The Supplement, which was put together after Aquinas died, is left out."
+caution = "This is the work of a theologian, not a statement of Church teaching. An objection is a view that Aquinas goes on to answer, so never quote one as his. Some passages differ from what the Church has since taught, and some speak harshly of Jews, heretics, women and enslaved people. A passage without a note has not necessarily been checked against current teaching."
+
+[edition]
+publisher = "Burns Oates & Washbourne, London (some volumes R. & T. Washbourne)"
+date = "1916 to 1929"
+date_note = "Eighteen volumes, most in the second and revised edition. README.md lists the printing and date of each one, and the other printings compared."
+scan_url = [
+    "https://archive.org/details/summatheologicao011thom",
+    "https://archive.org/details/summatheologi02thom",
+    "https://archive.org/details/summatheologi03thom",
+    "https://archive.org/details/summatheologi04thom",
+    "https://archive.org/details/summatheologi05thom",
+    "https://archive.org/details/summatheologicao0006thom",
+    "https://archive.org/details/summatheologicao0007thom",
+    "https://archive.org/details/summatheologicao0008fath",
+    "https://archive.org/details/summatheologi09thom",
+    "https://archive.org/details/summatheologicao0010thom",
+    "https://archive.org/details/summatheologicao0011thom",
+    "https://archive.org/details/summatheologicao0012thom",
+    "https://archive.org/details/summatheologicao0013thom",
+    "https://archive.org/details/summatheologicao0000thom_v3w8",
+    "https://archive.org/details/summatheologicao0015taqu",
+    "https://archive.org/details/bwb_KR-444-542",
+    "https://archive.org/details/summatheologica17thomuoft",
+    "https://archive.org/details/summatheologi18thom",
+]
+
+[digital_copy]
+provider = "Project Gutenberg, eBooks 17611, 17897, 18755 and 19950"
+url = [
+    "https://www.gutenberg.org/ebooks/17611",
+    "https://www.gutenberg.org/ebooks/17897",
+    "https://www.gutenberg.org/ebooks/18755",
+    "https://www.gutenberg.org/ebooks/19950",
+]
+downloaded_on = 2026-12-24
+sha256 = [
+    "c9443221a31768991db4bbe37e6ed035b278143a6728af64dc8ba0cf8e79154d",
+    "9722b299e1a91c43f989a282ebd857c92fdde442611035cba002f94b817c2be0",
+    "eeea1030b31e6c5d4b6fb7522770f108902d704cb2eee56bae1b10b1afa57b6f",
+    "4adb238f7c98be1c4c7d71275d29d479d923d2c447d16a692365c79ada81cdb5",
+]
+transcriber = "Sandra K. Perry, with corrections and additions by David McClamrock"
+changes = "Kept only the text of each part, without the transcriber's introduction, and changed the line endings and trailing spaces. Slips that hide where a passage starts, and wrong words in titles, are put right by repairs.toml before the text is split. The fingerprints are of the whole files as downloaded, one for each part, which are not kept here, so no test checks them."
+
+[rights]
+status = "public-domain"
+country = "United States"
+reason = "Aquinas died in 1274. The translation was published in London in volumes from 1911 on, and works published in 1930 or earlier are in the public domain. The digital copy follows an American edition of 1947 with changes whose rights are unchecked, so its words were compared with London printings from before 1931. Where no old printing we could read supports the digital copy, the old words are used, and corrections.toml shows each place. README.md lists the few exceptions. Punctuation, capitals, American spelling and the style of references were not compared and stay as in the digital copy. Other countries have not been checked."

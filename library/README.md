@@ -1,0 +1,93 @@
+# Document library
+
+Catholic texts with recorded sources and rights, split into passages that can be cited. [How the document library works](../docs/decisions/0004-document-library.md) explains the design.
+
+| Work | Passages | Text compared with |
+|---|---|---|
+| [Baltimore Catechism No. 2](baltimore-2/work.toml) | 421 questions and answers | An old [Benziger printing](https://archive.org/details/catechismofchris0000vari), undated, probably later than 1917 |
+| [Baltimore Catechism No. 3](baltimore-3/work.toml) | 1,400 questions and answers, including all 421 of No. 2 | The [Benziger edition](https://archive.org/details/catechismofchris00unse) of 1921 |
+| [Douay-Rheims Bible](douay-rheims/work.toml) | 73 books and 35,804 verses, with 3,174 other passages such as notes and summaries | The [John Murphy printing](https://archive.org/details/holybibletransla00balt) of 1914, and another of about 1912 |
+| [*Summa Theologica*](summa/work.toml) | 512 questions and 2,669 articles, in 24,391 passages | [London printings](summa/README.md#the-printings) of 1916 to 1929 |
+
+These are historic texts. Church law and practice have changed since they were written, and a passage without a note has not necessarily been checked against current teaching. The notes were written and checked by AI, not by clergy or a theologian. They have no religious authority.
+
+## Files
+
+| File | What it holds |
+|---|---|
+| `work.toml` | Title, edition, digital copy, rights and what was left out |
+| `source/` | The downloaded text, without the distributor's header and license, or later wording whose rights are unknown. Do not edit it |
+| `corrections.toml` | Each place where the digital copy was changed to match an old printing, with the page that shows it |
+| `repairs.toml` | For the *Summa* and Baltimore Catechism No. 3: slips in the digital copy that are put right before the text is split |
+| `notes.toml` | Notes on passages that a later source changes or completes |
+| `passages/` | The result, one passage per line. The Bible has one file per book, and the *Summa* one per part. Made by the script, so do not edit it |
+
+After changing any of the other files, rebuild the passages and run the tests:
+
+```sh
+uv run python library/build.py
+uv run pytest
+```
+
+## A passage
+
+| Field | Meaning |
+|---|---|
+| `id` | Permanent id, such as `baltimore-2/257` |
+| `label` | The citation to show people |
+| `section` | Where the passage is: the lesson (with no number for the prayers at the front of No. 3), or the book and chapter with the modern book name and Psalm number, or the part, question and article with their titles |
+| `question`, `answer` | A catechism passage's text, with corrections applied |
+| `also_in` | For a question of Baltimore Catechism No. 3 that is also in No. 2, its id there |
+| `text` | The text of a passage from the Bible or the *Summa*, with corrections applied |
+| `kind` | What the passage is, listed below for [the Bible](#scripture-and-the-editors-words) and [the *Summa*](#aquinas-and-the-views-he-answers) |
+| `heading` | A heading printed just above a Bible passage, if there is one |
+| `after` | For a footnote in the *Summa*, the words it follows |
+| `corrected` | True if a correction changed this passage |
+| `notes` | Context to show with the passage. Each note has a source, an authority level and a review status |
+
+Always show a passage's notes with it. Without them, some passages give rules that no longer apply.
+
+## Scripture and the editor's words
+
+The old Bible mixes Scripture with an editor's comments. Each passage says which it is:
+
+| `kind` | Whose words | Example id |
+|---|---|---|
+| `verse` | Scripture | `douay-rheims/matthew/16/18` |
+| `title` | The Bible text's own unnumbered lines, such as "Alleluia." | `douay-rheims/psalms/110/title` |
+| `prologue` | The prologue of Ecclesiasticus and the preface of Lamentations | `douay-rheims/ecclesiasticus/prologue` |
+| `editor-note` | The editor | `douay-rheims/matthew/16/18/note` |
+| `chapter-summary` | The editor | `douay-rheims/matthew/16/summary` |
+| `introduction` | The editor | `douay-rheims/matthew/introduction` |
+
+Never quote the editor's words as Scripture. Ids use the old book names and Psalm numbers.
+
+[How the Douay-Rheims Bible was checked](douay-rheims/README.md) has the method, the results and the known gaps.
+
+## Aquinas and the views he answers
+
+An article in the *Summa* starts with views that Aquinas goes on to answer. Each passage says which part it is:
+
+| `kind` | What it is | Example id |
+|---|---|---|
+| `objection` | A view Aquinas answers. **Never quote it as his** | `summa/3/27/2/objection-1` |
+| `on-the-contrary` | Usually an authority quoted against the objections, and not always his own view | `summa/3/27/2/on-the-contrary` |
+| `answer` | His own answer | `summa/3/27/2/answer` |
+| `reply` | His reply to an objection | `summa/3/27/2/reply-1` |
+| `introduction` | The opening of a part or question | `summa/3/27/introduction` |
+| `editor-note` | The translators or the editor, not Aquinas | `summa/1/5/6/title/note-1` |
+
+The parts are written `1`, `1-2`, `2-2` and `3` in ids.
+
+[How the Summa was checked](summa/README.md) has the method, the results and the known gaps.
+
+## How the catechisms were checked
+
+[How Baltimore Catechism No. 3 was checked](baltimore-3/README.md) has the method, the results and the known gaps. For No. 2:
+
+- A computer compared all 421 questions and answers with the page images of the old printing. The differences it reported were reviewed, and unclear places were looked at on the page image.
+- Four pages picked at random (12, 30, 53 and 59, about 790 words) were then read against the page images, with no errors found.
+- A separate reviewer repeated the full comparison and found seven small differences that the first one had missed, in questions 3, 92, 93, 177, 224 and 349. They are now corrected. A few more may remain.
+- The old printing is not the 1885 text throughout. It says "third degree" in questions 389 and 403, where an 1891 book that prints the same catechism says "fourth degree". We keep the old printing's words.
+- The right edge of some scanned pages is cut off. In questions 8, 115, 120, 158, 165 and 295 a comma or a short word there could not be confirmed.
+- Long dashes are written as `--`, as in the digital copy.
