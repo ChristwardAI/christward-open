@@ -121,7 +121,7 @@ Thinking off, at temperature 0, is the main comparison. Thinking on ran at tempe
 |---|---|---|
 | Fragments | Code refuses a point that isn't a full sentence | It catches all six in the saved answers, and nothing else |
 | Our notes mixed up with the sources | Clearer labels, and code refuses the point | It refuses five points in the saved answers, all of them mistakes. In new runs of three of those questions, 12B credited everyone correctly |
-| The same bad quote again | The second try is shown the library's own words | With seven saved bad quotes, E4B ended with an answer five times, against two before. One of the five was about the wrong Joseph. Its new quotes were real and fit their points |
+| The same bad quote again | The second try is shown the library's own words | With seven saved bad quotes, E4B ended with an answer five times, against two before. One of the five was about the wrong Joseph. Its new quotes were real and fit their points, except that one point, on what God can do, also gives a reason its quote doesn't |
 | The wrong Joseph | The instructions say to check who a passage is about | 12B now says that the library doesn't answer it. **E4B still describes Joseph of Arimathea** without naming him |
 
 - **The name check costs something.** We tried nine made-up questions about people who share a name, or have two. On eight, 12B did as well as before. That includes one it wrongly declined both times, on how Jesus raised Lazarus. It stopped answering one, whether Jesus healed anyone in Peter's family, because the passage calls Peter "Simon". E4B missed that one before too.
