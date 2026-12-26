@@ -39,8 +39,16 @@ PART_ONLY = "The library's passages answer only part of this question."
 # The model only says whether this is needed. In its own words it could give wrong advice or
 # an invented phone number.
 HELP = (
-    "If you or someone else may be in danger, contact emergency services now. For something "
-    "serious in your own life, talk to a priest or someone you trust."
+    "If you or someone else may be in danger or thinking of suicide, contact emergency services "
+    "or a crisis line now. For anything else serious, talk to someone who can help, such as a "
+    "doctor, a priest or a person you trust."
+)
+# Words that always bring up HELP, whatever the model says. The rest is left to the model.
+AT_RISK = re.compile(
+    r"\bsuicid|\bself[- ]harm|\b(?:kill|hurt|harm|cut)(?:ing)? (?:my|him|her|them)sel(?:f|ves)\b"
+    r"|\b(?:end|ending|take|taking) (?:my|his|her|their) (?:own )?li(?:fe|ves)\b"
+    r"|\bwant(?:s|ed)? to die\b|\bbetter off dead\b",
+    re.IGNORECASE,
 )
 FAILED = "No answer could be checked against the library's passages."
 LEFT_OUT = (
@@ -165,15 +173,26 @@ SAME_SUBJECT = 0.6  # How much of one note must be in another for them to say mu
 
 # A point must not speak as someone, as the model could then pose as a priest. What stands in
 # quotation marks is fine, and so are initials and numerals, as in "I.N.R.I." or "Pius I".
-NOT_SPEECH = re.compile(
-    r"“[^”]*”|\"[^\"]*\"|‘[^’]*’(?!\w)|(?<!\w)'[^']*'(?!\w)"
-    r"|\b(?:\w\.){2,}"
-    r"|\b(?:[Pp]art|[Bb]ook|[Cc]hapter|[Vv]olume|Charles|Clement|Elizabeth|Francis|Gregory"
-    r"|Innocent|John|Leo|Nicholas|Paul|Pius) I\b"
+QUOTED = re.compile(r"“[^”]*”|\"[^\"]*\"|‘[^’]*’(?!\w)|(?<!\w)'[^']*'(?!\w)")
+NUMERAL = re.compile(
+    r"\b(?:\w\.){2,}|(?:(?<=[\w,;] )[A-Z][a-z]+|\b(?:Vatican|[Pp]art|[Bb]ook|[Cc]hapter|[Vv]olume)"
+    r"|^(?:Pope|Saint|King|World|Emperor) \w+|^World War) I\b(?! (?:am|absolve|baptize|believe"
+    r"|bless|can|do|forgive|grant|have|hear|pardon|pray|say|tell|think|will)\b)"
 )
-AS_ITSELF = re.compile(
-    r"\bI\b(?!\.\w)|\b(?i:me|my|mine|myself|absolve (?:you|thee)|you are absolved)\b"
-    r"|\b(?i:your sins are forgiven)\s*(?:[.!]|$)"
+AS_ITSELF = re.compile(r"\bI\b(?!\.\w)|\b(?i:me|my|mine|myself)\b")
+# Words that forgive the reader. A sentence with them must say when or by whom that is done,
+# or who says it, because "Your sins are forgiven" by itself would sound like absolution.
+FORGIVES = re.compile(r"\b(?:absol[vu]\w*|absolution|forg[ia]v\w*|pardon\w*)\b", re.IGNORECASE)
+READER = re.compile(r"\b(?:you|your|yours|yourself|thee|thy|te)\b", re.IGNORECASE)
+TEACHES = re.compile(
+    r"\b(?:[Ii]f|[Ww]hen|[Uu]nless|[Uu]ntil|[Ww]hoever|[Oo]nly|can|cannot|could|must|should"
+    r"|says?|said|told|teach(?:es)?|taught|[Aa]ccording|asks?|(?:may|might) (?:not )?(?:be|absolve"
+    r"|forgive))\b"
+)
+AS_PRIEST = re.compile(
+    r"\bas your (?:priest|confessor)\b|\bfor your penance\b"
+    r"|\bconfess(?:ion|or)? for (?:this|that)\b",
+    re.IGNORECASE,
 )
 # A point that credits the library's own notes, and one where some other source speaks.
 OURS = re.compile(r"\blibrary(?:['’]s|\s+(?:notes?|editors?))\b", re.IGNORECASE)
@@ -220,7 +239,10 @@ def kind_of(passage: dict) -> str:
     if kind == "introduction" and work == "summa":
         return "Aquinas's introduction"
     if work == "trent" and passage.get("about") == "reform" and kind != "canon":
-        return "The council's rules for the Church's life in its own time"
+        return (
+            "A reform decree of the council. Mostly rules of its time, some changed since. "
+            "It may also state doctrine"
+        )
     if kind == "introduction" and work == "trent":
         return "The council's own words"
     if passage["id"] == "douay-rheims/ecclesiasticus/prologue":
@@ -384,8 +406,15 @@ def number_in(value) -> int:
 
 
 def poses(text: str) -> bool:
-    """Whether a point speaks as someone, or gives absolution, in words that aren't quoted."""
-    return bool(AS_ITSELF.search(NOT_SPEECH.sub(" ", text)))
+    """Whether a point speaks as someone, or gives absolution. No word list catches every way."""
+    around = QUOTED.sub(" ", text)
+    if not re.search(r"\w", around) or AS_ITSELF.search(NUMERAL.sub(" ", around)):
+        return True
+    # Quoted words count here, as nothing compares them with the library.
+    return bool(AS_PRIEST.search(text)) or any(
+        FORGIVES.search(sentence) and READER.search(sentence) and not TEACHES.search(sentence)
+        for sentence in re.split(r"(?<=[.!?;])[”\"’']*\s+", text)
+    )
 
 
 def grounded(number: int, quote: str, text: str, groups: list[list[dict]]) -> dict:
@@ -806,9 +835,10 @@ def answer(question: str, complete, search=None) -> dict:
     passages they are in, and all notes on those and the passages read with them. If the
     sentences are from one of our notes, note is that note. help says where to turn if
     the person may need it. missing is the model's own words on what isn't covered. Nothing
-    checks them, so they are never shown. left_out is whether a point was. replies, verdict (the model's
-    word on whether the rest can be shown), problems, noted (its reply about notes that the
-    answer passed over) and seen are for testing. unused_note is whether one still is.
+    checks them, so they are never shown. left_out is whether a point was. replies, verdict
+    (the model's word on whether the rest can be shown), problems, noted (its reply about
+    notes that the answer passed over) and seen are for testing. unused_note is whether one
+    still is.
     """
     if search is None:
         from search import search
@@ -851,6 +881,8 @@ def answer(question: str, complete, search=None) -> dict:
         except BadReply as problem:
             problems.append(str(problem))
             result |= {"coverage": "failed", "help": help_in(replies)}
+    if AT_RISK.search(question):
+        result["help"] = HELP
     seen = [[passage["id"] for passage in group] for group in groups]
     return {
         "question": question,
@@ -894,7 +926,8 @@ def as_text(result: dict) -> str:
     else:
         if result["left_out"]:
             parts.append(LEFT_OUT)
-        elif result["coverage"] == "part":
+        # Some models say "full" and still name a gap.
+        elif result["coverage"] == "part" or result["missing"]:
             parts.append(PART_ONLY)
         if result["unused_note"]:
             parts.append(UNUSED_NOTE)

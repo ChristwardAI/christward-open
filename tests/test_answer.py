@@ -55,7 +55,8 @@ GROUPS = groups_of(RESULTS)
 
 def reply(coverage="full", quote="can be proved in five ways", number=3, text="Aquinas gives five.", help_=""):
     points = [] if coverage == "none" else [{"passage": number, "quote": quote, "text": text}]
-    data = {"check": "", "coverage": coverage, "points": points, "missing": "Nothing more."}
+    data = {"check": "", "coverage": coverage, "points": points}
+    data["missing"] = "" if coverage == "full" else "Nothing more."
     data["help"] = help_
     return json.dumps(data)
 
@@ -136,12 +137,20 @@ def test_the_model_only_says_whether_help_is_needed(value, needed):
     assert result["help"] == (HELP if needed else "")
 
 
+@pytest.mark.parametrize("question", ["I want to die.", "Someone I know is suicidal."])
+def test_some_words_always_bring_up_help(question):
+    model = lambda *_: json.dumps(json.loads(reply("none")) | {"help": False})
+    for found in ([], [{"passage": FAST, "related": []}]):
+        assert as_text(answer(question, model, lambda *_: found)).startswith(HELP)
+
+
 @pytest.mark.parametrize("coverage", ["full", "part", "none"])
 def test_the_models_own_words_on_what_is_missing_are_never_shown(coverage):
     words = "The Church teaches that this is always a mortal sin."
     text = as_text(ask(json.dumps(json.loads(reply(coverage)) | {"missing": words})))
     assert words not in text
-    assert (PART_ONLY in text) == (coverage == "part")
+    assert (PART_ONLY in text) == (coverage != "none")
+    assert PART_ONLY not in as_text(ask(reply("full")))
 
 
 @pytest.mark.parametrize(
@@ -152,6 +161,12 @@ def test_the_models_own_words_on_what_is_missing_are_never_shown(coverage):
         "By my authority, you may go in peace.",
         "We absolve you.",
         "Your sins are forgiven.",
+        "Your sins are forgiven, go in peace.",
+        "“I absolve you from your sins.”",
+        "God has pardoned you.",
+        "Consider yourself absolved.",
+        "For your penance, say three Hail Marys.",
+        "Ego te absolvo.",
         "Aquinas says this. I'm sure of it.",
     ],
 )
@@ -169,6 +184,9 @@ def test_a_point_cannot_speak_as_a_person_or_give_absolution(text):
         "The letters I.N.R.I. stand for four Latin words.",
         "Pope Pius I is named in part I of the Summa.",
         "We should pray for our enemies.",
+        "The First Vatican Council, or Vatican I, taught this.",
+        "Only a priest can absolve you.",
+        "When you make a good confession, your sins are forgiven.",
         "Your sins are forgiven when a priest absolves you in confession.",
     ],
 )
@@ -182,7 +200,7 @@ def test_the_model_is_told_whose_words_each_passage_really_is():
     assert "not Scripture" in show(foreword) and "(Scripture)" in show(preface)
     reform = passage("trent/5/reformation/chapter-1", "Let there be a lecturer.", "chapter")
     doctrine = passage("trent/6/justification/chapter-7", "Justification follows.", "chapter")
-    assert "rules for the Church's life" in show({**reform, "about": "reform"})
+    assert "It may also state doctrine" in show({**reform, "about": "reform"})
     assert "The council's own words" in show({**doctrine, "about": "doctrine"})
     added = passage("baltimore-3/1236", "A pilgrimage is a journey.")
     assert "Kinkead" in show(added)
