@@ -8,11 +8,13 @@ from answer import (
     answer,
     as_text,
     checked,
+    closest_words,
     groups_of,
     local_model,
     messages_for,
     quoted,
     show,
+    suggestions,
 )
 from evaluate_answers import record, summary
 
@@ -57,7 +59,7 @@ def ask(*replies):
 
 def test_the_model_sees_who_is_speaking_and_every_note():
     text = messages_for("Is there a God?", GROUPS)[1]["content"]
-    assert "NOTE: The fast is now one hour. (Code of Canon Law, can. 919; authority: discipline)" in text
+    assert "LIBRARY NOTE: The fast is now one hour. (Code of Canon Law, can. 919; authority: discipline)" in text
     assert "Do not quote it" in show(OBJECTION)
     assert text.endswith("QUESTION: Is there a God?")
 
@@ -141,7 +143,7 @@ def test_a_quote_that_proves_nothing_is_refused(quote):
 
 
 def test_a_note_can_be_quoted_but_is_shown_as_ours():
-    text = as_text(ask(reply(quote="The fast is now one hour", number=1)))
+    text = as_text(ask(reply(quote="The fast is now one hour", number=1, text="A library note says one hour.")))
     assert "(our note on baltimore-2/254, from Code of Canon Law, can. 919)" in text
 
 
@@ -288,6 +290,81 @@ def test_other_refusals_give_the_services_reason(service, code, times):
     with pytest.raises(RuntimeError, match=f"{code}.*no max_tokens here"):
         local_model(service.address)([])
     assert len(service.asked) == times
+
+
+EDITOR = passage("douay-rheims/john/6/10/note", "This was a figure of the Eucharist.", "editor-note")
+
+
+@pytest.mark.parametrize(
+    ("quote", "text", "why"),
+    [
+        ("was a figure of the Eucharist", "The library's editors see a figure.", "credits the library"),
+        ("was a figure of the Eucharist", "A library note sees a figure.", "credits the library"),
+        ("The fast is now one hour", "Aquinas notes that the fast is an hour.", "another source"),
+        ("The fast is now one hour", "According to the Catechism, it is an hour.", "another source"),
+        ("can be proved in five ways", "Aquinas says it can be", "not a full sentence"),
+        ("can be proved in five ways", "and it can be proved.", "not a full sentence"),
+        ("can be proved in five ways", "", "not a full sentence"),
+    ],
+)
+def test_a_point_with_the_wrong_author_or_only_a_fragment_is_refused(quote, text, why):
+    with pytest.raises(BadReply, match=why):
+        checked(reply(quote=quote, text=text), [*GROUPS, [EDITOR]])
+
+
+@pytest.mark.parametrize(
+    ("quote", "text"),
+    [
+        ("was a figure of the Eucharist", "An old editor of this Bible calls it a figure."),
+        ("The fast is now one hour", "A library note on the Catechism says it is an hour."),
+        ("The fast is now one hour", "The fast is one hour now."),
+        ("The fast is now one hour", "The Baltimore Catechism's rule has changed to one hour."),
+        ("fasting is necessary from midnight", "It was midnight, but a library note says one hour."),
+        ("can be proved in five ways", 'Aquinas says it "can be proved in five ways."'),
+        ("can be proved in five ways", "Moses kept a library of five ways (as they say)."),
+    ],
+)
+def test_a_point_with_the_right_author_is_kept(quote, text):
+    assert checked(reply(quote=quote, text=text), [*GROUPS, [EDITOR]])["points"]
+
+
+def test_the_librarys_real_words_are_offered_when_a_quote_is_wrong():
+    asked = []
+
+    def complete(messages, *_):
+        asked.append(messages[-1]["content"])
+        return reply(quote="existence of God can be... proved in five steps")
+
+    answer("Is there a God?", complete, lambda *_: RESULTS)
+    offer = "in passage 3, summa/1/2/3/answer (Aquinas's own answer): “The existence of God can be"
+    assert offer in asked[1]
+    # An objection's words are never offered, and neither is a match that is too short.
+    for quote in ("It seems that God does not exist", "nothing like it at all here"):
+        asked.clear()
+        ask_again = lambda m, *_: asked.append(m[-1]["content"]) or reply(quote=quote)  # noqa: B023, E731
+        answer("Is there a God?", ask_again, lambda *_: RESULTS)
+        assert "closest words" not in asked[1]
+
+
+def test_a_whole_canon_is_offered_because_part_of_one_could_mislead():
+    words = "If any one saith, that baptism is free to all. Or not needed; let him be anathema."
+    canon = passage("trent/7/baptism/canon-5", words, "canon")
+    assert closest_words("that baptism is free to everyone", [[canon]]) == (1, canon, words)
+    # Words that every canon has don't make one close.
+    other = "If any one saith, that grace is owed to us; let him be anathema."
+    assert closest_words(other, [[canon]]) is None
+
+
+def test_a_quote_from_an_objection_is_not_swapped_for_what_answers_it():
+    says = "It seems that this name is applied univocally to God and to creatures."
+    group = [
+        passage("summa/1/13/10/on-the-contrary", "The name is applied equivocally.", "on-the-contrary"),
+        passage("summa/1/13/10/objection-1", says, "objection"),
+        passage("summa/1/13/10/answer", "This name is applied to God in another way.", "answer"),
+    ]
+    told = suggestions(reply(quote="this name is applied univocally", number=1), [group])
+    assert "closest to an objection in passage 1" in told
+    assert "equivocally" not in told and "in another way" not in told
 
 
 GOOD = {"passage": 3, "quote": "can be proved in five ways", "text": "Aquinas gives five ways."}
