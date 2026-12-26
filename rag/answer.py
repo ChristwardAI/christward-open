@@ -8,6 +8,7 @@ llama.cpp, LM Studio or Ollama opens on this computer.
 """
 
 import argparse
+import difflib
 import json
 import os
 import re
@@ -50,7 +51,7 @@ KINDS = {
     "verse": "Scripture",
     "title": "Scripture",
     "prologue": "Scripture",
-    "chapter-summary": "The Bible editor's summary, not Scripture",
+    "chapter-summary": "A summary by this Bible's old editor, not Scripture and not ours",
     "objection": "OBJECTION: a view Aquinas argues against. Do not quote it",
     "on-the-contrary": "An authority Aquinas quotes against the objections, not always his own view",
     "answer": "Aquinas's own answer",
@@ -60,8 +61,8 @@ KINDS = {
     "decree": "The words of the council, or of a pope if it is a bull",
 }
 EDITORS = {
-    "douay-rheims": "The Bible editor's words, not Scripture",
-    "summa": "The Summa editor's words, not Aquinas's",
+    "douay-rheims": "Words of this Bible's old editor, not Scripture and not ours",
+    "summa": "Words of this Summa's old editor, not Aquinas's and not ours",
 }
 
 SCHEMA = {
@@ -118,10 +119,18 @@ LIMITS = re.compile(
 FILLER = frozenset(
     "a an and are as at be been by for from has have he his in is it its of on or she so "
     "that the their them they this to was were which who will with aquinas baltimore "
-    "catechism says states notes teaches explains according".split()
+    "catechism says states notes teaches explains according library editor editors old note "
+    "added s".split()
 )
 SAME_POINT = 0.7  # How much of a refused point must be in another for it to be the same.
 SAME_NOTE = 0.5  # Lower, because blocking an answer by mistake costs less.
+
+
+# A point that credits the library's own notes, and one that names some other source.
+OURS = re.compile(r"\blibrary(?:['’]s|\s+(?:notes?|editors?))\b", re.IGNORECASE)
+A_NOTE = re.compile(r"\bnote\b|\blibrary\b", re.IGNORECASE)
+A_SOURCE = re.compile(r"\b(?:Aquinas|Summa|Scripture|Bible|Gospel|Catechism|Council|Trent)\b")
+SENTENCE = re.compile(r"""["'“‘(\[]*[A-Z0-9].*[.?!]["'”’)\]]*""", re.DOTALL)
 
 
 class BadReply(ValueError):
@@ -147,7 +156,7 @@ def show(passage: dict) -> str:
     for note in passage["notes"]:
         source = note["source"]
         lines.append(
-            f"NOTE: {note['text']} "
+            f"LIBRARY NOTE: {note['text']} "
             f"({source['title']}, {source['locator']}; authority: {note['authority']})"
         )
     return "\n".join(lines)
@@ -261,6 +270,27 @@ def read(reply: str, key: str = "coverage") -> dict:
     return data
 
 
+def closest_words(quote: str, groups: list[list[dict]]) -> str:
+    """The library's sentence that shares the longest run of words with a wrong quote.
+
+    Told only that a quote is wrong, models often write the same one again.
+    """
+    wanted, best, sentence = WORD.findall(quote.lower()), QUOTE_WORDS - 1, ""
+    for passage in (passage for group in groups for passage in group):
+        texts = [note["text"] for note in passage["notes"]]
+        if passage.get("kind") != "objection":
+            texts.append(passage.get("text") or passage["answer"])
+        for text in texts:
+            words = WORD.findall(text.lower())
+            match = difflib.SequenceMatcher(None, wanted, words, False).find_longest_match()
+            if match.size > best:
+                best = match.size
+                sentence = in_context(" ".join(words[match.b : match.b + match.size]), text)
+                if passage.get("kind") == "canon":
+                    sentence = text  # Part of one could seem to teach what it condemns.
+    return sentence
+
+
 def number_in(value) -> int:
     """A passage number. Without the strict format, some models write "PASSAGE 1"."""
     if isinstance(value, str):
@@ -270,14 +300,20 @@ def number_in(value) -> int:
 
 def grounded(number: int, quote: str, text: str, groups: list[list[dict]]) -> dict:
     """One point with the library's words it rests on, refused if they aren't there."""
-    if not text:
-        raise BadReply("a point is empty")
+    if not SENTENCE.fullmatch(text):
+        raise BadReply(f"this point is not a full sentence: {text!r}")
     found = {n: hit for n, group in enumerate(groups, 1) if (hit := quoted(quote, group))}
     # A real quote with the wrong number is fine, unless it could be from two places.
     if number not in found and len(found) != 1:
         why = "is in several passages" if found else "is not in the passages"
         raise BadReply(f"this quote {why}: {quote}")
     number = number if number in found else next(iter(found))
+    note = found[number]["note"]
+    if not note and OURS.search(text):
+        label = found[number]["passages"][0]["label"]
+        raise BadReply(f"this point credits the library's notes, but it is from {label}: {text}")
+    if note and A_SOURCE.search(text) and not A_NOTE.search(text):
+        raise BadReply(f"this point is from a library note, but credits another source: {text}")
     # A note on one part of an article often matters for the others too.
     notes = [note for passage in groups[number - 1] for note in passage["notes"]]
     return {"text": text, **found[number], "notes": notes}
@@ -466,6 +502,25 @@ def stands_without(question: str, result: dict, complete) -> tuple[bool, str]:
         return False, reply
 
 
+def suggestions(reply: str, groups: list[list[dict]]) -> str:
+    """The library's real words for each quote that isn't in the passages."""
+    try:
+        points = parsed(reply)["points"]
+    except BadReply:
+        return ""
+    lines = []
+    for _, quote, _ in points:
+        if not any(quoted(quote, group) for group in groups):
+            if sentence := closest_words(quote, groups):
+                lines.append(f"- Instead of “{quote}” the closest words are: “{sentence}”")
+    if not lines:
+        return ""
+    return (
+        "\n\nThe library has these words. If they support the point, keep it, and copy its new "
+        "quote from them, at least four words in a row:\n" + "\n".join(lines)
+    )
+
+
 def help_in(replies: list[str]) -> str:
     """What a refused reply said about getting help, which matters even without an answer."""
     for reply in replies:
@@ -565,9 +620,10 @@ def answer(question: str, complete, search=None) -> dict:
             except BadReply as problem:
                 problems.append(str(problem))
                 correction = (
-                    f"That reply can't be used: {problem}. Write the whole JSON again. Copy "
-                    "each quote word for word from one place, without joining separate parts. "
-                    "Leave out a point if you can't find the words for it."
+                    f"That reply can't be used: {problem}. Write the whole JSON again, with "
+                    "the same points in the same order. Copy each quote word for word from one "
+                    "place, without joining separate parts. Leave out a point only if no "
+                    f"passage has words for it.{suggestions(replies[-1], groups)}"
                 )
                 messages = [
                     *messages,

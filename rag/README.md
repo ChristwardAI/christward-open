@@ -46,9 +46,12 @@ The model doesn't have to be the one we test with:
 - **A key,** if the service needs one, goes in the `MODEL_API_KEY` environment variable, never in `--settings`.
 - **The strict format:** we ask for a reply in a fixed form. If the service refuses that, the model is asked again without it, and its answer is picked out of whatever it writes. The checks below stay the same, but such a model may fail them more often.
 
-Three rules are enforced by code, not left to the model:
+Six rules are enforced by code, not left to the model:
 
 - **Every point rests on a quote,** and the quote must really be in a passage. If one isn't, the model gets one more try. Only the points that were refused are taken from that try, because the model often rewrites the rest too and may lose a good point. A point that sets a limit, such as an exception, is taken from it too, so that none is lost. If a corrected point says less than it did, the reader is told. If one refused point still can't be checked, or the model leaves it out by itself on its second try, that point is dropped and the reader is told that something was left out. If more than one is lost, no answer is shown.
+- **A second try is told the right words.** For each quote that isn't in a passage, the model is shown the library's sentence that comes closest, because it often wrote the same wrong quote again.
+- **A point must be a full sentence** that starts with a capital letter and ends with a full stop.
+- **A point can't credit the wrong editor.** It is refused if it says "library note" or "the library's editors" about words that aren't ours, or credits Aquinas, the Bible or a catechism with one of our notes.
 - **The library's own sentences are shown,** with the citation of where they were found, never the model's copy. A quote from an objection, or from a catechism question instead of its answer, is refused.
 - **Our notes are always shown** with the answer: those on the quoted passage and on the ones read with it. A closing line says that a passage without a note may still be out of date.
 
@@ -112,7 +115,19 @@ Thinking off, at temperature 0, is the main comparison. Thinking on ran at tempe
 - **Memory:** it fits, with about three other apps open. llama.cpp keeps old prompts by default, and that took free memory down to 19%. With `--cache-ram 0` it stayed at 40% or more, at the same speed. We have not tried it with many apps open.
 - **Answers were worse than hosted.** Two of the 10 were refused because Gemma didn't copy a quote exactly, and it repeated the same quote when asked to fix it. A third claimed a full answer while saying that the passages don't settle the question. We don't know whether the compressed file or the other software is the cause.
 
-**Not fixed yet:** second tries that repeat the same bad quote, the wrong Joseph, the mixed-up editors, and fragments passing our checks. These 40 questions are now used up, so testing a fix needs new ones.
+**Fixes since then.** We changed the code and instructions after reading these answers, then tried them on 2026-12-26 with two small free models, Gemma 4 E4B and 12B, on a 4-core cloud machine. The fixes were built on these cases, so this isn't a clean test. The 40 questions are used up, and a clean test needs new ones.
+
+| Mistake | What we changed | What we saw |
+|---|---|---|
+| Fragments | Code refuses a point that isn't a full sentence | It catches all six in the saved answers, and nothing else |
+| The wrong editor credited | Clearer labels, and code refuses a point that credits the wrong one | It refuses six points in the saved answers. Five are mistakes, and the sixth adds one of our notes without quoting it. In new runs of three of those questions, 12B credited everyone correctly |
+| The same bad quote again | The second try is shown the library's own words | With seven saved bad quotes, E4B ended with an answer five times, against two before. One of the five was about the wrong Joseph |
+| The wrong Joseph | The instructions say to check who a passage is about | 12B now says that the library doesn't answer it. **E4B still describes Joseph of Arimathea** without naming him |
+
+- **The name check costs something.** We tried nine made-up questions about people who share a name, or have two. On eight, 12B did as well as before. That includes one it wrongly declined both times, on how Jesus raised Lazarus. It stopped answering one, whether Jesus healed anyone in Peter's family, because the passage calls Peter "Simon". E4B missed that one before too.
+- **What didn't work:** having the model mark each point that is about someone else with the same name. 12B marked right points too, and lost good answers.
+- **Search is part of the Joseph problem.** It finds Joseph of Arimathea and not Matthew 1:19. We have not changed that.
+- **Not tried yet:** Gemma 4 26B with these fixes, or any model with the Council of Trent passages.
 
 **An earlier trial** ran 16 of the questions in `questions.toml` through Gemma 4 E4B, a small model, on a 4-core cloud machine. It answered 9 of 9 the library covers and declined 6 of 7 listed as not covered. The other was listed wrongly. We changed the instructions after reading those replies, so it only shows that the code works.
 
