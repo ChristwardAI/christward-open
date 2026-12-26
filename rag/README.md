@@ -156,7 +156,7 @@ Baltimore Catechism No. 3 repeats all of No. 2. Search shows No. 2 for those que
 
 These tests, and the answer tests above, were run before Baltimore Catechism No. 3 was added. It covers some questions that were marked as not covered, such as the rosary, the Stations of the Cross and purple in Advent. An index built before then doesn't have it, so build it again.
 
-The Council of Trent was added later still, with a line about its canons in `prompts/answer.md`. Neither the search nor the answers have been measured with it.
+The Council of Trent was added later still, with a line about its canons in `prompts/answer.md`, and then the Catechism of the Council of Trent, with a line of its own. Neither the search nor the answers have been measured with them. The Scripture references in that catechism's footnotes are in the library, but search and answers don't use them yet.
 
 **The clean test.** On 2026-12-25 we ran 40 new questions once, without changing the search first. The founder had looked them over. 30 have an answer in the library. The numbers are questions with a right passage among the first results, counting the `related` ones. All used EmbeddingGemma 2 on the whole library.
 

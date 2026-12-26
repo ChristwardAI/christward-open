@@ -35,6 +35,9 @@ def title_of(passage: dict) -> str:
     parts = [section.get(key) for key in keys]
     if passage["id"].startswith("trent/"):  # People name the council, but its texts don't.
         parts.insert(0, "Council of Trent")
+    if "headings" in section:
+        # Its other name, because "Council of Trent" would push the council's own words down.
+        parts = ["Roman Catechism", section["chapter"], *section["headings"]]
     return ". ".join(part for part in parts if part)
 
 

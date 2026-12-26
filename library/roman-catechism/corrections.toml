@@ -1,0 +1,69 @@
+# Plain misprints in the 1923 book, put right here and kept as printed in source/.
+# "page" is the printed page with the misprint. The page image is 66 higher, so
+# printed page 30 is image 96.
+#
+# On page 30 the printer dropped a line from the middle of Wisdom 11:26. The words in
+# square brackets are ours, taken from the Douay-Rheims Bible in this library.
+
+[[corrections]]
+passage = "creed/article-1/8"
+field = "text"
+old = "benificent"
+new = "beneficent"
+page = 17
+
+[[corrections]]
+passage = "creed/article-1/30"
+field = "text"
+old = "when they say: if not called by thee?"
+new = "when they say: [And how could any thing endure, if thou wouldst not? or be preserved,] if not called by thee?"
+page = 30
+
+[[corrections]]
+passage = "creed/article-9/1"
+field = "text"
+old = "deligence"
+new = "diligence"
+page = 96
+
+[[corrections]]
+passage = "sacraments/introduction/22"
+field = "text"
+old = "instition"
+new = "institution"
+page = 155
+
+[[corrections]]
+passage = "sacraments/eucharist/5"
+field = "text"
+old = "necessary to how"
+new = "necessary to show"
+page = 216
+
+[[corrections]]
+passage = "sacraments/extreme-unction/17"
+field = "text"
+old = "venial vins"
+new = "venial sins"
+page = 314
+
+[[corrections]]
+passage = "sacraments/extreme-unction/17"
+field = "text"
+old = "langour"
+new = "languor"
+page = 314
+
+[[corrections]]
+passage = "prayer/introduction/61"
+field = "text"
+old = "asistance"
+new = "assistance"
+page = 500
+
+[[corrections]]
+passage = "prayer/petition-6/7"
+field = "text"
+old = "stregth"
+new = "strength"
+page = 569

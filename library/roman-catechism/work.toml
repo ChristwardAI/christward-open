@@ -1,0 +1,28 @@
+id = "roman-catechism"
+title = "Catechism of the Council of Trent for Parish Priests, Issued by Order of Pope Pius V"
+short_title = "Catechism of the Council of Trent"
+author = "Prepared by order of the Council of Trent and issued by Pius V in 1566. Many of the footnotes are the translators'"
+translator = "John A. McHugh, O.P., and Charles J. Callan, O.P."
+language = "en"
+kind = "catechism"
+coverage = "The whole catechism, printed pages 1 to 589, with its footnotes. The translators' introduction, their plan of sermons, the appendices and the index are left out."
+caution = "This is one English translation from 1923, not the Latin. Church discipline has changed since then: many of the translators' footnotes cite the Code of Canon Law of 1917, which the Code of 1983 replaced. Words in round brackets were added by the translators, and words in square brackets by us. A passage without a note has not necessarily been checked against current teaching."
+
+[edition]
+publisher = "Joseph F. Wagner, New York, and B. Herder, London"
+date = "1923"
+date_note = "The date is on the copyright page, and the imprimatur is dated 3 January 1923."
+scan_url = "https://archive.org/details/catechismofcounc0000jose"
+
+[digital_copy]
+provider = "ChristwardAI, from the Internet Archive's page images"
+url = "https://archive.org/details/catechismofcounc0000jose"
+downloaded_on = 2026-12-26
+sha256 = "eb8c0ae2bcedc5b6ce7ea098319a8c6b0b1a85960927c763b7182cb1502ab369"
+transcriber = "Claude (AI), December 2026, with machine readings of the page images"
+changes = "Italics are lost, headings in small capitals are written in title case, words split at the end of a line are joined, and page numbers and footnotes are marked in our own way. The fingerprint is of our transcription in source/."
+
+[rights]
+status = "public-domain"
+country = "United States"
+reason = "The book was published in 1923, and works published in the United States or abroad before 1931 are in the public domain in the United States. The transcription is our own, made from the scan. The Internet Archive's terms offer its collections for scholarship and research only, so some doubt remains about the scan, though not about the old text. No page images are kept here. Other countries have not been checked."
