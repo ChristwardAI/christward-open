@@ -1,10 +1,13 @@
 import json
 import threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
 
 import pytest
 from answer import (
     BadReply,
+    ABOUT_CANONS,
+    UNUSED_NOTE,
     answer,
     as_text,
     checked,
@@ -15,8 +18,11 @@ from answer import (
     quoted,
     show,
     suggestions,
+    unused_notes,
 )
 from evaluate_answers import record, summary
+
+LIBRARY = Path(__file__).resolve().parents[1] / "library"
 
 
 def passage(passage_id, text, kind=None, notes=()):
@@ -50,6 +56,13 @@ def reply(coverage="full", quote="can be proved in five ways", number=3, text="A
     data = {"check": "", "coverage": coverage, "points": points, "missing": "Nothing more."}
     data["help"] = help_
     return json.dumps(data)
+
+
+def noted(number=1, quote="The fast is now one hour", text="A library note says that it is now an hour."):
+    return json.dumps({"check": "", "note": number, "quote": quote, "text": text})
+
+
+NO_NOTE = noted(0, "", "")  # What a model says when no note matters for the question.
 
 
 def ask(*replies):
@@ -178,7 +191,7 @@ def test_the_model_is_not_asked_when_search_finds_nothing():
 
 
 def test_an_answer_shows_its_sources_notes_and_warning():
-    text = as_text(ask(reply(quote="fasting is necessary from midnight", number=1)))
+    text = as_text(ask(reply(quote="fasting is necessary from midnight", number=1), NO_NOTE))
     assert "baltimore-2/254" in text and "Our note: The fast is now one hour." in text
     assert "no religious authority" in text
 
@@ -607,3 +620,81 @@ def test_the_last_check_asks_the_service_for_its_own_format(service):
     answer("Is there a God?", local_model(service.address), lambda *_: RESULTS)
     forms = [body["response_format"]["json_schema"]["schema"] for body in service.asked]
     assert ["show" in form["properties"] for form in forms] == [False, False, True]
+
+
+OLD_RULE = reply(quote="fasting is necessary from midnight", number=1, text="You must fast from midnight.")
+NEW_RULE = reply(quote="The fast is now one hour", number=1, text="A library note says so.")
+
+
+def test_a_note_that_an_answer_passes_over_is_asked_about_and_goes_first():
+    result = ask(OLD_RULE, noted())
+    assert [point["text"] for point in result["points"]] == [
+        "A library note says that it is now an hour.",
+        "You must fast from midnight.",
+    ]
+    assert not result["unused_note"] and UNUSED_NOTE not in as_text(result)
+
+
+@pytest.mark.parametrize(
+    "second",
+    [
+        NO_NOTE,
+        "not JSON",
+        noted(2),
+        noted("one"),
+        noted(quote="The fast is now two hours"),
+        noted(quote="fasting is necessary from midnight"),
+        noted(text="library note, one hour"),
+        noted(text="You must fast for one hour."),
+    ],
+)
+def test_a_note_that_is_still_passed_over_is_pointed_out_and_nothing_is_lost(second):
+    result = ask(OLD_RULE, second)
+    assert [point["text"] for point in result["points"]] == ["You must fast from midnight."]
+    text = as_text(result)
+    assert text.startswith(UNUSED_NOTE) and "Our note: The fast is now one hour." in text
+
+
+def test_a_service_that_fails_on_the_note_does_not_lose_the_answer():
+    left = [OLD_RULE]
+
+    def complete(*_):
+        if not left:
+            raise RuntimeError("The model service answered 500: busy")
+        return left.pop()
+
+    result = answer("Must I fast?", complete, lambda *_: RESULTS)
+    assert result["coverage"] == "full" and result["unused_note"]
+
+
+def test_the_model_is_only_asked_about_notes_that_no_point_uses():
+    assert ask(NEW_RULE)["noted"] == ""
+    assert ask(reply())["noted"] == ""  # The quoted passage has no note.
+    says_it = "The Baltimore Catechism says midnight, but a library note says that this has changed."
+    assert ask(reply(quote="fasting is necessary from midnight", number=1, text=says_it))["noted"] == ""
+
+
+def test_a_note_that_says_much_the_same_as_a_used_one_is_not_asked_about():
+    similar = {**NOTE, "text": "The fast is now one hour long."}
+    other = {**NOTE, "text": "Laws on marriage were replaced in 1983."}
+
+    def points(note):
+        old = passage("summa/3/80/8/answer", "One should fast from midnight.", "answer", [note])
+        return [
+            {"text": "One hour.", "note": NOTE, "passages": [FAST]},
+            {"text": "Aquinas says midnight.", "note": None, "passages": [old]},
+        ]
+
+    assert unused_notes(points(similar)) == []
+    assert [note for note, _ in unused_notes(points(other))] == [other]
+
+
+def test_the_notes_that_every_canon_has_do_not_set_off_the_check():
+    lines = (LIBRARY / "trent/passages/passages.jsonl").read_text("utf-8").splitlines()
+    canons = [p for p in map(json.loads, lines) if p.get("kind") == "canon"]
+    assert canons
+    for canon in canons:
+        general = [n for n in canon["notes"] if n["text"].startswith(ABOUT_CANONS)]
+        assert len(general) == len(ABOUT_CANONS), canon["id"]
+        point = {"text": "It condemns this.", "note": None, "passages": [{**canon, "notes": general}]}
+        assert unused_notes([point]) == []

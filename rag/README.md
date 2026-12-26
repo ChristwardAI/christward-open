@@ -46,7 +46,7 @@ The model doesn't have to be the one we test with:
 - **A key,** if the service needs one, goes in the `MODEL_API_KEY` environment variable, never in `--settings`.
 - **The strict format:** we ask for a reply in a fixed form. If the service refuses that, the model is asked again without it, and its answer is picked out of whatever it writes. The checks below stay the same, but such a model may fail them more often.
 
-Six rules are enforced by code, not left to the model:
+Seven rules are enforced by code, not left to the model:
 
 - **Every point rests on a quote,** and the quote must really be in a passage. If one isn't, the model gets one more try. Only the points that were refused are taken from that try, because the model often rewrites the rest too and may lose a good point. A point that sets a limit, such as an exception, is taken from it too, so that none is lost. If a corrected point says less than it did, the reader is told. If one refused point still can't be checked, or the model leaves it out by itself on its second try, that point is dropped and the reader is told that something was left out. If more than one is lost, no answer is shown.
 - **A second try is told the right words.** For each quote that isn't in a passage, the model is shown the library's sentence that comes closest and where it is, because it often wrote the same wrong quote again. If the quote is closest to an objection, the model is told that Aquinas argues against it, and is offered nothing.
@@ -54,6 +54,7 @@ Six rules are enforced by code, not left to the model:
 - **Our own notes can't be mixed up with the sources.** A point is refused if it says "library note" or "the library's editors" about a passage that has no note of ours, or has Aquinas, the Bible, a catechism or a council say what one of our notes says. Other wrong credits, such as the Bible's old editor taken for Scripture, are not caught.
 - **The library's own sentences are shown,** with the citation of where they were found, never the model's copy. A quote from an objection, or from a catechism question instead of its answer, is refused.
 - **Our notes are always shown** with the answer: those on the quoted passage and on the ones read with it. A closing line says that a passage without a note may still be out of date.
+- **An answer can't quietly pass over our note.** If it quotes a passage that has one and no point uses it, the model is asked once more, with only the question, its answer and the notes, whether a note changes what the person should be told. If so, a point from the note goes first. If not, or if that point can't be checked, a line above the answer says to read the note too. Nothing is ever taken out. Two general notes that every canon of Trent has don't count.
 
 **An answer that lost a point is never called full,** and it is only shown if the rest can do without that point. Code blocks the whole answer if any of these is true:
 
@@ -74,7 +75,7 @@ A point may also quote one of our notes. It is then shown as our note, with the 
 
 If the person may be in danger, the model can say where to get help, and that is always shown.
 
-**What this can't catch:** a dropped point that mattered when the model says it didn't, an exception without a limiting word that the model adds only on its second try, a real quote with a wrong conclusion drawn from it, a view Aquinas reports only to reject, a model that thinks the passages cover a question when they don't, or something from the model's memory in the sentence about what is missing. Only reading the answers shows that.
+**What this can't catch:** an answer that uses one of our notes on a passage but not another one that matters, a dropped point that mattered when the model says it didn't, an exception without a limiting word that the model adds only on its second try, a real quote with a wrong conclusion drawn from it, a view Aquinas reports only to reject, a model that thinks the passages cover a question when they don't, or something from the model's memory in the sentence about what is missing. Only reading the answers shows that.
 
 ### Answer results so far
 
@@ -123,8 +124,11 @@ Thinking off, at temperature 0, is the main comparison. Thinking on ran at tempe
 | Our notes mixed up with the sources | Clearer labels, and code refuses the point | It refuses five points in the saved answers, all of them mistakes. In new runs of three of those questions, 12B credited everyone correctly |
 | The same bad quote again | The second try is shown the library's own words | With seven saved bad quotes, E4B ended with an answer five times, against two before. One of the five was about the wrong Joseph. Its new quotes were real and fit their points, except that one point, on what God can do, also gives a reason its quote doesn't |
 | The wrong Joseph | The instructions say to check who a passage is about | 12B now says that the library doesn't answer it. **E4B still describes Joseph of Arimathea** without naming him |
+| Our note passed over | The model is asked about the note, and the reader is sent to it | See below |
 
 - **The name check costs something.** We tried nine made-up questions about people who share a name, or have two. On eight, 12B did as well as before. That includes one it wrongly declined both times, on how Jesus raised Lazarus. It stopped answering one, whether Jesus healed anyone in Peter's family, because the passage calls Peter "Simon". E4B missed that one before too.
+- **Our note passed over.** In a later test, Gemma 4 26B gave an old rule against marrying a second cousin and ignored our note that it no longer applies. We gave E4B and 12B that answer, and four made-up ones with the same mistake. Both added the right note all five times, in 13 to 40 seconds each on the cloud machine. We also gave them four answers where the note doesn't matter. Both rightly left out the one on incense and the one on confession. On who elects a pope and how people were baptized in the first centuries, they added a true note that nobody asked for. On the pope, 12B gave the limit of 120 voting cardinals but not our second note, that it was dispensed from in 2025. Both notes are still shown below the answer. Over all 128 saved answers from both tests, from both tests, the check asks about a note only twice.
+- **What didn't work for that:** showing the model all the passages again. E4B then went back to the passages, and used the note in two of the five.
 - **What didn't work:** having the model mark each point that is about someone else with the same name. 12B marked right points too, and lost good answers.
 - **Search is part of the Joseph problem.** It finds Joseph of Arimathea and not Matthew 1:19. We have not changed that.
 - **Not tried yet:** Gemma 4 26B with these fixes, or any model with the Council of Trent passages.
@@ -152,6 +156,7 @@ With a paid service, add `--max-cost` in dollars. Without it, the test stops aft
 | `evaluate.py` | Measures how often the right passages are found |
 | `answer.py` | Has a model write an answer, and checks it |
 | `prompts/answer.md` | What the model is told |
+| `prompts/unused_note.md` | What it is told when its answer passes over one of our notes |
 | `prompts/left_out.md` | What it is told when it checks an answer that lost a point |
 | `answer_questions.toml` | 40 everyday questions, with how much of the answer the library holds |
 | `evaluate_answers.py` | Measures how often a model answers when it should and declines when it should |
