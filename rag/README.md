@@ -235,8 +235,9 @@ These 40 questions are now used up. If the search changes because of them, it ne
 | Before that catechism, two results for each text | 79 | 109 | 118 |
 | With it, two results for each text | 76 | 108 | 115 |
 | With it, one result for each text | 76 | 109 | 119 |
+| With it, nothing promised | 76 | 109 | 121 |
 
-Each text is promised some of the ten results, so that a long one can't crowd out the short ones. With six texts, two each was already too many, and three right passages fell out. We now promise one each. The differences are small and could be chance.
+Each text is promised some of the ten results, so that a long one can't crowd out the short ones. With five texts, two each already filled all ten places, and one each would have found 121 instead of 118 even then. We now promise one each. We picked that from eight settings tried on these same questions. Promising nothing did slightly better still, but one each protects the short texts, and that is why we chose it. From two to one, five questions gained a right passage in the top ten and one lost it. The differences are small and could be chance.
 
 **The questions we built with.** We changed the search after seeing it fail on the first 60 questions, so these numbers flatter it. 50 have an answer.
 

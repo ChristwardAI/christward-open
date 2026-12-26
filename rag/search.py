@@ -29,7 +29,7 @@ BUSINESS = 0.5
 NEIGHBORS = 2
 # The Summa holds two thirds of the library's words, so without these it crowds out
 # short answers. Each work gets some of the results, and more of those that are judged.
-# One each, because two from each of six works left no place in the top ten for the best matches.
+# One each, because two each from five works or more fill all ten places, whatever fits best.
 SHOWN_PER_WORK = 1
 JUDGED_PER_WORK = 10
 # Judging reads the start of a long passage only, to save time.
