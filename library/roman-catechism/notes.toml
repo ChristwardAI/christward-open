@@ -1,0 +1,801 @@
+# Notes on passages that a later source changes or completes.
+# These are the cases we know of. More may exist.
+
+[[notes]]
+passages = [
+    "sacraments/introduction/17", "sacraments/introduction/27",
+    "sacraments/baptism/10", "sacraments/baptism/14", "sacraments/baptism/23",
+    "sacraments/baptism/27", "sacraments/baptism/30", "sacraments/baptism/36",
+    "sacraments/baptism/38", "sacraments/baptism/57", "sacraments/baptism/77",
+    "sacraments/confirmation/9", "sacraments/confirmation/11",
+    "sacraments/confirmation/12", "sacraments/confirmation/16",
+    "sacraments/confirmation/26", "sacraments/eucharist/19",
+    "sacraments/eucharist/63", "sacraments/eucharist/64", "sacraments/eucharist/65",
+    "sacraments/eucharist/66", "sacraments/eucharist/67", "sacraments/eucharist/73",
+    "sacraments/eucharist/81", "sacraments/penance/46", "sacraments/penance/55",
+    "sacraments/penance/57", "sacraments/penance/65", "sacraments/penance/70",
+    "sacraments/extreme-unction/8", "sacraments/extreme-unction/13",
+    "sacraments/extreme-unction/16", "sacraments/holy-orders/1",
+    "sacraments/holy-orders/25", "sacraments/holy-orders/31",
+    "sacraments/holy-orders/32", "sacraments/holy-orders/35",
+    "sacraments/matrimony/4", "sacraments/matrimony/10", "sacraments/matrimony/22",
+    "sacraments/matrimony/23", "sacraments/matrimony/32",
+    "decalogue/commandment-1/5", "decalogue/commandment-1/6",
+    "decalogue/commandment-1/13", "decalogue/commandment-1/19",
+    "decalogue/commandment-2/17", "decalogue/commandment-2/19",
+    "decalogue/commandment-3/2", "decalogue/commandment-4/10",
+    "decalogue/commandment-5/10", "decalogue/commandment-6/13",
+    "decalogue/commandment-6/21", "decalogue/commandment-7/18",
+    "decalogue/commandment-8/18",
+]
+text = "The \"Code of Canon Law\" and \"New Code\" in this passage's footnotes are the Code of 1917. The Code of 1983 replaced it for the Latin Church, and its canons are numbered differently."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1, 6 §1"
+
+[[notes]]
+passages = ["creed/article-1/28"]
+text = "In 1950 Pius XII said that the Church does not forbid experts to research and discuss whether the human body came from living matter that already existed, as long as both sides are weighed carefully and all are ready to accept the Church's judgment. The faith holds that God creates each soul directly."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Humani generis"
+author = "Pius XII"
+date = "12 August 1950"
+locator = "no. 36"
+
+[[notes]]
+passages = [
+    "creed/article-4/15", "creed/article-4/17", "creed/article-7/7",
+    "sacraments/baptism/29", "decalogue/commandment-5/9", "prayer/introduction/33",
+    "prayer/petition-2/10",
+]
+text = "The Second Vatican Council teaches that God holds the Jews most dear and does not take back His gifts or His call. What happened in Christ's Passion cannot be blamed on all the Jews then alive, or on the Jews of today, and they should not be presented as rejected or accursed by God."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Nostra aetate"
+author = "Second Vatican Council"
+date = "28 October 1965"
+locator = "no. 4"
+
+[[notes]]
+passages = ["creed/article-9/8", "creed/article-9/15", "creed/article-9/17"]
+text = "The Church still teaches that those who know Christ made the Catholic Church necessary, and refuse to enter it or stay in it, cannot be saved. This does not mean that everyone outside it is lost. Those who through no fault of their own do not know the Gospel or the Church, but sincerely seek God and with the help of grace try to do His will as they know it, can be saved."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Lumen Gentium"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "nos. 14, 16"
+
+[[notes]]
+passages = [
+    "creed/article-9/1", "creed/article-9/8", "creed/article-9/16",
+    "sacraments/baptism/29", "prayer/introduction/33", "prayer/petition-2/10",
+    "prayer/petition-4/19", "prayer/petition-6/9",
+]
+text = "The Second Vatican Council teaches that people born into separated Christian communities today, who grow up believing in Christ there, cannot be accused of the sin of the separation. Those who are truly baptized are in communion with the Catholic Church, though imperfectly, and Catholics should accept them as brothers."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Unitatis redintegratio"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "no. 3"
+
+[[notes]]
+passages = ["creed/article-9/16", "creed/article-9/17"]
+text = "The Second Vatican Council teaches that many of the important elements that build up and give life to the Church can exist outside its visible boundaries, and that the Spirit of Christ has not refrained from using the separated Churches and communities as means of salvation. It also teaches that they lack the unity Christ willed, and that the fullness of the means of salvation is found only through the Catholic Church."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Unitatis redintegratio"
+author = "Second Vatican Council"
+date = "21 November 1964"
+locator = "no. 3"
+
+[[notes]]
+passages = [
+    "creed/article-10/12", "sacraments/baptism/31", "sacraments/baptism/32",
+    "sacraments/baptism/34",
+]
+text = "The Church still teaches that Baptism is necessary for those who have heard the Gospel and been able to ask for it. God is not bound by His sacraments. Martyrs who die unbaptized, catechumens who desired Baptism, and those who seek the truth and do God's will without knowing the Gospel can be saved. The Church entrusts children who die without Baptism to the mercy of God and allows us to hope for their salvation."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Catechism of the Catholic Church"
+author = "Catholic Church, promulgated by John Paul II"
+date = "English edition as published on the Vatican website; year not stated"
+locator = "nos. 1257-1261"
+
+[[notes]]
+passages = ["sacraments/baptism/15"]
+text = "Baptism can now be given by immersion or by pouring, following the rules of the bishops' conference."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 854"
+
+[[notes]]
+passages = ["sacraments/baptism/21", "sacraments/baptism/22", "sacraments/baptism/23"]
+text = "A deacon is now an ordinary minister of Baptism, along with a bishop and a priest. If none of them is available, a catechist or another person the local ordinary has chosen can baptize. In a case of necessity any person with the right intention can."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 861"
+
+[[notes]]
+passages = ["sacraments/baptism/27", "sacraments/matrimony/32"]
+text = "A spiritual relationship from Baptism is no longer among the impediments to marriage in the Code of 1983."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1083-1094"
+
+[[notes]]
+passages = ["sacraments/baptism/29"]
+text = "A baptized person who is not Catholic still cannot be a sponsor, but can take part as a witness of the baptism together with a Catholic sponsor."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 874 §§1-2"
+
+[[notes]]
+passages = ["sacraments/baptism/57"]
+text = "People baptized in another Christian community are not to be baptized conditionally unless, after an inquiry, there is a serious reason to doubt that their baptism was valid."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 869 §§1-2"
+
+[[notes]]
+passages = [
+    "sacraments/baptism/61", "sacraments/baptism/62", "sacraments/baptism/63",
+    "sacraments/baptism/64", "sacraments/baptism/65", "sacraments/baptism/66",
+    "sacraments/baptism/67", "sacraments/baptism/68", "sacraments/baptism/69",
+    "sacraments/baptism/70", "sacraments/baptism/71", "sacraments/baptism/72",
+    "sacraments/baptism/73", "sacraments/baptism/74", "sacraments/baptism/75",
+    "sacraments/baptism/76",
+]
+text = "The Second Vatican Council called for the rites of Baptism for adults and for infants to be revised, and for the catechumenate for adults to be restored. The ceremonies in use now can differ from those described here."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Sacrosanctum Concilium"
+author = "Second Vatican Council"
+date = "4 December 1963"
+locator = "nos. 64, 66-67"
+
+[[notes]]
+passages = ["sacraments/baptism/77"]
+text = "Current law does not require a saint's name. Parents, sponsors and the pastor are to see that the name is not foreign to Christian sensibility."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 855"
+
+[[notes]]
+passages = ["sacraments/confirmation/2", "sacraments/confirmation/10"]
+text = "The words of Confirmation in the Latin Church were changed in 1971. The rite now uses a shorter formula, taken from the Byzantine rite, about being sealed with the gift of the Holy Spirit."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Divinae consortium naturae"
+author = "Paul VI"
+date = "15 August 1971"
+locator = "The decree near the end, on the words of the sacrament (read in Latin)"
+
+[[notes]]
+passages = [
+    "sacraments/confirmation/2", "sacraments/confirmation/9",
+    "sacraments/confirmation/11",
+]
+text = "The bishop is still the ordinary minister. A priest can also confirm validly when the law or the competent authority gives him the faculty, for example when he baptizes an adult by virtue of his office, or when someone is in danger of death."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 882-883"
+
+[[notes]]
+passages = [
+    "sacraments/confirmation/6", "sacraments/confirmation/8",
+    "sacraments/extreme-unction/6",
+]
+text = "The holy oils may now be pressed from olives or from other plants. In a case of necessity, a priest can bless the oil for the anointing of the sick during the sacrament itself."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 847 §1, 999"
+
+[[notes]]
+passages = ["sacraments/confirmation/12"]
+text = "A spiritual relationship from Baptism or Confirmation is no longer among the impediments to marriage in the Code of 1983."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1083-1094"
+
+[[notes]]
+passages = ["sacraments/confirmation/15"]
+text = "Confirmation is now to be given at about the age of discretion, unless the bishops' conference has set another age, there is danger of death, or the minister judges that a grave cause suggests otherwise."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 891"
+
+[[notes]]
+passages = ["sacraments/confirmation/25", "sacraments/confirmation/26"]
+text = "The Second Vatican Council called for the rite of Confirmation to be revised. The ceremonies in use now can differ from those described here."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Sacrosanctum Concilium"
+author = "Second Vatican Council"
+date = "4 December 1963"
+locator = "no. 71"
+
+[[notes]]
+passages = ["sacraments/eucharist/4", "sacraments/eucharist/63"]
+text = "The fast is now shorter: at least one hour before Communion, from food and drink other than water and medicine. The elderly, the sick and those who care for them may receive even if they have eaten within the hour."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 919 §§1, 3"
+
+[[notes]]
+passages = ["sacraments/eucharist/63", "sacraments/matrimony/35"]
+text = "The canons of 1983 on receiving Communion ask for a fast from food and drink. They do not mention abstaining from marital relations."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 912-923"
+
+[[notes]]
+passages = ["sacraments/eucharist/64", "sacraments/eucharist/66"]
+text = "The faithful are still bound to receive Communion at least once a year, during the Easter season or, for a just cause, at another time in the year. The penal canons now in force do not name an excommunication for failing to do so."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983, with Book VI as revised in 2021"
+locator = "cann. 920, 1311-1399"
+
+[[notes]]
+passages = ["sacraments/eucharist/67"]
+text = "Parents and pastors are now to see that children who have reached the use of reason are prepared, make their confession, and then receive Communion as soon as possible. The pastor is to see that children who have not reached the use of reason, or whom he judges not ready, do not receive. A child in danger of death can receive if able to tell the body of Christ from ordinary food and to receive with reverence."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 913-914"
+
+[[notes]]
+passages = [
+    "sacraments/eucharist/68", "sacraments/eucharist/69",
+    "sacraments/holy-orders/20",
+]
+text = "Communion can now be given under both kinds when the laws of the liturgy allow it, and under wine alone in a case of necessity."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 925"
+
+[[notes]]
+passages = ["sacraments/eucharist/71", "sacraments/eucharist/72"]
+text = "The ordinary minister of Communion is now a bishop, priest or deacon. An acolyte, or another of the faithful where the Church needs it and ministers are lacking, can give Communion as an extraordinary minister. Only a priest can consecrate the Eucharist."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 230 §3, 900 §1, 910"
+
+[[notes]]
+passages = ["sacraments/penance/45", "sacraments/penance/46"]
+text = "Current law obliges the faithful who have reached the age of discretion to confess their grave sins at least once a year. Confessing venial sins is recommended."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 988-989"
+
+[[notes]]
+passages = ["sacraments/penance/54", "sacraments/penance/55"]
+text = "A priest who habitually has the faculty to hear confessions, by his office or from the bishop of his own diocese or home, can now use it everywhere, unless the local ordinary has denied it in a particular case. Any priest can absolve someone in danger of death."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 967 §2, 976"
+
+[[notes]]
+passages = [
+    "sacraments/extreme-unction/1", "sacraments/extreme-unction/2",
+    "sacraments/extreme-unction/10", "sacraments/extreme-unction/11",
+    "sacraments/extreme-unction/12",
+]
+text = "Church law now calls Extreme Unction the anointing of the sick. It can be given as soon as a member of the faithful who has reached the use of reason begins to be in danger from sickness or old age, and it can be repeated."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 998, 1004"
+
+[[notes]]
+passages = ["sacraments/extreme-unction/7"]
+text = "In 1972 Paul VI changed the words used at the anointing in the Latin Church. The new words ask that the Lord help the sick person with the grace of the Holy Spirit, free them from sins, save them and raise them up."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Sacram unctionem infirmorum"
+author = "Paul VI"
+date = "30 November 1972"
+locator = "The decree near the end, on the rite"
+
+[[notes]]
+passages = ["sacraments/extreme-unction/14"]
+text = "Since the reform of 1972 the forehead and the hands are anointed. In a case of necessity one anointing, on the forehead or another suitable part of the body, is enough."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Sacram unctionem infirmorum"
+author = "Paul VI"
+date = "30 November 1972"
+locator = "The decree near the end, on the rite"
+
+[[notes]]
+passages = ["sacraments/holy-orders/10", "sacraments/holy-orders/25"]
+text = "Under current law the orders of bishop, priest and deacon are conferred by the laying on of hands and the prayer of consecration in the liturgical books. The Code does not name the handing over of the chalice and paten here."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1009 §2"
+
+[[notes]]
+passages = [
+    "sacraments/holy-orders/11", "sacraments/holy-orders/12",
+    "sacraments/holy-orders/13", "sacraments/holy-orders/14",
+    "sacraments/holy-orders/15", "sacraments/holy-orders/16",
+    "sacraments/holy-orders/17", "sacraments/holy-orders/18",
+    "sacraments/holy-orders/19", "sacraments/holy-orders/31",
+]
+text = "In 1972 Paul VI ended first tonsure, the minor orders and the subdiaconate in the Latin Church. A man now becomes a cleric when he is ordained deacon. The ministries of reader and acolyte remain, and lay people can receive them."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Ministeria quaedam"
+author = "Paul VI"
+date = "15 August 1972"
+locator = "nos. I-IV (read in Latin)"
+
+[[notes]]
+passages = ["sacraments/holy-orders/35"]
+text = "The Code of 1983 allows only the impediments to ordination that it lists. They include voluntary homicide and some forms of mental illness, but not slavery, birth outside marriage or bodily deformity. A candidate must still have the physical and mental qualities the order needs."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1029, 1040-1042"
+
+[[notes]]
+passages = ["sacraments/holy-orders/35"]
+text = "A man must now have completed his twenty-fifth year before he is ordained a priest, and, if he is to become a priest, his twenty-third year before he is ordained a deacon. A permanent deacon must be at least twenty-five, or thirty-five if he is married. A bishops' conference can require an older age."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1031 §§1-3"
+
+[[notes]]
+passages = ["sacraments/matrimony/4"]
+text = "A man must now have completed his sixteenth year, and a woman her fourteenth, to marry validly. A bishops' conference can set a higher age for marrying licitly."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1083"
+
+[[notes]]
+passages = ["sacraments/matrimony/4"]
+text = "Marriage between blood relatives in the collateral line is now invalid up to and including the fourth degree. Degrees are now counted by adding the persons in both lines and leaving out the common ancestor, so first cousins are in the fourth degree. A dispensation is never given in the direct line or between brother and sister."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 108 §3, 1078 §3, 1091 §§1-2"
+
+[[notes]]
+passages = [
+    "sacraments/matrimony/14", "sacraments/matrimony/22", "sacraments/matrimony/23",
+    "sacraments/matrimony/27",
+]
+text = "The Church still teaches that it has no power to dissolve a consummated marriage between two baptized people, and that only death ends it. In 2000 John Paul II said that this is taught as a doctrine to be held definitively, though it has not been solemnly defined."
+authority = "definitive-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Address to the Roman Rota"
+author = "John Paul II"
+date = "21 January 2000"
+locator = "nos. 6 and 8"
+
+[[notes]]
+passages = [
+    "sacraments/matrimony/14", "sacraments/matrimony/22", "sacraments/matrimony/23",
+    "sacraments/matrimony/27",
+]
+text = "Church law allows other marriages to be dissolved in some cases. The pope can dissolve one that was not consummated, for a just cause. Under the Pauline privilege, when one of two unbaptized spouses is baptized and the other departs, their marriage is dissolved when the baptized one marries again."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1142-1143"
+
+[[notes]]
+passages = ["sacraments/eucharist/21", "sacraments/eucharist/23", "sacraments/eucharist/24"]
+text = "In 1969 Paul VI changed the words of consecration in the Roman Missal. \"Which will be given up for you\" was added over the bread. \"The mystery of faith\" was taken out of the words over the chalice, and the priest now says it to introduce the people's acclamation."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Missale Romanum"
+author = "Paul VI"
+date = "3 April 1969"
+locator = "The passage on the words of consecration (the words themselves read in Latin)"
+
+[[notes]]
+passages = ["sacraments/extreme-unction/16"]
+text = "A priest with the care of souls still has the duty and right to anoint the people in his care. For a reasonable cause any other priest can now anoint them, with at least the presumed consent of the priest responsible."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1003 §2"
+
+[[notes]]
+passages = ["sacraments/eucharist/72"]
+text = "An instituted acolyte can now help purify and arrange the sacred vessels, and extraordinary ministers can give the faithful the chalice at Communion."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "General Instruction of the Roman Missal"
+author = "Congregation for Divine Worship and the Discipline of the Sacraments, with adaptations for the United States"
+date = "English edition for the United States, 2003"
+locator = "nos. 192, 279, 284"
+
+[[notes]]
+passages = ["sacraments/matrimony/29", "sacraments/matrimony/30"]
+text = "John Paul II taught that the subjection of husband and wife is not one-sided but mutual, \"out of reverence for Christ\" (Ephesians 5:21), and that this is how the older reasons for a wife's subjection must be understood."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Mulieris Dignitatem"
+author = "John Paul II"
+date = "15 August 1988"
+locator = "no. 24"
+
+[[notes]]
+passages = ["sacraments/matrimony/31"]
+text = "When at least one of the two is Catholic, a marriage is generally valid only when it takes place before two witnesses and the local ordinary, the pastor, or a priest or deacon delegated by one of them. The law allows some exceptions, such as danger of death or a dispensation in a mixed marriage."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1108, 1112, 1116-1117, 1127"
+
+[[notes]]
+passages = ["sacraments/matrimony/32"]
+text = "The impediment this book calls public honesty is now called public propriety. It no longer comes from an engagement. It comes from living together after an invalid marriage, or from a well-known or public concubinage, and bars marriage with the other person's parents or children by blood."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1093"
+
+[[notes]]
+passages = ["sacraments/matrimony/32"]
+text = "Relationship by marriage (affinity) now bars a marriage only in the direct line, for example with a parent or child of a former husband or wife. Under the Code of 1983 it comes from a valid marriage, not from fornication."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 109 §1, 1092"
+
+[[notes]]
+passages = ["sacraments/matrimony/34"]
+text = "Marrying without a parent's consent does not appear among the canons on impediments to marriage. If the couple is still under age and the parents do not know or reasonably object, the local ordinary's permission is needed, except in a case of necessity."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1071 §1, 1083-1094"
+
+[[notes]]
+passages = ["decalogue/commandment-3/18", "decalogue/commandment-3/19"]
+text = "Current law does not speak of servile work. On Sundays and holy days it asks the faithful to avoid work and business that hinder the worship of God, the joy of the Lord's day, or proper rest of mind and body."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "can. 1247"
+
+[[notes]]
+passages = ["decalogue/commandment-5/4"]
+text = "The Church now teaches that the death penalty is inadmissible, because it is an attack on the inviolability and dignity of the person, and works for its abolition worldwide."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Catechism of the Catholic Church"
+author = "Catholic Church, promulgated by John Paul II"
+date = "English edition as published on the Vatican website; year not stated"
+locator = "no. 2267, in the wording that quotes Pope Francis's address of 11 October 2017"
+
+[[notes]]
+passages = ["decalogue/commandment-5/8"]
+text = "The Church still teaches that suicide is gravely wrong. It also teaches that grave psychological disturbances, anguish, or great fear of hardship or suffering can lessen a person's responsibility, that we should not despair of the salvation of people who have taken their own lives, and that the Church prays for them."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Catechism of the Catholic Church"
+author = "Catholic Church, promulgated by John Paul II"
+date = "English edition as published on the Vatican website; year not stated"
+locator = "nos. 2280-2283"
+
+[[notes]]
+passages = ["decalogue/commandment-6/21"]
+text = "Current law sets abstinence from meat, or another food the bishops' conference chooses, on Fridays that are not solemnities. Fasting and abstinence are required on Ash Wednesday and Good Friday. A bishops' conference can set the details and allow other penances instead."
+authority = "discipline"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Code of Canon Law"
+author = "John Paul II"
+date = "1983"
+locator = "cann. 1250-1253"
+
+[[notes]]
+passages = [
+    "sacraments/holy-orders/35", "decalogue/commandment-7/6",
+    "decalogue/commandments-9-and-10/13",
+]
+text = "The Second Vatican Council lists slavery among the things that insult human dignity and dishonor the Creator, and calls for a fight against every kind of slavery, social or political."
+authority = "ordinary-teaching"
+status = "source-checked"
+checked_by = "Claude (AI)"
+checked_on = 2026-12-26
+
+[notes.source]
+title = "Gaudium et Spes"
+author = "Second Vatican Council"
+date = "7 December 1965"
+locator = "nos. 27 and 29"

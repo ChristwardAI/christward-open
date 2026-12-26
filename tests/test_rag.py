@@ -147,6 +147,12 @@ def test_the_councils_teaching_comes_before_its_own_business(library):
     assert "procedure" not in about[: about.index("doctrine")]
 
 
+def test_the_councils_catechism_is_found_by_its_chapter_and_headings(library):
+    question = "What does the Roman Catechism say about the necessity of baptism?"
+    ids = [r["passage"]["id"] for r in library.search(question, 5, "keyword")]
+    assert any(i.startswith("roman-catechism/sacraments/baptism/") for i in ids)
+
+
 def test_odd_questions_do_not_break_the_search(library):
     for question in ["", "?!", 'a "quoted" AND (odd) OR* NEAR question', "John 999:999", "the"]:
         assert isinstance(library.search(question, 3, "keyword"), list)

@@ -1,0 +1,245 @@
+# A second set of everyday questions for testing answers. Written for this test by AI, never taken from
+# the private benchmark.
+# `cover` says what the library holds: all of the answer (full), part of it, or none.
+# `find` lists the passages that would answer the question. Finding any one of them counts.
+# All were used once, for the second clean test on 2026-12-26.
+
+[[question]]
+text = "What happened at Pentecost?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/acts/2/1", "douay-rheims/acts/2/2", "douay-rheims/acts/2/3", "douay-rheims/acts/2/4", "baltimore-3/425", "baltimore-3/428", "baltimore-2/97", "baltimore-2/98"]
+
+[[question]]
+text = "What are the Beatitudes?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/708", "baltimore-3/709", "baltimore-2/185", "douay-rheims/matthew/5/3", "douay-rheims/matthew/5/4", "douay-rheims/matthew/5/5", "douay-rheims/matthew/5/6", "douay-rheims/matthew/5/7", "douay-rheims/matthew/5/8", "douay-rheims/matthew/5/9", "douay-rheims/matthew/5/10"]
+
+[[question]]
+text = "Why do Catholics say grace before meals?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/113", "baltimore-3/112"]
+
+[[question]]
+text = "What do the ashes on Ash Wednesday mean?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/1077"]
+
+[[question]]
+text = "What does INRI on a crucifix stand for?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/1088", "douay-rheims/john/19/19"]
+
+[[question]]
+text = "Why do they burn incense at Mass?"
+cover = "full"
+held_out = true
+find = ["summa/3/83/5/reply-2"]
+
+[[question]]
+text = "What's the gold thing the priest puts the host in during Adoration?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/945", "baltimore-3/949"]
+
+[[question]]
+text = "Why do Catholics keep relics of saints?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/1204", "baltimore-3/1207", "baltimore-3/1210", "baltimore-2/340", "summa/3/25/6/answer", "summa/3/25/6/reply-1"]
+
+[[question]]
+text = "Can I marry my second cousin?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/1361", "baltimore-3/1360", "baltimore-3/1327", "baltimore-2/403", "baltimore-2/389"]
+
+[[question]]
+text = "Can a regular priest confirm you, or does it have to be a bishop?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/675", "baltimore-3/676", "baltimore-3/618", "baltimore-2/167", "summa/3/72/11/answer", "summa/3/72/11/reply-1"]
+
+[[question]]
+text = "How did Moses get everyone across the Red Sea?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/exodus/14/16", "douay-rheims/exodus/14/21", "douay-rheims/exodus/14/22", "douay-rheims/exodus/14/29", "douay-rheims/exodus/14/summary"]
+
+[[question]]
+text = "How did Solomon figure out which woman was the baby's real mother?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/3-kings/3/24", "douay-rheims/3-kings/3/25", "douay-rheims/3-kings/3/26", "douay-rheims/3-kings/3/27"]
+
+[[question]]
+text = "What was Saint Paul like before he became a Christian?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/acts/8/3", "douay-rheims/acts/9/1", "douay-rheims/acts/9/2", "douay-rheims/acts/22/3", "douay-rheims/acts/22/4", "douay-rheims/acts/22/5", "douay-rheims/acts/26/9", "douay-rheims/acts/26/10", "douay-rheims/acts/26/11", "douay-rheims/galatians/1/13", "douay-rheims/galatians/1/14", "douay-rheims/philippians/3/5", "douay-rheims/philippians/3/6", "douay-rheims/1-timothy/1/13", "baltimore-3/441"]
+
+[[question]]
+text = "Why did Zacchaeus climb a tree?"
+cover = "full"
+held_out = true
+find = ["douay-rheims/luke/19/3", "douay-rheims/luke/19/4"]
+
+[[question]]
+text = "I found a wallet on the street. Do I have to look for the owner?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/1299", "summa/2-2/66/5/reply-2", "douay-rheims/deuteronomy/22/3"]
+
+[[question]]
+text = "Is it a sin just to be tempted?"
+cover = "full"
+held_out = true
+find = ["baltimore-3/21", "summa/3/41/1/reply-3", "douay-rheims/hebrews/4/15"]
+
+[[question]]
+text = "Does God ever change his mind?"
+cover = "full"
+held_out = true
+find = ["summa/1/19/7/answer", "summa/1/19/7/reply-1", "summa/1/9/1/answer", "douay-rheims/numbers/23/19", "douay-rheims/malachias/3/6", "douay-rheims/1-kings/15/29", "douay-rheims/james/1/17"]
+
+[[question]]
+text = "Is it wrong to flatter someone to get what I want?"
+cover = "full"
+held_out = true
+find = ["summa/2-2/115/1/answer", "summa/2-2/115/2/answer", "douay-rheims/proverbs/29/5"]
+
+[[question]]
+text = "Is it a sin to make fun of someone?"
+cover = "full"
+held_out = true
+find = ["summa/2-2/75/2/answer", "summa/2-2/75/1/answer"]
+
+[[question]]
+text = "If someone does me a favor, do I owe them one back?"
+cover = "full"
+held_out = true
+find = ["summa/2-2/106/3/answer", "summa/2-2/106/4/answer", "summa/2-2/106/5/answer", "summa/2-2/106/6/answer", "summa/2-2/106/3/reply-5"]
+
+[[question]]
+text = "Is it vain to care about clothes and makeup?"
+cover = "full"
+held_out = true
+find = ["summa/2-2/169/1/answer", "summa/2-2/169/2/answer", "summa/2-2/169/2/reply-2", "douay-rheims/1-timothy/2/9", "douay-rheims/1-peter/3/3", "douay-rheims/1-peter/3/4"]
+
+[[question]]
+text = "What do cardinals do, and how many are there right now?"
+cover = "part"
+held_out = true
+find = ["baltimore-3/987"]
+
+[[question]]
+text = "What is a scapular, and how do I get enrolled in the brown one?"
+cover = "part"
+held_out = true
+find = ["baltimore-3/1093", "baltimore-3/1094"]
+
+[[question]]
+text = "What is a pilgrimage, and how long does it take to walk the Camino?"
+cover = "part"
+held_out = true
+find = ["baltimore-3/1236"]
+
+[[question]]
+text = "Who were the first people to visit baby Jesus, and who made the first Nativity scene?"
+cover = "part"
+held_out = true
+find = ["douay-rheims/luke/2/15", "douay-rheims/luke/2/16", "baltimore-3/361", "summa/3/36/6/answer"]
+
+[[question]]
+text = "What did Pontius Pilate do to Jesus, and what happened to Pilate afterward?"
+cover = "part"
+held_out = true
+find = ["douay-rheims/matthew/27/24", "douay-rheims/matthew/27/26", "douay-rheims/luke/23/4", "douay-rheims/luke/23/24", "douay-rheims/john/19/16"]
+
+[[question]]
+text = "Is it a sin to get a tattoo?"
+cover = "part"
+held_out = true
+find = ["douay-rheims/leviticus/19/28"]
+
+[[question]]
+text = "Is it okay to bet on sports?"
+cover = "part"
+held_out = true
+find = ["summa/2-2/32/7/reply-2"]
+
+[[question]]
+text = "Who was Saint Thérèse of Lisieux?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What is Opus Dei?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What do the candles on an Advent wreath mean?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Who started the Jesuits?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What does white smoke mean when they're picking a pope?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What are the Dead Sea Scrolls?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "What is the Miraculous Medal?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "How many Catholics are there in the world?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Which Bible translation do they read from at Mass in the U.S.?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Did Saint Patrick really drive the snakes out of Ireland?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Who painted the ceiling of the Sistine Chapel?"
+cover = "none"
+held_out = true
+find = []
+
+[[question]]
+text = "Who was Joan of Arc?"
+cover = "none"
+held_out = true
+find = []
